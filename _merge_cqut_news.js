@@ -58,6 +58,16 @@ const URL_MAP = {
   '西南大学文学院教授张兴成做客“两江讲坛”': 'https://www.cqut.edu.cn/info/1266/72833.htm',
 };
 const NEW = [
+  // ===== 2026-11-29 维护：全栏目逐栏核查，按 URL / 事件双重去重补收 11-29 当日新发及 11-27 漏收条目 =====
+  { t:`学校电气与电子工程学院田贵云教授当选IEEE Fellow`, src:`学校`, date:`2026-11-29`, cat:`school`, tag:`news`, col:`学校要闻`,
+    url:`https://www.cqut.edu.cn/info/1049/73325.htm`,
+    sum:`IEEE 公布 2027 年度新晋会士名单，学校电气与电子工程学院田贵云教授当选，表彰其在计量、无损检测、结构健康监测领域瞬态电磁传感与成像技术方面的突出贡献。来源：学校要闻单篇正文（发布日期 2026-11-29，已读取核实；原文荣誉前缀及个人履历不复述）。` },
+  { t:`重庆理工大学2026年研究生科研成果奖励评定结果公示`, src:`研究生院`, date:`2026-11-27`, cat:`school`, tag:`money`, col:`研究生院通知`,
+    url:`https://www.cqut.edu.cn/info/1105/73326.htm`,
+    sum:`据研究生院通知列表页正文摘要：依据学校研究生高质量科研成果奖励办法核定 2026 年科研成果奖励级别并公示，公示期 2026-11-27 至 2026-12-03。单篇正文本次 WebFetch 未读到，按列表页可见文字写边界；获奖名单、学号与联系方式不复述。` },
+  { t:`关于组织开展2026年重庆市社会科学规划合作项目申报工作的通知`, src:`科研院`, date:`2026-11-27`, cat:`school`, tag:`rs`, col:`科研通知`,
+    url:`https://www.cqut.edu.cn/info/1104/73313.htm`,
+    sum:`据科研通知列表页正文摘要：重理工科研字〔2026〕345号，重庆市社会科学规划办公室组织开展 2026 年重庆市社会科学规划合作项目申报，面向校内二级单位。单篇正文本次 WebFetch 未读到，申报条件与截止时间以官方原文为准。` },
   // ===== 2026-11-28 维护：全栏目逐栏核查，按 URL / 事件双重去重补收 11-27 真实条目 =====
   { t:`校纪委召开2026年第七次工作会暨纪检监察数智监督系统培训会（第八期“士继清风”讲堂）`, src:`纪检监察室`, date:`2026-11-27`, cat:`school`, tag:`party`, col:`工作动态`,
     url:`https://www.cqut.edu.cn/info/1262/73317.htm`,
@@ -706,7 +716,7 @@ const tagsSrc = '[\n' + tags.map(function(t){
 }).join(',\n') + '\n]';
 const out =
   head +
-  'window.CQUT_UPDATED = "2026-11-27";\n\n' +
+  'window.CQUT_UPDATED = "2026-11-29";\n\n' +
   'window.CQUT_REL_NOTE = "🎯 与我相关：按研究生院/研工部、化工·材料学院、研究生培养与学位、科研项目与成果、化工材料方向、学科竞赛、奖助、文献资源、校园运行等公开信号自动标记（依据 src/tag/标题，规则见 _cqut_relevance.js）；仅作快速定位，不替代逐条阅读，也不隐藏任何通知。";\n\n' +
   'window.CQUT_TAGS = ' + tagsSrc + ';\n\n' +
   'window.CQUT_NOTICES = ' + JSON.stringify(mergedWithRel, null, 2) + ';\n\n' +
@@ -717,6 +727,6 @@ fs.writeFileSync(file, out, 'utf8');
 // full-file syntax validation (catches unterminated comment / broken script)
 new vm.Script(out);
 const relCount = mergedWithRel.filter(n => n.rel === 1).length;
-console.log('syntax OK; total notices now:', merged.length, ' UPDATED=2026-11-27',
+console.log('syntax OK; total notices now:', merged.length, ' UPDATED=2026-11-29',
   ' 与我相关:', relCount, '（强相关', mergedWithRel.filter(n => n.w === 2).length,
   '｜可能相关', mergedWithRel.filter(n => n.w === 1).length, '）');
