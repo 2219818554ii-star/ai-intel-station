@@ -1,0 +1,418 @@
+{
+  "checkedAt": "2026-12-01",
+  "method": "独立两次读取 Artificial Analysis 官方当前榜（WorkBuddy WebFetch，2026-12-01 11:47:47 与 11:48:12 +08:00），按精确型号与推理档位核对 Intelligence Index 分；当前前20新出现 Step 5=40（与库内 Step 5 Preview=29 为不同型号），新增独立模型卡并把 GLM-5.3 (max)=32 退出前20选录（官方仍在第21位、卡片与历史分保留）。单次任务成本/耗时/首 token 延迟会实时抖动，新行的这三项据当日官方读数，其余行沿用 11-20 快照，不冒充今日重测；API 单价、主观评级与 TB/SWE 未核实一律留空。 另有 7 张旧卡型号今日官方默认榜不再显示，沿用 11-25 独立证据并在 officialObservations 末项显式标注，不称今日重测。",
+  "transport": [
+    {
+      "url": "https://artificialanalysis.ai/leaderboards/models",
+      "method": "WebFetch official page read (2 independent reads)",
+      "checkedAt": "2026-12-01",
+      "checkedAtTime": "2026-12-01T11:47:47+08:00",
+      "status": 200,
+      "http": 200,
+      "curlExit": null,
+      "finalURL": "https://artificialanalysis.ai/leaderboards/models",
+      "complete": true,
+      "error": null,
+      "completedAt": "2026-12-01",
+      "note": "两次 WebFetch 均返回完整官方榜单，Index 分一致；本次未声明本机 curl 直连字节数。"
+    }
+  ],
+  "officialObservations": [
+    {
+      "url": "https://artificialanalysis.ai/leaderboards/models",
+      "method": "WorkBuddy WebFetch official HTML table read (2 independent reads, consistent Index scores)",
+      "observedSelectedRows": [
+        [
+          "Claude Fable 5.2 (max)",
+          65
+        ],
+        [
+          "GPT-6.2 Astra (max)",
+          62
+        ],
+        [
+          "Gemini 4 Neon (xhigh)",
+          62
+        ],
+        [
+          "Gemini 4 Carbon (high)",
+          60
+        ],
+        [
+          "Claude Opus 5.5 (max)",
+          59
+        ],
+        [
+          "GPT-6.2 Sol (max)",
+          57
+        ],
+        [
+          "Claude Sonnet 5.5 (max)",
+          55
+        ],
+        [
+          "Gemini 4 Hydrogen (xhigh)",
+          54
+        ],
+        [
+          "GPT-6.1 Terra (max)",
+          51
+        ],
+        [
+          "Gemini 4 Argon (high)",
+          51
+        ],
+        [
+          "Muse Wonder Full (max)",
+          50
+        ],
+        [
+          "Kimi K3.1 Pro",
+          47
+        ],
+        [
+          "Muse Wonder (max)",
+          44
+        ],
+        [
+          "Qwen4 Max",
+          43
+        ],
+        [
+          "Step 5",
+          40
+        ],
+        [
+          "Claude Haiku 5.5 (max)",
+          37
+        ],
+        [
+          "Muse Ember (max)",
+          36
+        ],
+        [
+          "Grok 4.7 (xhigh)",
+          35
+        ],
+        [
+          "Tencent Hy4",
+          35
+        ],
+        [
+          "DeepSeek V4.1 Flash 1017 (max)",
+          32
+        ]
+      ],
+      "additionalExactModelRows": [
+        [
+          "GLM-5.3 (max)",
+          32
+        ],
+        [
+          "ERNIE 5.5 Flash Preview",
+          31
+        ],
+        [
+          "Inkling 2 Small",
+          31
+        ],
+        [
+          "MiMo-V2.6-Pro",
+          30
+        ],
+        [
+          "Ling 3.1 Flash 1019",
+          30
+        ],
+        [
+          "MiniMax-M3.1-Flash",
+          29
+        ],
+        [
+          "Qwen3.8-Flash-Next",
+          28
+        ],
+        [
+          "GPT-6 Luna Max",
+          28
+        ],
+        [
+          "GLM-5.3-Flash Max",
+          28
+        ],
+        [
+          "MiMo-V2.6-Flash",
+          27
+        ],
+        [
+          "Mistral Large 4 High",
+          26
+        ],
+        [
+          "Muse Spark Open Xhigh",
+          25
+        ],
+        [
+          "DeepSeek V4 Pro 0813 Max",
+          23
+        ],
+        [
+          "MiniMax-M3",
+          19
+        ],
+        [
+          "Beam 1.0",
+          18
+        ],
+        [
+          "Nemotron 3.5 Super VL",
+          14
+        ]
+      ],
+      "note": "官方当前榜按 Intelligence Index 排序；Step 5=40 为前20新条目，GLM-5.3 Max=32 仍在第21位，仅因前20选录口径退出表格，没有退役或删除模型卡。"
+    },
+    {
+      "url": "https://artificialanalysis.ai/leaderboards/models",
+      "method": "WebFetch targeted second read confirming the exact Step 5 row",
+      "observedSelectedRows": [
+        [
+          "Step 5",
+          40
+        ]
+      ],
+      "finding": "第二次独立读取确认官方精确型号 Step 5（无 Preview、无推理档位后缀）的 Intelligence Index 为 40，与库内 Step 5 Preview=29 不同，不合并、不混档。"
+    },
+    {
+      "url": "https://artificialanalysis.ai/leaderboards/models",
+      "method": "Retained prior independent evidence from _rank_review_2026-11-25.json (not re-verified on 2026-12-01)",
+      "observedSelectedRows": [
+        [
+          "Claude Fable 5.1 (max)",
+          49
+        ],
+        [
+          "GPT-6 Astra (max)",
+          57
+        ],
+        [
+          "GPT-6.1 Sol (max)",
+          55
+        ],
+        [
+          "Gemini 3.8 Flash (high)",
+          31
+        ],
+        [
+          "Qwen3.8 Max (0902)",
+          34
+        ],
+        [
+          "DeepSeek V4 Pro 0813 (max)",
+          23
+        ],
+        [
+          "Step 5 Preview",
+          29
+        ]
+      ],
+      "note": "这 7 个精确型号在 12-01 官方默认榜中已不可见；其 v5 分数沿用 11-25 独立核查快照，保留模型卡与历史分，不冒充今日重测或官方当前榜条目。"
+    }
+  ],
+  "aaVersion": "5.0",
+  "aaApplied": [
+    [
+      "Claude Fable 5.2 Max, Default Fallback",
+      65,
+      "$26.54",
+      "41.5",
+      "249.47",
+      "1M"
+    ],
+    [
+      "GPT-6.2 Astra Max",
+      62,
+      "$4.00",
+      "14.3",
+      "203.16",
+      "1M"
+    ],
+    [
+      "Gemini 4 Neon Xhigh",
+      62,
+      "$6.44",
+      "21.5",
+      "56.51",
+      "1M"
+    ],
+    [
+      "Gemini 4 Carbon High",
+      60,
+      "$7.76",
+      "39.8",
+      "74.48",
+      "1M"
+    ],
+    [
+      "Claude Opus 5.5 Max, Default Fallback",
+      59,
+      "$10.04",
+      "25.7",
+      "370.63",
+      "1M"
+    ],
+    [
+      "GPT-6.2 Sol Max",
+      57,
+      "$1.01",
+      "9.4",
+      "80.62",
+      "1M"
+    ],
+    [
+      "Claude Sonnet 5.5 Max, Default Fallback",
+      55,
+      "$10.02",
+      "32.9",
+      "273.44",
+      "1M"
+    ],
+    [
+      "Gemini 4 Hydrogen Xhigh",
+      54,
+      "$3.16",
+      "15.7",
+      "51.32",
+      "1M"
+    ],
+    [
+      "GPT-6.1 Terra Max",
+      51,
+      "$0.96",
+      "16.2",
+      "175.31",
+      "1M"
+    ],
+    [
+      "Gemini 4 Argon High",
+      51,
+      "$4.97",
+      "28.7",
+      "47.12",
+      "1M"
+    ],
+    [
+      "Muse Wonder Full Max",
+      50,
+      "--",
+      "--",
+      "--",
+      "1M"
+    ],
+    [
+      "Kimi K3.1 Pro",
+      47,
+      "$3.68",
+      "39.7",
+      "162.76",
+      "1M"
+    ],
+    [
+      "Muse Wonder Max",
+      44,
+      "$6.95",
+      "14.1",
+      "20.92",
+      "1M"
+    ],
+    [
+      "Qwen4 Max",
+      43,
+      "$3.27",
+      "29.8",
+      "136.30",
+      "984k"
+    ],
+    [
+      "Step 5",
+      40,
+      "$2.53",
+      "8.3",
+      "28.67",
+      "1M"
+    ],
+    [
+      "Claude Haiku 5.5 Max",
+      37,
+      "$0.41",
+      "15.0",
+      "180.05",
+      "1M"
+    ],
+    [
+      "Muse Ember Max",
+      36,
+      "$0.14",
+      "3.0",
+      "5.11",
+      "1M"
+    ],
+    [
+      "Grok 4.7 Xhigh",
+      35,
+      "$7.77",
+      "25.4",
+      "57.69",
+      "500k"
+    ],
+    [
+      "Tencent Hy4",
+      35,
+      "$1.03",
+      "14.0",
+      "115.94",
+      "1M"
+    ],
+    [
+      "DeepSeek V4.1 Flash 1017 Max",
+      32,
+      "$0.60",
+      "14.2",
+      "47.23",
+      "1M"
+    ]
+  ],
+  "previousContentUpdatedAt": "2026-11-25",
+  "previousEvidence": "_rank_review_2026-11-25.json",
+  "newModels": [
+    {
+      "name": "Step 5",
+      "iaaModel": "Step 5",
+      "iaa": 40,
+      "officialRankInTop20": 15,
+      "separateFrom": "Step 5 Preview (29)",
+      "unverifiedFields": [
+        "API 单价",
+        "主观评级",
+        "TB/SWE",
+        "v4.3 历史分"
+      ]
+    }
+  ],
+  "modelChanges": [],
+  "selectionChanges": [
+    {
+      "name": "GLM-5.3 Max",
+      "score": 32,
+      "officialPosition": 21,
+      "action": "retained card and v4.3 history; removed only from top-20 selected table"
+    }
+  ],
+  "protected": {
+    "aaHistory": "unchanged (v4.3, 2026-10-27 baseline)",
+    "tb_swe_swe_pro": "unchanged historical baselines",
+    "tools_combos": "unchanged",
+    "oldCards": "all 46 previous cards retained"
+  },
+  "expectedModelCount": 47,
+  "written": true
+}

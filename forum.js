@@ -8,10 +8,11 @@
    2026-10-26：全量尝试194个BV；11个已核实播放变化单列采集日期，其他项保留原逐条日期，元数据日期不变。
    2026-11-01：全量尝试194个BV；5个已核实播放变化单列采集日期，其他项保留原逐条日期，元数据日期不变。
    整理证据见 _learning_review_2026-10-18.json；本次联网记录见 _learning_review_2026-11-01.json；没有为了凑数补入未经核实的视频。 */
-window.FORUM_CHECKED = "2026-11-29";
+window.FORUM_CHECKED = "2026-12-01";
 /* 2026-11-25 抽样复核：B站官方 view API 以完整浏览器请求头读取 BV1Az4y1v7Z8，HTTP 200 / apiCode 0，标题与计数可读；未逐条验证全部视频，单条 playCapturedAt 与 FORUM_PLAY_CAPTURED_AT 不动，只滚 CHECKED。 */
 /* 2026-11-28 抽样：B站 view API 以完整浏览器请求头请求 BV1Az4y1v7Z8 返回 HTTP 412，无完整官方响应；未更新任何逐条播放数与采集日，不断言全部视频可播，只滚 CHECKED。 */
 /* 2026-11-29 抽样：B站 view API 完整请求头读取 BV1va4y1s7k8，HTTP 200 / apiCode 0，标题与计数一致；仅该条 play 与逐条采集日更新为 11-29，其余条目保留原日期，不称全量同期刷新或全片可播。 */
+/* 2026-12-01 抽样：B站 view API 完整请求头再次读取 BV1va4y1s7k8，HTTP 200 / apiCode 0，BV/标题/计数与库内一致；仅该条 play 3678239→3678663 与逐条采集日更新为 12-01，证据见 _forum_plays_2026-12-01.json；其余条目保留原日期，不称全量同期刷新或全片可播。 */
 window.FORUM_UPDATED = "2026-11-05";
 window.FORUM_PLAY_CAPTURED_AT = "2026-10-14";
 window.FORUM_REVIEW_NOTE = "11月6日逐项请求全部194个独立BV，均取得HTTP 200完整官方响应：187条经BV、标题、播放数一致验证后更新播放并各自标注采集日2026-11-06，其中2条标题按官方原文对齐连续空格；7条为官方62002/62012「稿件不可见」，保留原播放且不带独立采集日，回退历史采集日2026-10-14，记录返回码但不自动删除系列条目。187条同期采集、7条为历史值，整体非全量同期刷新；分P与总时长沿用原核验，不能据统计响应声称全片可播。 2026-11-15 复核：194条系列元数据（标题/UP主/分P/总时长）未变，本次仅滚 CHECKED；播放量未重新抓取（需B站view API完整请求头，_refresh_forum.py旧裸UA仍待修正），保留11-06逐条采集日与10-14历史值，不冒充全量刷新。 2026-11-26 抽样 B 站 view API 返回 HTTP 412/code -412，无完整官方响应；播放数与逐条采集日不更新，不声称全量同期核实。";
@@ -19,7 +20,7 @@ window.FORUM_CATS = ["名人与企业家","国学讲坛","阳明心学"];
 window.FORUM_SERIES = [
   {cat:"名人与企业家", who:"马云", desc:"创业经历、教育与经营主题的演讲和访谈。优先从完整演讲入手，再看短剪辑。", vids:[
     {"t":"马云斯坦福演讲：世界在改变 你要采取行动","bvid":"BV1Az4y1v7Z8","up":"识君SHIJUN","dur":"34:39","play":211986,"pageCount":1,"durationSeconds":2079,"metadataCheckedAt":"2026-10-22","playCapturedAt":"2026-11-06"},
-    {"t":"马云在上海外滩金融峰会上的演讲，内容劲爆，火力全开。","bvid":"BV1va4y1s7k8","up":"小娃放牛","dur":"21:30","play":3678239,"pageCount":1,"durationSeconds":1290,"metadataCheckedAt":"2026-10-22","playCapturedAt":"2026-11-29"},
+    {"t":"马云在上海外滩金融峰会上的演讲，内容劲爆，火力全开。","bvid":"BV1va4y1s7k8","up":"小娃放牛","dur":"21:30","play":3678663,"pageCount":1,"durationSeconds":1290,"metadataCheckedAt":"2026-10-22","playCapturedAt":"2026-12-01"},
     {"t":"2020年！马云，首次直播谈论 当代年轻人压力。","bvid":"BV17z4y1R7Wm","up":"云中方知雾","dur":"5:30","play":294571,"pageCount":1,"durationSeconds":330,"metadataCheckedAt":"2026-10-22","playCapturedAt":"2026-11-06"},
     {"t":"【马云】想看十年前马云的演讲吗？极其经典并有预见性的演讲","bvid":"BV1Fx411t758","up":"從吾遊","dur":"72:35","play":149556,"pageCount":2,"durationSeconds":4355,"metadataCheckedAt":"2026-10-22","playCapturedAt":"2026-11-06"},
     {"t":"马云演讲全集","bvid":"BV1PM411i7F3","up":"超越思考","dur":"575:38","play":109463,"pageCount":10,"durationSeconds":34538,"metadataCheckedAt":"2026-10-22","playCapturedAt":"2026-11-06"},
