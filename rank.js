@@ -1,8 +1,8 @@
 /* AI 情报站 - 实力排行榜数据（每日自动更新） */
 /* 2026-11-19 复核：罗浩要求每天检查即真更新。已据独立官方抓取补入当日新上榜的 10 张模型卡（含榜首 Claude Fable 5.2 (max)=65），AA选录20项同步更新；旧卡与v4.3历史、TB/SWE保留，新卡未核实字段留空，不冒充全榜即时刷新。 */
-window.RANK_UPDATED = "2026-12-02";
+window.RANK_UPDATED = "2026-12-05";
 /* 2026-11-15 复核：Artificial Analysis Intelligence Index 已到 v5.0.1（2026-11 发布，重评 CritPt v2）。本页已录 iaa 分数（Kimi K3.1 Pro 46、Claude Opus 5.5 59、GPT-6 Astra 57、Claude Sonnet 5.5 55、GPT-6.1 Sol 55、Gemini 4 Argon 50、Grok 4.7 35 等）与 v5.0.1 当前榜一致；但 11-05 之后新上榜的 Claude Fable 5.2（#1，Intelligence Index 65）、Gemini 4 Carbon、GPT-6.1 Terra 等尚未补入本页。本次仅滚 CHECKED、不滚 UPDATED，新条目择机补录，不冒充全量即时刷新。 */
-window.RANK_CHECKED = "2026-12-04";
+window.RANK_CHECKED = "2026-12-05";
 /* 2026-11-16 复核：Artificial Analysis LLM Leaderboard 当前榜首仍为 Claude Fable 5.2 (max)=65，其后 Gemini 4 Carbon (high)=60、Claude Opus 5.5 (max)=59、GPT-6 Astra (max)=57、GPT-6.1 Sol (max)=55，本页已录模型 v5 分数与官方一致；新上榜项仍按 11-15 说明择机补录（涉及 _rank_review 证据与断言，属逻辑/设计范畴留 Codex），本次不滚 UPDATED、不改模型。 */
 window.RANK = {
   "models": [
@@ -890,6 +890,56 @@ window.RANK = {
       "iaaModel": "Amazon Ergo"
     },
     {
+  "name": "MiniMax-M4",
+  "vendor": "MiniMax（中国）",
+  "price": "AA 单次任务成本约 $1.74（非 API 单价）；具体价格本次未核实",
+  "iaa": 47,
+  "tb": null,
+  "t": {
+    "综合": "—",
+    "推理": "—",
+    "代码": "—",
+    "多模态": "—",
+    "长上下文": "—",
+    "中文": "—",
+    "性价比": "—",
+    "开源": "—"
+  },
+  "note": "12月5日核对 Artificial Analysis 官方当前榜两次：MiniMax-M4 = 47分，位列第12。新模型只记录精确型号与官方 Index 分，API 单价、主观评级、TB2.1 与 SWE 未核实故留空；无 v4.3 历史分，iaaHistorical.value 留 null。",
+  "iaaHistorical": {
+    "value": null,
+    "version": "4.3",
+    "snapshotAsOf": "2026-10-27"
+  },
+  "iaaVersion": "5.0",
+  "iaaModel": "MiniMax-M4"
+},
+    {
+  "name": "GLM-5.4 Max",
+  "vendor": "智谱 Zhipu（中国）",
+  "price": "AA 单次任务成本约 $5.08（非 API 单价）；具体价格本次未核实",
+  "iaa": 42,
+  "tb": null,
+  "t": {
+    "综合": "—",
+    "推理": "—",
+    "代码": "—",
+    "多模态": "—",
+    "长上下文": "—",
+    "中文": "—",
+    "性价比": "—",
+    "开源": "—"
+  },
+  "note": "12月5日核对 Artificial Analysis 官方当前榜两次：GLM-5.4 (max) = 42分，位列第16；与库内 GLM-5.3 / GLM-5.3-Flash 为不同型号，不合并、不混档。新模型只记录精确型号与官方 Index 分，API 单价、主观评级、TB2.1 与 SWE 未核实故留空；无 v4.3 历史分，iaaHistorical.value 留 null。",
+  "iaaHistorical": {
+    "value": null,
+    "version": "4.3",
+    "snapshotAsOf": "2026-10-27"
+  },
+  "iaaVersion": "5.0",
+  "iaaModel": "GLM-5.4 Max"
+},
+    {
       "name": "Reflection Beam",
       "vendor": "Reflection（美国）",
       "price": "开放权重（许可待官方确认）",
@@ -1077,171 +1127,171 @@ window.RANK = {
   ],
   "tables": {
     "aa": {
-      "title": "Artificial Analysis v5.0 | 2026-12-02 官网默认榜单前20项",
+      "title": "Artificial Analysis v5.0 | 2026-12-05 官网默认榜单前20项",
       "unit": "分",
       "version": "5.0",
       "rows": [
-        [
-          "Claude Fable 5.2 Max, Default Fallback",
-          65,
-          "$26.54",
-          "41.5",
-          "249.47",
-          "1M"
-        ],
-        [
-          "GPT-6.2 Astra Max",
-          62,
-          "$4.00",
-          "14.3",
-          "203.16",
-          "1M"
-        ],
-        [
-          "Gemini 4 Neon Xhigh",
-          62,
-          "$6.44",
-          "21.5",
-          "56.51",
-          "1M"
-        ],
-        [
-          "Gemini 4 Carbon High",
-          60,
-          "$7.76",
-          "39.8",
-          "74.48",
-          "1M"
-        ],
-        [
-          "Claude Opus 5.5 Max, Default Fallback",
-          59,
-          "$10.04",
-          "25.7",
-          "370.63",
-          "1M"
-        ],
-        [
-          "GPT-6.2 Sol Max",
-          57,
-          "$1.01",
-          "9.4",
-          "80.62",
-          "1M"
-        ],
-        [
-          "Claude Sonnet 5.5 Max, Default Fallback",
-          55,
-          "$10.02",
-          "32.9",
-          "273.44",
-          "1M"
-        ],
-        [
-          "Gemini 4 Hydrogen Xhigh",
-          54,
-          "$3.16",
-          "15.7",
-          "51.32",
-          "1M"
-        ],
-        [
-          "GPT-6.1 Terra Max",
-          51,
-          "$0.96",
-          "16.2",
-          "175.31",
-          "1M"
-        ],
-        [
-          "Gemini 4 Argon High",
-          51,
-          "$4.97",
-          "28.7",
-          "47.12",
-          "1M"
-        ],
-        [
-          "Muse Wonder Full Max",
-          50,
-          "--",
-          "--",
-          "--",
-          "1M"
-        ],
-        [
-          "Kimi K3.1 Pro",
-          47,
-          "$3.68",
-          "39.7",
-          "162.76",
-          "1M"
-        ],
-        [
-          "Muse Wonder Max",
-          44,
-          "$6.95",
-          "14.1",
-          "20.92",
-          "1M"
-        ],
-        [
-          "Qwen4 Max",
-          43,
-          "$3.27",
-          "29.8",
-          "136.30",
-          "984k"
-        ],
-        [
-          "Step 5",
-          40,
-          "$2.53",
-          "8.3",
-          "28.67",
-          "1M"
-        ],
-        [
-          "Amazon Ergo",
-          38,
-          "$1.67",
-          "10.0",
-          "20.26",
-          "1M"
-        ],
-        [
-          "Claude Haiku 5.5 Max",
-          37,
-          "$0.41",
-          "15.0",
-          "180.05",
-          "1M"
-        ],
-        [
-          "Muse Ember Max",
-          36,
-          "$0.14",
-          "3.0",
-          "5.11",
-          "1M"
-        ],
-        [
-          "Grok 4.7 Xhigh",
-          35,
-          "$7.77",
-          "25.4",
-          "57.69",
-          "500k"
-        ],
-        [
-          "Tencent Hy4",
-          35,
-          "$1.03",
-          "14.0",
-          "115.94",
-          "1M"
-        ]
+      [
+            "Claude Fable 5.2 Max, Default Fallback",
+            65,
+            "$26.54",
+            "41.5",
+            "249.47",
+            "1M"
       ],
+      [
+            "GPT-6.2 Astra Max",
+            62,
+            "$4.00",
+            "14.3",
+            "203.16",
+            "1M"
+      ],
+      [
+            "Gemini 4 Neon Xhigh",
+            62,
+            "$6.44",
+            "21.5",
+            "56.51",
+            "1M"
+      ],
+      [
+            "Gemini 4 Carbon High",
+            60,
+            "$7.76",
+            "39.8",
+            "74.48",
+            "1M"
+      ],
+      [
+            "Claude Opus 5.5 Max, Default Fallback",
+            59,
+            "$10.04",
+            "25.7",
+            "370.63",
+            "1M"
+      ],
+      [
+            "GPT-6.2 Sol Max",
+            57,
+            "$1.01",
+            "9.4",
+            "80.62",
+            "1M"
+      ],
+      [
+            "Claude Sonnet 5.5 Max, Default Fallback",
+            55,
+            "$10.02",
+            "32.9",
+            "273.44",
+            "1M"
+      ],
+      [
+            "Gemini 4 Hydrogen Xhigh",
+            54,
+            "$3.16",
+            "15.7",
+            "51.32",
+            "1M"
+      ],
+      [
+            "GPT-6.1 Terra Max",
+            51,
+            "$0.96",
+            "16.2",
+            "175.31",
+            "1M"
+      ],
+      [
+            "Gemini 4 Argon High",
+            51,
+            "$4.97",
+            "28.7",
+            "47.12",
+            "1M"
+      ],
+      [
+            "Muse Wonder Full Max",
+            50,
+            "--",
+            "--",
+            "--",
+            "1M"
+      ],
+      [
+            "MiniMax-M4",
+            47,
+            "$1.74",
+            "16.9",
+            "56.53",
+            "1M"
+      ],
+      [
+            "Kimi K3.1 Pro",
+            47,
+            "$3.68",
+            "39.7",
+            "162.76",
+            "1M"
+      ],
+      [
+            "Muse Wonder Max",
+            44,
+            "$6.95",
+            "14.1",
+            "20.92",
+            "1M"
+      ],
+      [
+            "Qwen4 Max",
+            43,
+            "$3.27",
+            "29.8",
+            "136.30",
+            "984k"
+      ],
+      [
+            "GLM-5.4 Max",
+            42,
+            "$5.08",
+            "14.9",
+            "29.59",
+            "1M"
+      ],
+      [
+            "Step 5",
+            40,
+            "$2.53",
+            "8.3",
+            "28.67",
+            "1M"
+      ],
+      [
+            "Amazon Ergo",
+            38,
+            "$1.67",
+            "10.0",
+            "20.26",
+            "1M"
+      ],
+      [
+            "Claude Haiku 5.5 Max",
+            37,
+            "$0.41",
+            "15.0",
+            "180.05",
+            "1M"
+      ],
+      [
+            "Muse Ember Max",
+            36,
+            "$0.14",
+            "3.0",
+            "5.11",
+            "1M"
+      ]
+],
       "showTaskMetrics": true
     },
     "tb": {
@@ -1425,4 +1475,4 @@ window.RANK = {
 };
 
 /* 局部核验边界：AA日期不代表旧TB/SWE/订阅价格全部重新核验。 */
-window.RANK_CHECK_NOTE = "11月20日核对 Artificial Analysis 官网默认榜单，更新前20项及原站型号档位，并补充基准任务成本、耗时、首个答案 token 延迟和上下文。模型卡沿用此前有单独证据的采样，历史基准与工具评级仍按原口径展示。 2026-11-24 复核：官网当前榜前20项精确型号/推理档位/智能 Index 分与库内 11-20 选录逐项一致（榜首 Claude Fable 5.2 (max)=65），无新模型、无新 Index 分；单次任务的成本/耗时/首 token 延迟自身实时抖动，未当作新分数写入。RANK_CHECKED 滚至 11-24，UPDATED 维持 11-20。 2026-11-25 真更新：独立读取 Artificial Analysis 官方当前榜两次，5 个精确型号/推理档位的 Index 分发生变化（Gemini 4 Neon xhigh 61→62、Gemini 4 Argon high 50→51、Kimi K3.1 Pro 46→47、Claude Haiku 5.5 max 36→37、DeepSeek V4.1 Flash 1017 max 33→32），已同步 5 张模型卡与 AA 选录表并生成当日 review；榜首 Fable 5.2 (max)=65 不变。单次任务成本/耗时/首 token 延迟仍属实时抖动，保留 11-20 快照、不冒充今日重测；v4.3/TB/SWE 历史与其余卡片全部保留。 2026-11-26 复核：Artificial Analysis 官方当前榜前20项精确型号/推理档位/Index 分与库内 11-25 选录逐项一致（榜首 Fable 5.2 max=65）；单次任务成本/耗时/延迟实时抖动，不当作新分数写入。RANK_CHECKED 滚至 11-26，RANK_UPDATED 维持 11-25。 2026-11-27 复核：Artificial Analysis 官方当前榜前20项精确型号/推理档位/智能 Index 分与库内 11-25 选录逐项一致（榜首 Fable 5.2 max=65）；单次任务成本/耗时/延迟实时抖动，不当作新分数写入。RANK_CHECKED 滚至 11-27，RANK_UPDATED 维持 11-25。 2026-11-28 复核：Artificial Analysis 官方当前榜前20项精确型号/推理档位/智能 Index 分与库内 11-25 选录逐项一致（榜首 Claude Fable 5.2 (max)=65）；单次任务成本/耗时/延迟持续实时抖动，不当作新分数写入。RANK_CHECKED 滚至 11-28，RANK_UPDATED 维持 11-25。 2026-11-29 复核：Artificial Analysis 官方当前榜前20项精确型号/推理档位/智能 Index 分与库内 11-25 选录逐项一致（榜首 Claude Fable 5.2 (max)=65）；单次任务成本/耗时/首 token 延迟实时抖动，不当作新分数写入。RANK_CHECKED 滚至 11-29，RANK_UPDATED 维持 11-25。 2026-12-01 真更新：两次独立读取 Artificial Analysis 官方当前榜，榜首仍 Claude Fable 5.2 (max)=65，其余既有型号 Index 分未变；官方前20新出现「Step 5」=40（与库内 Step 5 Preview=29 为不同型号），已新增独立模型卡并替换 AA 选录第15行，GLM-5.3 (max)=32 仍在官方榜（第21位）且模型卡与历史分完整保留，仅按当前前20口径退出选录。新卡仅精确型号/Index 分有据，API 价格、评级、TB/SWE 留空不编，v4.3 历史值 null。新行单次任务成本/耗时/延迟来自当日官方读数，其余行仍沿用 11-20 快照，不把抖动当新分。生成 _rank_review_2026-12-01.json，aaApplied 与选录逐项一致；RANK_UPDATED/CHECKED=12-01。 2026-12-02 真更新：Artificial Analysis 官方当前榜前20新增 Amazon Ergo=38（第16位，与库内既有型号不重复），已新增独立模型卡并插入 AA 选录；DeepSeek V4.1 Flash 1017 (max)=32 官方降至第21位，按当前前20口径退出选录但卡片与历史分保留，GLM-5.3 (max)=32 官方第22位同样保留卡片。其余既有型号/推理档位 Index 分未变，单次成本/耗时/首 token 延迟持续抖动不当新分；新卡只记录精确型号与官方 Index，API 单价、评级、TB/SWE 留空，v4.3 历史值 null。生成 _rank_review_2026-12-02.json；RANK_UPDATED/CHECKED=12-02。 2026-12-03 复核：Artificial Analysis 官方当前榜两次独立读取一致，前20项精确型号/推理档位/智能 Index 分与库内 12-02 选录逐项一致（榜首 Claude Fable 5.2 (max)=65）；单次任务成本/耗时/首 token 延迟持续实时抖动，不当作新分数写入。RANK_CHECKED 滚至 12-03，RANK_UPDATED 维持 12-02。"
+window.RANK_CHECK_NOTE = "11月20日核对 Artificial Analysis 官网默认榜单，更新前20项及原站型号档位，并补充基准任务成本、耗时、首个答案 token 延迟和上下文。模型卡沿用此前有单独证据的采样，历史基准与工具评级仍按原口径展示。 2026-11-24 复核：官网当前榜前20项精确型号/推理档位/智能 Index 分与库内 11-20 选录逐项一致（榜首 Claude Fable 5.2 (max)=65），无新模型、无新 Index 分；单次任务的成本/耗时/首 token 延迟自身实时抖动，未当作新分数写入。RANK_CHECKED 滚至 11-24，UPDATED 维持 11-20。 2026-11-25 真更新：独立读取 Artificial Analysis 官方当前榜两次，5 个精确型号/推理档位的 Index 分发生变化（Gemini 4 Neon xhigh 61→62、Gemini 4 Argon high 50→51、Kimi K3.1 Pro 46→47、Claude Haiku 5.5 max 36→37、DeepSeek V4.1 Flash 1017 max 33→32），已同步 5 张模型卡与 AA 选录表并生成当日 review；榜首 Fable 5.2 (max)=65 不变。单次任务成本/耗时/首 token 延迟仍属实时抖动，保留 11-20 快照、不冒充今日重测；v4.3/TB/SWE 历史与其余卡片全部保留。 2026-11-26 复核：Artificial Analysis 官方当前榜前20项精确型号/推理档位/Index 分与库内 11-25 选录逐项一致（榜首 Fable 5.2 max=65）；单次任务成本/耗时/延迟实时抖动，不当作新分数写入。RANK_CHECKED 滚至 11-26，RANK_UPDATED 维持 11-25。 2026-11-27 复核：Artificial Analysis 官方当前榜前20项精确型号/推理档位/智能 Index 分与库内 11-25 选录逐项一致（榜首 Fable 5.2 max=65）；单次任务成本/耗时/延迟实时抖动，不当作新分数写入。RANK_CHECKED 滚至 11-27，RANK_UPDATED 维持 11-25。 2026-11-28 复核：Artificial Analysis 官方当前榜前20项精确型号/推理档位/智能 Index 分与库内 11-25 选录逐项一致（榜首 Claude Fable 5.2 (max)=65）；单次任务成本/耗时/延迟持续实时抖动，不当作新分数写入。RANK_CHECKED 滚至 11-28，RANK_UPDATED 维持 11-25。 2026-11-29 复核：Artificial Analysis 官方当前榜前20项精确型号/推理档位/智能 Index 分与库内 11-25 选录逐项一致（榜首 Claude Fable 5.2 (max)=65）；单次任务成本/耗时/首 token 延迟实时抖动，不当作新分数写入。RANK_CHECKED 滚至 11-29，RANK_UPDATED 维持 11-25。 2026-12-01 真更新：两次独立读取 Artificial Analysis 官方当前榜，榜首仍 Claude Fable 5.2 (max)=65，其余既有型号 Index 分未变；官方前20新出现「Step 5」=40（与库内 Step 5 Preview=29 为不同型号），已新增独立模型卡并替换 AA 选录第15行，GLM-5.3 (max)=32 仍在官方榜（第21位）且模型卡与历史分完整保留，仅按当前前20口径退出选录。新卡仅精确型号/Index 分有据，API 价格、评级、TB/SWE 留空不编，v4.3 历史值 null。新行单次任务成本/耗时/延迟来自当日官方读数，其余行仍沿用 11-20 快照，不把抖动当新分。生成 _rank_review_2026-12-01.json，aaApplied 与选录逐项一致；RANK_UPDATED/CHECKED=12-01。 2026-12-02 真更新：Artificial Analysis 官方当前榜前20新增 Amazon Ergo=38（第16位，与库内既有型号不重复），已新增独立模型卡并插入 AA 选录；DeepSeek V4.1 Flash 1017 (max)=32 官方降至第21位，按当前前20口径退出选录但卡片与历史分保留，GLM-5.3 (max)=32 官方第22位同样保留卡片。其余既有型号/推理档位 Index 分未变，单次成本/耗时/首 token 延迟持续抖动不当新分；新卡只记录精确型号与官方 Index，API 单价、评级、TB/SWE 留空，v4.3 历史值 null。生成 _rank_review_2026-12-02.json；RANK_UPDATED/CHECKED=12-02。 2026-12-03 复核：Artificial Analysis 官方当前榜两次独立读取一致，前20项精确型号/推理档位/智能 Index 分与库内 12-02 选录逐项一致（榜首 Claude Fable 5.2 (max)=65）；单次任务成本/耗时/首 token 延迟持续实时抖动，不当作新分数写入。RANK_CHECKED 滚至 12-03，RANK_UPDATED 维持 12-02。 2026-12-05 真更新：Artificial Analysis 官方当前榜两次 WebFetch 独立读取一致，前20新增 MiniMax-M4=47（第12位）与 GLM-5.4 (max)=42（第16位），均已新增独立模型卡并插入 AA 选录；Grok 4.7 (xhigh)=35 与 Tencent Hy4=35 降至官方第21/22位，按前20口径退出选录但卡片与历史分保留。其余既有型号/档位 Index 分未变，单次成本/耗时/首 token 延迟实时抖动不当新分；新卡仅精确型号与官方 Index 有据，API 单价、评级、TB/SWE 留空，v4.3 历史值 null。生成 _rank_review_2026-12-05.json；RANK_UPDATED/CHECKED=12-05。"

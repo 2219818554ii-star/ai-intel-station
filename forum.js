@@ -11,7 +11,8 @@
 /* 2026-12-02 抽样：B站 view API 完整浏览器请求头请求 BV1va4y1s7k8 与 BV1Az4y1v7Z8 均返回 HTTP 412 / code -412，无完整官方响应；不更新任何逐条播放数与采集日，不生成当日证据文件，不声称全部视频可播，只滚 CHECKED。 */
 /* 2026-12-03 抽样：B站 view API 完整请求头读取 BV1va4y1s7k8，HTTP 200 / apiCode 0，BV/标题与库内一致；仅该条 play 3678663→3679475 与逐条采集日更新为 12-03，证据见 _forum_plays_2026-12-03.json；其余条目保留原日期，不称全量同期刷新或全片可播。 */
 /* 2026-12-04 抽样：B站 view API 完整请求头读取 BV1va4y1s7k8，HTTP 200 / apiCode 0，BV/标题与库内一致；仅该条 play 3679475→3679730 与逐条采集日更新为 12-04，证据见 _forum_plays_2026-12-04.json；其余条目保留原日期，不称全量同期刷新或全片可播。 */
-window.FORUM_CHECKED = "2026-12-04";
+/* 2026-12-05 抽样：B站 view API 完整请求头读取 BV1va4y1s7k8，HTTP 200 / apiCode 0，BV/标题与库内一致；仅该条 play 3679730→3679982 与逐条采集日更新为 2026-12-05，证据见 _forum_plays_2026-12-05.json；其余条目保留原日期，不称全量同期刷新或全片可播。 */
+window.FORUM_CHECKED = "2026-12-05";
 /* 2026-11-25 抽样复核：B站官方 view API 以完整浏览器请求头读取 BV1Az4y1v7Z8，HTTP 200 / apiCode 0，标题与计数可读；未逐条验证全部视频，单条 playCapturedAt 与 FORUM_PLAY_CAPTURED_AT 不动，只滚 CHECKED。 */
 /* 2026-11-28 抽样：B站 view API 以完整浏览器请求头请求 BV1Az4y1v7Z8 返回 HTTP 412，无完整官方响应；未更新任何逐条播放数与采集日，不断言全部视频可播，只滚 CHECKED。 */
 /* 2026-11-29 抽样：B站 view API 完整请求头读取 BV1va4y1s7k8，HTTP 200 / apiCode 0，标题与计数一致；仅该条 play 与逐条采集日更新为 11-29，其余条目保留原日期，不称全量同期刷新或全片可播。 */
@@ -23,7 +24,7 @@ window.FORUM_CATS = ["名人与企业家","国学讲坛","阳明心学"];
 window.FORUM_SERIES = [
   {cat:"名人与企业家", who:"马云", desc:"创业经历、教育与经营主题的演讲和访谈。优先从完整演讲入手，再看短剪辑。", vids:[
     {"t":"马云斯坦福演讲：世界在改变 你要采取行动","bvid":"BV1Az4y1v7Z8","up":"识君SHIJUN","dur":"34:39","play":211986,"pageCount":1,"durationSeconds":2079,"metadataCheckedAt":"2026-10-22","playCapturedAt":"2026-11-06"},
-    {"t":"马云在上海外滩金融峰会上的演讲，内容劲爆，火力全开。","bvid":"BV1va4y1s7k8","up":"小娃放牛","dur":"21:30","play":3679730,"pageCount":1,"durationSeconds":1290,"metadataCheckedAt":"2026-10-22","playCapturedAt":"2026-12-04"},
+    {"t":"马云在上海外滩金融峰会上的演讲，内容劲爆，火力全开。","bvid":"BV1va4y1s7k8","up":"小娃放牛","dur":"21:30","play":3679982,"pageCount":1,"durationSeconds":1290,"metadataCheckedAt":"2026-10-22","playCapturedAt":"2026-12-05"},
     {"t":"2020年！马云，首次直播谈论 当代年轻人压力。","bvid":"BV17z4y1R7Wm","up":"云中方知雾","dur":"5:30","play":294571,"pageCount":1,"durationSeconds":330,"metadataCheckedAt":"2026-10-22","playCapturedAt":"2026-11-06"},
     {"t":"【马云】想看十年前马云的演讲吗？极其经典并有预见性的演讲","bvid":"BV1Fx411t758","up":"從吾遊","dur":"72:35","play":149556,"pageCount":2,"durationSeconds":4355,"metadataCheckedAt":"2026-10-22","playCapturedAt":"2026-11-06"},
     {"t":"马云演讲全集","bvid":"BV1PM411i7F3","up":"超越思考","dur":"575:38","play":109463,"pageCount":10,"durationSeconds":34538,"metadataCheckedAt":"2026-10-22","playCapturedAt":"2026-11-06"},
