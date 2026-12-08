@@ -916,6 +916,16 @@ const NEW = [
   { t:`2026年重庆市“宪法宣传周”系列活动启动 主场活动在重庆理工大学举行`, src:`学校`, date:`2026-12-03`, cat:`school`, tag:`news`, col:`学校要闻`,
     url:`https://www.cqut.edu.cn/info/1049/73422.htm`,
     sum:`据学校要闻栏目列表：2026年重庆市“宪法宣传周”系列活动启动，主场活动在重庆理工大学举行，发布日期 2026-12-03；单篇正文今日未逐字读取，具体活动安排以官方原文为准。与已收录的“学宪法 讲宪法”主题班会通知为不同事项，分别保留。` },
+  // ===== 2026-12-08 维护：全栏目逐栏核查，补收 12-08 当日新发 1 条与 12-07 漏收 2 条 =====
+  { t:`关于做好2027年度大学生征兵工作的通知`, src:`人民武装部`, date:`2026-12-08`, cat:`school`, tag:`svc`, col:`学校通知`,
+    url:`https://www.cqut.edu.cn/info/1101/73493.htm`,
+    sum:`来源：学校通知单篇正文（发布日期 2026-12-08，已读取核实）。征集对象为全日制在校生及2027年应届毕业生，报名网站为全国征兵网；男兵上半年报名 2026-12-01 至 2027-02-16 24时、下半年至 2027-08-10 24时，女兵上半年 2027-01-01 至 2027-02-16 24时、下半年 2027-07-01 至 2027-08-10 24时，直招军士 2027年3月下旬开始预报名。研究生毕业生及在校生年龄放宽至26周岁，身高视力与BMI等身体条件按《应征公民体格检查标准》执行；联系人与咨询方式不复述。` },
+  { t:`关于举行第二十一届研究生学术活动月闭幕式的通知`, src:`研究生院`, date:`2026-12-07`, cat:`school`, tag:`grad`, col:`研究生院通知`,
+    url:`https://www.cqut.edu.cn/info/1105/73489.htm`,
+    sum:`据部门通知与研究生院通知列表页正文摘要：第二十一届研究生学术活动月闭幕式定于 2026-12-10 14:30 在花溪校区中山学术报告厅举行，参加范围含相关部门负责人、各学院党政负责人与研究生辅导员、研究生获奖及观礼代表。发布日期 2026-12-07；单篇正文本次 WebFetch 未读到，名单与议程以官方原文为准。` },
+  { t:`关于转发科技部《工业和信息化部关于发布国家重点研发计划“高端科研仪器研制”等9个重点专项2026年度项目申报指南的通知》等10项项目申报指南的通知`, src:`科研院`, date:`2026-12-07`, cat:`school`, tag:`rs`, col:`科研通知`,
+    url:`https://www.cqut.edu.cn/info/1104/73485.htm`,
+    sum:`来源：科研通知单篇正文（发布日期 2026-12-07，已读取核实）。重理工科研字[2026] 357号转发国家重点研发计划“高端科研仪器研制”等10个重点专项2026年度项目申报指南；其中“高端科研仪器研制”等9个专项校内申报截止 2027-01-04 16:00，商业航天关键技术攻关与示范应用专项校内截止 2027-01-05 16:00。指南文件仅供申报参考、严禁转载发布；联系人与电话不复述。` },
 ];
 
 // build final objects, bounded summary for non-verified
@@ -962,7 +972,7 @@ const tagsSrc = '[\n' + tags.map(function(t){
 }).join(',\n') + '\n]';
 const out =
   head +
-  'window.CQUT_UPDATED = "2026-12-07";\n\n' +
+  'window.CQUT_UPDATED = "2026-12-08";\n\n' +
   'window.CQUT_REL_NOTE = "🎯 与我相关：按研究生院/研工部、化工·材料学院、研究生培养与学位、科研项目与成果、化工材料方向、学科竞赛、奖助、文献资源、校园运行等公开信号自动标记（依据 src/tag/标题，规则见 _cqut_relevance.js）；仅作快速定位，不替代逐条阅读，也不隐藏任何通知。";\n\n' +
   'window.CQUT_TAGS = ' + tagsSrc + ';\n\n' +
   'window.CQUT_NOTICES = ' + JSON.stringify(mergedWithRel, null, 2) + ';\n\n' +
@@ -973,6 +983,6 @@ fs.writeFileSync(file, out, 'utf8');
 // full-file syntax validation (catches unterminated comment / broken script)
 new vm.Script(out);
 const relCount = mergedWithRel.filter(n => n.rel === 1).length;
-console.log('syntax OK; total notices now:', merged.length, ' UPDATED=2026-12-07',
+console.log('syntax OK; total notices now:', merged.length, ' UPDATED=2026-12-08',
   ' 与我相关:', relCount, '（强相关', mergedWithRel.filter(n => n.w === 2).length,
   '｜可能相关', mergedWithRel.filter(n => n.w === 1).length, '）');
