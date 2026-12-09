@@ -1,0 +1,131 @@
+{
+  "schema": 2,
+  "checkedAt": "2026-12-09T10:24:05+08:00",
+  "sourceSHA256": "9eb79615ff5f7ac918606ccbabe2a92f3dfd08097e2b38a4bcdbc652acdbfeef",
+  "source": "Eastmoney Tiantian Fund published NAV feed; complete identity-checked responses",
+  "unchangedScope": "Account, cash, stock quotes, performance and other historical profiles.",
+  "observations": [
+    {
+      "code": "012920",
+      "url": "https://fund.eastmoney.com/pingzhongdata/012920.js",
+      "checkedAtTime": "2026-12-09T10:24:05+08:00",
+      "httpStatus": "200",
+      "curlExit": 0,
+      "complete": true,
+      "bytes": 185216,
+      "sha256": "0d270d63254f05136f8288d24dcc80e54af7e17947fc4a52e3965615552dac6a",
+      "sourceName": "易方达全球成长精选混合(QDII)人民币A",
+      "rawLast": {
+        "x": 1796572800000,
+        "y": 3.0414,
+        "equityReturn": -2.04,
+        "unitMoney": ""
+      },
+      "nav": {
+        "unit": 3.0414,
+        "dayPct": -0.0204,
+        "navDate": "2026-12-07"
+      },
+      "completedAt": "2026-12-09T10:24:05+08:00",
+      "before": {
+        "unit": 3.1046,
+        "dayPct": -0.0182,
+        "navDate": "2026-12-04"
+      },
+      "changed": true
+    },
+    {
+      "code": "024480",
+      "url": "https://fund.eastmoney.com/pingzhongdata/024480.js",
+      "checkedAtTime": "2026-12-09T10:24:05+08:00",
+      "httpStatus": "200",
+      "curlExit": 0,
+      "complete": true,
+      "bytes": 51097,
+      "sha256": "3e0ae2b6c41ebab255b52155f96c616082e9823c6a319faea5992d3921e28c97",
+      "sourceName": "财通品质甄选混合A",
+      "rawLast": {
+        "x": 1796659200000,
+        "y": 1.0998,
+        "equityReturn": 1.35,
+        "unitMoney": ""
+      },
+      "nav": {
+        "unit": 1.0998,
+        "dayPct": 0.0135,
+        "navDate": "2026-12-08"
+      },
+      "completedAt": "2026-12-09T10:24:05+08:00",
+      "before": {
+        "unit": 1.0852,
+        "dayPct": -0.0519,
+        "navDate": "2026-12-07"
+      },
+      "changed": true
+    },
+    {
+      "code": "022432",
+      "url": "https://fund.eastmoney.com/pingzhongdata/022432.js",
+      "checkedAtTime": "2026-12-09T10:24:05+08:00",
+      "httpStatus": "200",
+      "curlExit": 0,
+      "complete": true,
+      "bytes": 88319,
+      "sha256": "61c0360d8fb9177e9f402fd292cf6642c450a3b415e61ea326a8bdbc8bd5d93f",
+      "sourceName": "中欧中证A500指数发起A",
+      "rawLast": {
+        "x": 1796659200000,
+        "y": 1.0902,
+        "equityReturn": 1.07,
+        "unitMoney": ""
+      },
+      "nav": {
+        "unit": 1.0902,
+        "dayPct": 0.0107,
+        "navDate": "2026-12-08"
+      },
+      "completedAt": "2026-12-09T10:24:05+08:00",
+      "before": {
+        "unit": 1.0787,
+        "dayPct": -0.0053,
+        "navDate": "2026-12-07"
+      },
+      "changed": true
+    },
+    {
+      "code": "016452",
+      "url": "https://fund.eastmoney.com/pingzhongdata/016452.js",
+      "checkedAtTime": "2026-12-09T10:24:05+08:00",
+      "httpStatus": "200",
+      "curlExit": 0,
+      "complete": true,
+      "bytes": 155134,
+      "sha256": "45ccb2a2ae398f53b8c242bc5782b64714dd9add21592ac64371d2e360b3bf6b",
+      "sourceName": "南方纳斯达克100指数发起(QDII)A",
+      "rawLast": {
+        "x": 1796572800000,
+        "y": 2.0433,
+        "equityReturn": -1.52,
+        "unitMoney": ""
+      },
+      "nav": {
+        "unit": 2.0433,
+        "dayPct": -0.0152,
+        "navDate": "2026-12-07"
+      },
+      "completedAt": "2026-12-09T10:24:05+08:00",
+      "before": {
+        "unit": 2.0748,
+        "dayPct": -0.0246,
+        "navDate": "2026-12-04"
+      },
+      "changed": true
+    }
+  ],
+  "written": true,
+  "publicNAVChanged": true,
+  "checkMetadataWritten": true,
+  "contentUpdatedAt": "2026-12-09",
+  "navAppliedEvidenceDate": "2026-12-09",
+  "accountComparison": "Every pre-existing global equals the baseline except public NAV and explicit check metadata; fixed account and entire cash fixture match."
+}

@@ -1,7 +1,7 @@
 /* AI 情报站 - TED 英语演讲（认知提升 + 英语听力素材） */
 /* 2026-11-15 复核：40 条 TED 为 2026-09-23 策展、2026-11-05 全量核验官网页面（均 HTTP 200）的经典演讲，内容静态、不会过期；本次仅滚 CHECKED、不滚 UPDATED，无新增或下架。 */
 /* 2026-12-02 复核：TED 官网 talks 入口 HTTP 200，本次未逐条重抓 40 条官方演讲页；播放计数、年份与 TED_VIEWS_CAPTURED_AT 保留原值。讲者署名与库内记录不一致仍待独立复核，不据此改身份/年份，只滚 CHECKED。 */
-window.TED_CHECKED = "2026-12-08";
+window.TED_CHECKED = "2026-12-09";
 window.TED_UPDATED = "2026-11-05";
 window.TED_VIEWS_CAPTURED_AT = "2026-11-05";
 /* ============ TED TALKS (curated 2026-09-23，2026-09-28 re-verified；2026-11-05 全量复核40个官网页面并刷新封面图/官网播放量) ============

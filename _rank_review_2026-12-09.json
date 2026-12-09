@@ -1,0 +1,375 @@
+{
+  "checkedAt": "2026-12-09",
+  "method": "2026-12-09 两次独立 WebFetch 读取 Artificial Analysis 官方当前榜，前20精确型号/推理档位/Index 一致：新增 Muse Ember 1.1 (max)=41（第17位），Muse Ember (max)=36 退至榜外；其余型号/档位 Index 未变。单次任务成本/耗时/首 token 延迟实时抖动，旧行沿用 12-05 快照，不当新分；今日榜不可见的旧型号沿用 12-05 独立证据，不称今日重测。官方今日把 MiniMax-M4 标为 MiniMax-M4 Max，分数仍 47 且与 12-05 同一型号，卡片标签保留以免混档。",
+  "transport": [
+    {
+      "url": "https://artificialanalysis.ai/leaderboards/models",
+      "method": "WebFetch official page read (2 independent reads, second with fresh query)",
+      "checkedAt": "2026-12-09",
+      "status": 200,
+      "http": 200,
+      "curlExit": null,
+      "finalURL": "https://artificialanalysis.ai/leaderboards/models",
+      "complete": true,
+      "error": null,
+      "completedAt": "2026-12-09",
+      "note": "两次 WebFetch 返回完整官方榜单，Index 分一致；未声明 curl 直连字节数。"
+    }
+  ],
+  "officialObservations": [
+    {
+      "url": "https://artificialanalysis.ai/leaderboards/models",
+      "method": "WorkBuddy WebFetch official HTML table read (2 independent reads, consistent Index scores)",
+      "observedSelectedRows": [
+        [
+          "Claude Fable 5.2 (max)",
+          65
+        ],
+        [
+          "GPT-6.2 Astra (max)",
+          62
+        ],
+        [
+          "Gemini 4 Neon (xhigh)",
+          62
+        ],
+        [
+          "Gemini 4 Carbon (high)",
+          60
+        ],
+        [
+          "Claude Opus 5.5 (max)",
+          59
+        ],
+        [
+          "GPT-6.2 Sol (max)",
+          57
+        ],
+        [
+          "Claude Sonnet 5.5 (max)",
+          55
+        ],
+        [
+          "Gemini 4 Hydrogen (xhigh)",
+          54
+        ],
+        [
+          "GPT-6.1 Terra (max)",
+          51
+        ],
+        [
+          "Gemini 4 Argon (high)",
+          51
+        ],
+        [
+          "Muse Wonder Full (max)",
+          50
+        ],
+        [
+          "MiniMax-M4",
+          47
+        ],
+        [
+          "Kimi K3.1 Pro",
+          47
+        ],
+        [
+          "Muse Wonder (max)",
+          44
+        ],
+        [
+          "Qwen4 Max",
+          43
+        ],
+        [
+          "GLM-5.4 Max",
+          42
+        ],
+        [
+          "Muse Ember 1.1 (max)",
+          41
+        ],
+        [
+          "Step 5",
+          40
+        ],
+        [
+          "Amazon Ergo",
+          38
+        ],
+        [
+          "Claude Haiku 5.5 (max)",
+          37
+        ]
+      ],
+      "additionalExactModelRows": [
+        [
+          "DeepSeek V4.1 Flash 1017 (max)",
+          32
+        ],
+        [
+          "Claude Fable 5.1 (max)",
+          49
+        ],
+        [
+          "GPT-6 Astra (max)",
+          57
+        ],
+        [
+          "GPT-6.1 Sol (max)",
+          55
+        ],
+        [
+          "Gemini 3.8 Flash (high)",
+          31
+        ],
+        [
+          "Qwen3.8 Max (0902)",
+          34
+        ],
+        [
+          "DeepSeek V4 Pro 0813 (max)",
+          23
+        ],
+        [
+          "MiniMax-M3.1-Flash",
+          29
+        ],
+        [
+          "MiniMax-M3",
+          19
+        ],
+        [
+          "Ling 3.1 Flash 1019",
+          30
+        ],
+        [
+          "MiMo-V2.6-Pro",
+          30
+        ],
+        [
+          "Step 5 Preview",
+          29
+        ],
+        [
+          "Beam 1.0",
+          18
+        ],
+        [
+          "Nemotron 3.5 Super VL",
+          14
+        ],
+        [
+          "Grok 4.7 (xhigh)",
+          35
+        ],
+        [
+          "Tencent Hy4",
+          35
+        ],
+        [
+          "Muse Ember (max)",
+          36
+        ]
+      ]
+    }
+  ],
+  "aaVersion": "5.0",
+  "aaApplied": [
+    [
+      "Claude Fable 5.2 Max, Default Fallback",
+      65,
+      "$26.54",
+      "41.5",
+      "249.47",
+      "1M"
+    ],
+    [
+      "GPT-6.2 Astra Max",
+      62,
+      "$4.00",
+      "14.3",
+      "203.16",
+      "1M"
+    ],
+    [
+      "Gemini 4 Neon Xhigh",
+      62,
+      "$6.44",
+      "21.5",
+      "56.51",
+      "1M"
+    ],
+    [
+      "Gemini 4 Carbon High",
+      60,
+      "$7.76",
+      "39.8",
+      "74.48",
+      "1M"
+    ],
+    [
+      "Claude Opus 5.5 Max, Default Fallback",
+      59,
+      "$10.04",
+      "25.7",
+      "370.63",
+      "1M"
+    ],
+    [
+      "GPT-6.2 Sol Max",
+      57,
+      "$1.01",
+      "9.4",
+      "80.62",
+      "1M"
+    ],
+    [
+      "Claude Sonnet 5.5 Max, Default Fallback",
+      55,
+      "$10.02",
+      "32.9",
+      "273.44",
+      "1M"
+    ],
+    [
+      "Gemini 4 Hydrogen Xhigh",
+      54,
+      "$3.16",
+      "15.7",
+      "51.32",
+      "1M"
+    ],
+    [
+      "GPT-6.1 Terra Max",
+      51,
+      "$0.96",
+      "16.2",
+      "175.31",
+      "1M"
+    ],
+    [
+      "Gemini 4 Argon High",
+      51,
+      "$4.97",
+      "28.7",
+      "47.12",
+      "1M"
+    ],
+    [
+      "Muse Wonder Full Max",
+      50,
+      "--",
+      "--",
+      "--",
+      "1M"
+    ],
+    [
+      "MiniMax-M4",
+      47,
+      "$1.74",
+      "16.9",
+      "56.53",
+      "1M"
+    ],
+    [
+      "Kimi K3.1 Pro",
+      47,
+      "$3.68",
+      "39.7",
+      "162.76",
+      "1M"
+    ],
+    [
+      "Muse Wonder Max",
+      44,
+      "$6.95",
+      "14.1",
+      "20.92",
+      "1M"
+    ],
+    [
+      "Qwen4 Max",
+      43,
+      "$3.27",
+      "29.8",
+      "136.30",
+      "984k"
+    ],
+    [
+      "GLM-5.4 Max",
+      42,
+      "$5.08",
+      "14.9",
+      "29.59",
+      "1M"
+    ],
+    [
+      "Muse Ember 1.1 Max",
+      41,
+      "$0.0773",
+      "4.3",
+      "8.99",
+      "1M"
+    ],
+    [
+      "Step 5",
+      40,
+      "$1.48",
+      "7.6",
+      "29.24",
+      "1M"
+    ],
+    [
+      "Amazon Ergo",
+      38,
+      "$1.67",
+      "6.8",
+      "15.47",
+      "1M"
+    ],
+    [
+      "Claude Haiku 5.5 Max",
+      37,
+      "$0.41",
+      "14.8",
+      "183.69",
+      "1M"
+    ]
+  ],
+  "previousContentUpdatedAt": "2026-12-05",
+  "previousEvidence": "_rank_review_2026-12-05.json",
+  "newModels": [
+    {
+      "name": "Muse Ember 1.1",
+      "iaaModel": "Muse Ember 1.1 (max)",
+      "iaa": 41,
+      "officialRank": 17,
+      "evidence": "2026-12-09 两次官方当前榜读取一致"
+    }
+  ],
+  "modelChanges": [],
+  "selectionChanges": {
+    "added": [
+      [
+        "Muse Ember 1.1 (max)",
+        41
+      ]
+    ],
+    "removedFromTop20": [
+      [
+        "Muse Ember (max)",
+        36
+      ]
+    ],
+    "note": "退出前20仅为官方排序口径变化，卡片与历史分完整保留；Muse Ember 1.1 与 Muse Ember 是不同型号，不合并。"
+  },
+  "protected": {
+    "aaHistory": "unchanged (v4.3, 2026-10-27 baseline)",
+    "tb_swe_swe_pro": "unchanged historical baselines",
+    "tools_combos": "unchanged",
+    "oldCards": "all 50 previous cards retained"
+  },
+  "expectedModelCount": 51,
+  "written": true
+}
