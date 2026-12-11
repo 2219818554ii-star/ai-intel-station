@@ -1,5 +1,5 @@
 // 仅官方渠道元数据与独立导读；证据见 _magazines_sources_a/b.json。
-window.MAGAZINES_CHECKED = "2026-12-10";
+window.MAGAZINES_CHECKED = "2026-12-11";
 window.MAGAZINES = [
   {
     "id": "shangjie",
@@ -14,10 +14,10 @@ window.MAGAZINES = [
     "feedUrl": "https://www.pedaily.cn/media/m439",
     "note": "官方账号入驻投资界；目前可核实列表以往期文章为主，以下保留原发布日期。",
     "accent": "#9f272b",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "status": "ok",
     "sourceNote": "官方账号入驻投资界；目前可核实列表以往期文章为主，以下保留原发布日期。",
-    "lastSuccessAt": "2026-12-10",
+    "lastSuccessAt": "2026-12-11",
     "language": "zh"
   },
   {
@@ -32,11 +32,11 @@ window.MAGAZINES = [
     "feedUrl": "https://www.lifeweek.com.cn/magazine?magazineid=1",
     "note": "单篇未明确发布日期时留空，不以期刊出版日代填。数字刊可看导读，全文可能需要订阅。",
     "accent": "#be312f",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "status": "ok",
     "sourceNote": "单篇未明确发布日期时留空，不以期刊出版日代填。数字刊可看导读，全文可能需要订阅。",
     "language": "zh",
-    "lastSuccessAt": "2026-12-10"
+    "lastSuccessAt": "2026-12-11"
   },
   {
     "id": "yimagazine",
@@ -50,10 +50,10 @@ window.MAGAZINES = [
     "feedUrl": "https://www.yicai.com/api/ajax/getlistbypid?page=1&pagesize=30&id=55&type=3",
     "note": "原《第一财经周刊》，现名《第一财经》YiMagazine，为月刊。可看导读，全文依官方提示订阅。",
     "accent": "#153f75",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "status": "ok",
     "sourceNote": "原《第一财经周刊》，现名《第一财经》YiMagazine，为月刊。可看导读，全文依官方提示订阅。",
-    "lastSuccessAt": "2026-12-10",
+    "lastSuccessAt": "2026-12-11",
     "language": "zh"
   },
   {
@@ -69,7 +69,7 @@ window.MAGAZINES = [
     "feedUrl": "https://boyamedia.com/category-rw/",
     "note": "来自博雅天下官方频道。自动核查遇到空页面时保留已核实内容；不同网络访问情况可能不同。 本次自动核查未成功，保留已核实文章。",
     "accent": "#383e49",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "status": "unavailable",
     "sourceNote": "来自博雅天下官方频道。自动核查遇到空页面时保留已核实内容；不同网络访问情况可能不同。",
     "language": "zh"
@@ -87,7 +87,7 @@ window.MAGAZINES = [
     "feedUrl": "https://boyamedia.com/category-bk/",
     "note": "来自博雅天下官方频道。自动核查遇到空页面时保留已核实内容；不同网络访问情况可能不同。 本次自动核查未成功，保留已核实文章。",
     "accent": "#be6a26",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "status": "unavailable",
     "sourceNote": "来自博雅天下官方频道。自动核查遇到空页面时保留已核实内容；不同网络访问情况可能不同。",
     "language": "zh"
@@ -104,7 +104,7 @@ window.MAGAZINES = [
     "feedUrl": "https://www.globalpeople.com.cn/",
     "note": "正式刊名《环球人物》。标题与日期已通过官方索引核实，原站直接访问可能受限。 本次自动核查未成功，保留已核实文章。",
     "accent": "#297274",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "status": "unavailable",
     "sourceNote": "正式刊名《环球人物》。标题与日期已通过官方索引核实，原站直接访问可能受限。",
     "language": "zh"
@@ -123,9 +123,9 @@ window.MAGAZINES = [
     "accent": "#b92836",
     "language": "zh",
     "parser": "cn",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "status": "ok",
-    "lastSuccessAt": "2026-12-10",
+    "lastSuccessAt": "2026-12-11",
     "sourceNote": "仅收官方新闻频道；品牌观察推广稿不纳入。"
   },
   {
@@ -142,7 +142,7 @@ window.MAGAZINES = [
     "accent": "#e44052",
     "language": "zh",
     "parser": "cn",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "status": "unavailable",
     "lastSuccessAt": "2026-11-29",
     "sourceNote": "官方 apex 站点可访问；专栏含历史精选，日期按原发布时间。"
@@ -161,9 +161,9 @@ window.MAGAZINES = [
     "accent": "#c54733",
     "language": "zh",
     "parser": "cn",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "status": "ok",
-    "lastSuccessAt": "2026-12-10",
+    "lastSuccessAt": "2026-12-11",
     "sourceNote": "从官网提取题名和文章页明确日期。"
   },
   {
@@ -180,9 +180,9 @@ window.MAGAZINES = [
     "accent": "#194988",
     "language": "zh",
     "parser": "cn",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "status": "ok",
-    "lastSuccessAt": "2026-12-10",
+    "lastSuccessAt": "2026-12-11",
     "sourceNote": "部分原文需订阅；仅显示元数据并链接官网。"
   },
   {
@@ -199,9 +199,9 @@ window.MAGAZINES = [
     "accent": "#287084",
     "language": "zh",
     "parser": "cn",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "status": "ok",
-    "lastSuccessAt": "2026-12-10",
+    "lastSuccessAt": "2026-12-11",
     "sourceNote": "原文可能需要财新订阅；不绕过付费墙。"
   },
   {
@@ -218,9 +218,9 @@ window.MAGAZINES = [
     "accent": "#296d52",
     "language": "zh",
     "parser": "cn",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "status": "ok",
-    "lastSuccessAt": "2026-12-10",
+    "lastSuccessAt": "2026-12-11",
     "sourceNote": "新闻周报；部分文章有会员阅读限制。"
   },
   {
@@ -236,9 +236,9 @@ window.MAGAZINES = [
     "note": "英文原文；本站仅收录标题、时间和官方链接，全文访问及订阅要求以官网提示为准。",
     "accent": "#a93329",
     "language": "en",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "status": "ok",
-    "lastSuccessAt": "2026-12-10",
+    "lastSuccessAt": "2026-12-11",
     "sourceNote": "英文原文；本站仅收录标题、时间和官方链接，全文访问及订阅要求以官网提示为准。",
     "parser": "rss",
     "feedUrls": [
@@ -258,9 +258,9 @@ window.MAGAZINES = [
     "note": "英文原文；本站仅收录标题、时间和官方链接，全文访问及订阅要求以官网提示为准。",
     "accent": "#d2222a",
     "language": "en",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "status": "ok",
-    "lastSuccessAt": "2026-12-10",
+    "lastSuccessAt": "2026-12-11",
     "sourceNote": "英文原文；本站仅收录标题、时间和官方链接，全文访问及订阅要求以官网提示为准。",
     "parser": "rss",
     "feedUrls": [
@@ -280,9 +280,9 @@ window.MAGAZINES = [
     "note": "英文原文；本站仅收录标题、时间和官方链接，全文访问及订阅要求以官网提示为准。",
     "accent": "#267e9a",
     "language": "en",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "status": "ok",
-    "lastSuccessAt": "2026-12-10",
+    "lastSuccessAt": "2026-12-11",
     "sourceNote": "英文原文；本站仅收录标题、时间和官方链接，全文访问及订阅要求以官网提示为准。",
     "parser": "rss",
     "feedUrls": [
@@ -303,7 +303,7 @@ window.MAGAZINES = [
     "note": "英文原文；本站仅收录标题、时间和官方链接，全文访问及订阅要求以官网提示为准。 本次自动核查未成功，保留已核实文章。",
     "accent": "#c33229",
     "language": "en",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "status": "unavailable",
     "lastSuccessAt": "2026-12-07",
     "sourceNote": "英文原文；本站仅收录标题、时间和官方链接，全文访问及订阅要求以官网提示为准。",
@@ -325,7 +325,7 @@ window.MAGAZINES = [
     "note": "英文原文；本站仅收录标题、时间和官方链接，全文访问及订阅要求以官网提示为准。 本次自动核查未成功，保留已核实文章。",
     "accent": "#d02a25",
     "language": "en",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "status": "unavailable",
     "lastSuccessAt": "2026-12-07",
     "sourceNote": "英文原文；本站仅收录标题、时间和官方链接，全文访问及订阅要求以官网提示为准。",
@@ -348,9 +348,9 @@ window.MAGAZINES = [
     "note": "英文原文；本站仅收录标题、时间和官方链接，全文访问及订阅要求以官网提示为准。",
     "accent": "#aa6c22",
     "language": "en",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "status": "ok",
-    "lastSuccessAt": "2026-12-10",
+    "lastSuccessAt": "2026-12-11",
     "sourceNote": "英文原文；本站仅收录标题、时间和官方链接，全文访问及订阅要求以官网提示为准。",
     "parser": "rss",
     "feedUrls": [
@@ -372,9 +372,9 @@ window.MAGAZINES = [
     "note": "英文原文；官方说明提供免费可读的科学报道。热门依据官网过去一周 Most Read Articles，不代表全网热度。",
     "accent": "#286c8d",
     "language": "en",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "status": "ok",
-    "lastSuccessAt": "2026-12-10",
+    "lastSuccessAt": "2026-12-11",
     "sourceNote": "英文原文；官方说明提供免费可读的科学报道。热门依据官网过去一周 Most Read Articles，不代表全网热度。",
     "parser": "rss",
     "feedUrls": [
@@ -394,7 +394,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://news.pedaily.cn/202504/549033.shtml",
     "publishedAt": "2025-04-28",
     "summary": "从钢琴行业案例，观察需求变化与企业转型。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "archive": true,
     "featuredReason": "以往期行业案例观察需求变化；先核对原日期，再思考哪些问题仍值得参考。",
     "featuredPriority": 43
@@ -405,7 +405,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://news.pedaily.cn/202405/534446.shtml",
     "publishedAt": "2024-05-24",
     "summary": "沿着折扣零售的选品与供应链，拆解一家企业的经营路径。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "archive": true
   },
   {
@@ -414,7 +414,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://news.pedaily.cn/202403/531673.shtml",
     "publishedAt": "2024-03-27",
     "summary": "据标题的阅读切入点：《100亿的福耀科技大学，藏着曹德旺的什么企图？》。区分个体经验、调查结果与教育主张；关注年龄、家庭及制度背景，避免把单一案例变成对所有人的要求。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -423,7 +423,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://news.pedaily.cn/202403/530654.shtml",
     "publishedAt": "2024-03-05",
     "summary": "据标题的阅读切入点：《2024年，谁能拿到投资机构的钱？》。核对收入、利润、现金流与估值各自的口径；关注风险由谁承担以及信息是否完整，不从报道直接推出交易决定。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -432,7 +432,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://news.pedaily.cn/202402/530448.shtml",
     "publishedAt": "2024-02-29",
     "summary": "据标题的阅读切入点：《价格战杀疯了，燃油车苦撑》。从产品、成本与渠道三处看竞争；核对销量和利润的口径及时间范围，思考技术路线变化如何传到企业经营。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -441,7 +441,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://news.pedaily.cn/202402/530247.shtml",
     "publishedAt": "2024-02-26",
     "summary": "据标题的阅读切入点：《李宁，真急了》。观察需求、定价、渠道与品牌定位如何相互作用；区分个别案例和市场趋势，核对数据时间及样本范围。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -450,7 +450,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://news.pedaily.cn/202402/530139.shtml",
     "publishedAt": "2024-02-23",
     "summary": "据标题的阅读切入点：《2024年，第一家停产的新能源汽车出现了》。从产品、成本与渠道三处看竞争；核对销量和利润的口径及时间范围，思考技术路线变化如何传到企业经营。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -459,7 +459,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://news.pedaily.cn/202307/517233.shtml",
     "publishedAt": "2023-07-10",
     "summary": "据标题的阅读切入点：《3年狂飙900亿，恐怖的极兔》。核对商业模式、成本与利益分配；把案例叙述和数据证据分开，观察结论适用于什么市场与时间范围。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -468,7 +468,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.lifeweek.com.cn/article/275947",
     "publishedAt": null,
     "summary": "据标题的阅读切入点：《友谊，成年人的新课题》。从作者选取的细节与观察角度入手；区分个人体验、文化解释与普遍判断，记录一个与你自身经验相关的问题。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -477,7 +477,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.lifeweek.com.cn/article/275952",
     "publishedAt": null,
     "summary": "据标题的阅读切入点：《更柔软的“兄弟情”》。从作者选取的细节与观察角度入手；区分个人体验、文化解释与普遍判断，记录一个与你自身经验相关的问题。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -486,7 +486,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.lifeweek.com.cn/article/275955",
     "publishedAt": null,
     "summary": "据标题的阅读切入点：《儿童艺术馆：当成人把世界交给孩子》。区分个体经验、调查结果与教育主张；关注年龄、家庭及制度背景，避免把单一案例变成对所有人的要求。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -495,7 +495,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.lifeweek.com.cn/article/275957",
     "publishedAt": null,
     "summary": "据标题的阅读切入点：《Beyond叶世荣：从鼓手到歌手，理想主义的延续》。从作者选取的细节与观察角度入手；区分个人体验、文化解释与普遍判断，记录一个与你自身经验相关的问题。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -795,7 +795,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.yicai.com/vip/news/103472997.html",
     "publishedAt": "2026-12-10",
     "summary": "据标题的阅读切入点：《2026情绪词典》。核对商业模式、成本与利益分配；把案例叙述和数据证据分开，观察结论适用于什么市场与时间范围。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -804,7 +804,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.yicai.com/vip/news/103472986.html",
     "publishedAt": "2026-12-10",
     "summary": "据标题的阅读切入点：《有钱没钱，都吃点有意思的》。核对商业模式、成本与利益分配；把案例叙述和数据证据分开，观察结论适用于什么市场与时间范围。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -813,7 +813,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.yicai.com/vip/news/103472980.html",
     "publishedAt": "2026-12-10",
     "summary": "据标题的阅读切入点：《夺回观影选择权》。核对商业模式、成本与利益分配；把案例叙述和数据证据分开，观察结论适用于什么市场与时间范围。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -822,7 +822,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.yicai.com/vip/news/103472974.html",
     "publishedAt": "2026-12-10",
     "summary": "据标题的阅读切入点：《普通人，“备战奥运”》。核对商业模式、成本与利益分配；把案例叙述和数据证据分开，观察结论适用于什么市场与时间范围。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -831,7 +831,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.yicai.com/vip/news/103472961.html",
     "publishedAt": "2026-12-10",
     "summary": "据标题的阅读切入点：《少点AI味，多点活人感行吗？》。核对商业模式、成本与利益分配；把案例叙述和数据证据分开，观察结论适用于什么市场与时间范围。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -840,7 +840,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.yicai.com/vip/news/103472954.html",
     "publishedAt": "2026-12-10",
     "summary": "据标题的阅读切入点：《2027已排期》。核对商业模式、成本与利益分配；把案例叙述和数据证据分开，观察结论适用于什么市场与时间范围。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -849,7 +849,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.yicai.com/vip/news/103472953.html",
     "publishedAt": "2026-12-10",
     "summary": "据标题的阅读切入点：《付鹏：你的肉身是你最大的资产》。核对商业模式、成本与利益分配；把案例叙述和数据证据分开，观察结论适用于什么市场与时间范围。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -858,7 +858,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.yicai.com/vip/news/103472948.html",
     "publishedAt": "2026-12-10",
     "summary": "据标题的阅读切入点：《卫哲：我希望2027年不要再放大“AI泡沫论”》。核对商业模式、成本与利益分配；把案例叙述和数据证据分开，观察结论适用于什么市场与时间范围。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -867,7 +867,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.yicai.com/vip/news/103472944.html",
     "publishedAt": "2026-12-10",
     "summary": "据标题的阅读切入点：《吴延晖：寻求有意义的闲暇》。核对商业模式、成本与利益分配；把案例叙述和数据证据分开，观察结论适用于什么市场与时间范围。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -876,7 +876,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.yicai.com/vip/news/103472937.html",
     "publishedAt": "2026-12-10",
     "summary": "据标题的阅读切入点：《超纲的2026，想对2027说什么？》。核对商业模式、成本与利益分配；把案例叙述和数据证据分开，观察结论适用于什么市场与时间范围。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -885,7 +885,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.yicai.com/vip/news/103472927.html",
     "publishedAt": "2026-12-10",
     "summary": "据标题的阅读切入点：《经营潮流，东方明珠的新生意》。核对商业模式、成本与利益分配；把案例叙述和数据证据分开，观察结论适用于什么市场与时间范围。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -894,7 +894,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.yicai.com/vip/news/103472905.html",
     "publishedAt": "2026-12-10",
     "summary": "据标题的阅读切入点：《Anthropic：新王上位》。核对商业模式、成本与利益分配；把案例叙述和数据证据分开，观察结论适用于什么市场与时间范围。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -903,7 +903,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.yicai.com/vip/news/103472902.html",
     "publishedAt": "2026-12-10",
     "summary": "据标题的阅读切入点：《银行门口为什么有狮子？》。核对商业模式、成本与利益分配；把案例叙述和数据证据分开，观察结论适用于什么市场与时间范围。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -912,7 +912,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.yicai.com/vip/news/103472887.html",
     "publishedAt": "2026-12-10",
     "summary": "据标题的阅读切入点：《苏黎世的活法》。核对商业模式、成本与利益分配；把案例叙述和数据证据分开，观察结论适用于什么市场与时间范围。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -921,7 +921,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.yicai.com/vip/news/103472881.html",
     "publishedAt": "2026-12-10",
     "summary": "据标题的阅读切入点：《AI、诗歌与村上春树》。区分模型能力、产品体验与商业承诺；核对具体任务、比较基线、数据限制与使用成本，避免把演示当成普遍能力。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -930,7 +930,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.yicai.com/vip/news/103472879.html",
     "publishedAt": "2026-12-10",
     "summary": "据标题的阅读切入点：《小心那只抓苍蝇的橘猫》。核对商业模式、成本与利益分配；把案例叙述和数据证据分开，观察结论适用于什么市场与时间范围。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -939,7 +939,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.yicai.com/vip/news/103472878.html",
     "publishedAt": "2026-12-10",
     "summary": "据标题的阅读切入点：《奢侈品品牌找运动鞋疯狂联名意味着什么？》。观察需求、定价、渠道与品牌定位如何相互作用；区分个别案例和市场趋势，核对数据时间及样本范围。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -948,7 +948,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.yicai.com/vip/news/103472873.html",
     "publishedAt": "2026-12-10",
     "summary": "据标题的阅读切入点：《寻找icon》。核对商业模式、成本与利益分配；把案例叙述和数据证据分开，观察结论适用于什么市场与时间范围。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -957,7 +957,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.yicai.com/vip/news/103472865.html",
     "publishedAt": "2026-12-10",
     "summary": "据标题的阅读切入点：《在泡沫与末日之外》。核对商业模式、成本与利益分配；把案例叙述和数据证据分开，观察结论适用于什么市场与时间范围。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -966,7 +966,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.yicai.com/vip/news/103472860.html",
     "publishedAt": "2026-12-10",
     "summary": "据标题的阅读切入点：《智力之外》。核对商业模式、成本与利益分配；把案例叙述和数据证据分开，观察结论适用于什么市场与时间范围。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -975,7 +975,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.yicai.com/vip/news/103472858.html",
     "publishedAt": "2026-12-10",
     "summary": "据标题的阅读切入点：《维护赋予品牌价值的无形资产，对奢侈品公司很重要》。观察需求、定价、渠道与品牌定位如何相互作用；区分个别案例和市场趋势，核对数据时间及样本范围。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -984,7 +984,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.yicai.com/vip/news/103472851.html",
     "publishedAt": "2026-12-10",
     "summary": "据标题的阅读切入点：《手作复兴》。核对商业模式、成本与利益分配；把案例叙述和数据证据分开，观察结论适用于什么市场与时间范围。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -993,7 +993,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.yicai.com/vip/news/103472792.html",
     "publishedAt": "2026-12-10",
     "summary": "据标题的阅读切入点：《红十字、灯船、测候与豆饼，在营口打捞近代往事》。核对商业模式、成本与利益分配；把案例叙述和数据证据分开，观察结论适用于什么市场与时间范围。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -1002,7 +1002,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.yicai.com/vip/news/103472786.html",
     "publishedAt": "2026-12-10",
     "summary": "据标题的阅读切入点：《非洲能否效仿东亚模式》。核对商业模式、成本与利益分配；把案例叙述和数据证据分开，观察结论适用于什么市场与时间范围。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -1011,7 +1011,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.yicai.com/vip/news/103472773.html",
     "publishedAt": "2026-12-10",
     "summary": "据标题的阅读切入点：《你看怎么搞？》。核对商业模式、成本与利益分配；把案例叙述和数据证据分开，观察结论适用于什么市场与时间范围。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -1020,7 +1020,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.yicai.com/vip/news/103472765.html",
     "publishedAt": "2026-12-09",
     "summary": "据标题的阅读切入点：《曹云金：技术可以教，艺术教不了》。核对商业模式、成本与利益分配；把案例叙述和数据证据分开，观察结论适用于什么市场与时间范围。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -1029,7 +1029,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.yicai.com/vip/news/103429769.html",
     "publishedAt": "2026-11-09",
     "summary": "据标题的阅读切入点：《与异常天气共处》。核对商业模式、成本与利益分配；把案例叙述和数据证据分开，观察结论适用于什么市场与时间范围。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -1038,7 +1038,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.yicai.com/vip/news/103429730.html",
     "publishedAt": "2026-11-09",
     "summary": "据标题的阅读切入点：《进博这一场，一财全在场》。核对商业模式、成本与利益分配；把案例叙述和数据证据分开，观察结论适用于什么市场与时间范围。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -1047,7 +1047,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.yicai.com/vip/news/103429727.html",
     "publishedAt": "2026-11-09",
     "summary": "据标题的阅读切入点：《耐克中国，难在渠道之外》。核对商业模式、成本与利益分配；把案例叙述和数据证据分开，观察结论适用于什么市场与时间范围。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -1056,7 +1056,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.yicai.com/vip/news/103429552.html",
     "publishedAt": "2026-11-09",
     "summary": "据标题的阅读切入点：《中国体育明星的商业突破之路》。核对商业模式、成本与利益分配；把案例叙述和数据证据分开，观察结论适用于什么市场与时间范围。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -1599,7 +1599,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.inewsweek.cn/world/2026-12-10/33593.shtml",
     "publishedAt": "2026-12-10",
     "summary": "据标题的阅读切入点：《梁杰财遇害案细节披露，涉案三人都是“问题少年”，两人为情侣》。先整理事件时间线、来源与各方说法；区分报道事实、因果解释和评论，检查是否遗漏关键背景。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -1608,7 +1608,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.inewsweek.cn/world/2026-12-10/33589.shtml",
     "publishedAt": "2026-12-10",
     "summary": "据标题的阅读切入点：《梅德韦杰夫，第三次连任》。先整理事件时间线、来源与各方说法；区分报道事实、因果解释和评论，检查是否遗漏关键背景。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -1617,7 +1617,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.inewsweek.cn/wh/2026-12-10/33591.shtml",
     "publishedAt": "2026-12-10",
     "summary": "据标题的阅读切入点：《“对我来说，缝一条狗和缝一头狮子，没什么不同”》。先整理事件时间线、来源与各方说法；区分报道事实、因果解释和评论，检查是否遗漏关键背景。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -1626,7 +1626,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.inewsweek.cn/society/2026-12-10/33588.shtml",
     "publishedAt": "2026-12-10",
     "summary": "据标题的阅读切入点：《面试、体检、政审、公示全过了，结果“编制没了”》。先整理事件时间线、来源与各方说法；区分报道事实、因果解释和评论，检查是否遗漏关键背景。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -1635,7 +1635,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.inewsweek.cn/society/2026-12-10/33586.shtml",
     "publishedAt": "2026-12-10",
     "summary": "据标题的阅读切入点：《耗时耗力又无人问津，地方政府为什么要一周搞三次？》。先整理事件时间线、来源与各方说法；区分报道事实、因果解释和评论，检查是否遗漏关键背景。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -1644,7 +1644,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.inewsweek.cn/finance/2026-12-10/33590.shtml",
     "publishedAt": "2026-12-10",
     "summary": "据标题的阅读切入点：《黄金跳水，“借钱蹦极”，刺激太诱人了？》。先整理事件时间线、来源与各方说法；区分报道事实、因果解释和评论，检查是否遗漏关键背景。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -1653,7 +1653,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.inewsweek.cn/finance/2026-12-10/33587.shtml",
     "publishedAt": "2026-12-10",
     "summary": "据标题的阅读切入点：《这一行，赚钱规则彻底变了》。核对收入、利润、现金流与估值各自的口径；关注风险由谁承担以及信息是否完整，不从报道直接推出交易决定。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -1662,7 +1662,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.inewsweek.cn/finance/2026-12-10/33581.shtml",
     "publishedAt": "2026-12-10",
     "summary": "据标题的阅读切入点：《一米八网红，自己赚了3亿，散户亏了8成》。核对收入、利润、现金流与估值各自的口径；关注风险由谁承担以及信息是否完整，不从报道直接推出交易决定。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -1671,7 +1671,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.inewsweek.cn/finance/2026-12-10/33580.shtml",
     "publishedAt": "2026-12-10",
     "summary": "据标题的阅读切入点：《迪卡侬被曝多款产品男女不同价》。先整理事件时间线、来源与各方说法；区分报道事实、因果解释和评论，检查是否遗漏关键背景。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -1680,7 +1680,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.inewsweek.cn/world/2026-12-09/33554.shtml",
     "publishedAt": "2026-12-09",
     "summary": "据标题的阅读切入点：《儿子阵亡，老将出马》。先整理事件时间线、来源与各方说法；区分报道事实、因果解释和评论，检查是否遗漏关键背景。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -1689,7 +1689,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.inewsweek.cn/world/2026-12-09/33551.shtml",
     "publishedAt": "2026-12-09",
     "summary": "据标题的阅读切入点：《小泉进次郎妻子驾车撞倒多人，6岁儿子被卷入车底》。先整理事件时间线、来源与各方说法；区分报道事实、因果解释和评论，检查是否遗漏关键背景。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -1698,7 +1698,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.inewsweek.cn/society/2026-12-09/33575.shtml",
     "publishedAt": "2026-12-09",
     "summary": "据标题的阅读切入点：《深夜大火烧毁大学城小吃街，商户发声：“一下子就烧起来，根本救不了”》。区分个体经验、调查结果与教育主张；关注年龄、家庭及制度背景，避免把单一案例变成对所有人的要求。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -1707,7 +1707,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.inewsweek.cn/society/2026-12-09/33574.shtml",
     "publishedAt": "2026-12-09",
     "summary": "据标题的阅读切入点：《“案多人少、审限2个月、还要联动看守所”》。先整理事件时间线、来源与各方说法；区分报道事实、因果解释和评论，检查是否遗漏关键背景。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -1716,7 +1716,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.inewsweek.cn/society/2026-12-09/33557.shtml",
     "publishedAt": "2026-12-09",
     "summary": "据标题的阅读切入点：《幼童从新能源车后方经过，在监控中消失30秒后骨折，车主被判担责》。从产品、成本与渠道三处看竞争；核对销量和利润的口径及时间范围，思考技术路线变化如何传到企业经营。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -1725,7 +1725,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.inewsweek.cn/society/2026-12-09/33552.shtml",
     "publishedAt": "2026-12-09",
     "summary": "据标题的阅读切入点：《国家电网招聘考试，被指与培训机构押题高度重合，多方回应》。区分装机、实际发电与可调度能力；关注供需时段、基础设施和成本由谁承担，再判断方案的适用条件。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -1734,7 +1734,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.inewsweek.cn/society/2026-12-09/33550.shtml",
     "publishedAt": "2026-12-09",
     "summary": "据标题的阅读切入点：《26人不幸遇难，三问吉坑隧道着火事故》。先整理事件时间线、来源与各方说法；区分报道事实、因果解释和评论，检查是否遗漏关键背景。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -1743,7 +1743,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.inewsweek.cn/finance/2026-12-09/33556.shtml",
     "publishedAt": "2026-12-09",
     "summary": "据标题的阅读切入点：《镜头对准女性私密部位，知名品牌紧急道歉》。观察需求、定价、渠道与品牌定位如何相互作用；区分个别案例和市场趋势，核对数据时间及样本范围。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -1752,7 +1752,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.inewsweek.cn/finance/2026-12-09/33555.shtml",
     "publishedAt": "2026-12-09",
     "summary": "据标题的阅读切入点：《一边校园封杀，一边疯狂扩张》。先整理事件时间线、来源与各方说法；区分报道事实、因果解释和评论，检查是否遗漏关键背景。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -1761,7 +1761,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.inewsweek.cn/finance/2026-12-09/33553.shtml",
     "publishedAt": "2026-12-09",
     "summary": "据标题的阅读切入点：《浪琴表向赵丽颖郑重致歉》。先整理事件时间线、来源与各方说法；区分报道事实、因果解释和评论，检查是否遗漏关键背景。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -1770,7 +1770,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.inewsweek.cn/world/2026-12-08/33544.shtml",
     "publishedAt": "2026-12-08",
     "summary": "据标题的阅读切入点：《“群聊门”主角，杀回白宫》。先整理事件时间线、来源与各方说法；区分报道事实、因果解释和评论，检查是否遗漏关键背景。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -1779,7 +1779,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.inewsweek.cn/world/2026-12-08/33542.shtml",
     "publishedAt": "2026-12-08",
     "summary": "据标题的阅读切入点：《内塔尼亚胡下台，还差一步？》。先整理事件时间线、来源与各方说法；区分报道事实、因果解释和评论，检查是否遗漏关键背景。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -1788,7 +1788,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.inewsweek.cn/world/2026-12-08/33533.shtml",
     "publishedAt": "2026-12-08",
     "summary": "据标题的阅读切入点：《明星院士，参选总统》。先梳理事件时间线和各方立场；把已核实事实、当事人说法与作者判断分开，再看制度和历史背景如何影响解释。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -1797,7 +1797,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.inewsweek.cn/world/2026-12-08/33530.shtml",
     "publishedAt": "2026-12-08",
     "summary": "据标题的阅读切入点：《步步惊心，总统和前总统“斗法”》。先梳理事件时间线和各方立场；把已核实事实、当事人说法与作者判断分开，再看制度和历史背景如何影响解释。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -1806,7 +1806,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.inewsweek.cn/world/2026-12-08/33527.shtml",
     "publishedAt": "2026-12-08",
     "summary": "据标题的阅读切入点：《罕见！外交部长官、统一部长官、国情院院长、行政安全部长官同时换人》。先整理事件时间线、来源与各方说法；区分报道事实、因果解释和评论，检查是否遗漏关键背景。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -1815,7 +1815,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.inewsweek.cn/world/2026-12-08/33519.shtml",
     "publishedAt": "2026-12-08",
     "summary": "据标题的阅读切入点：《“极限考问”，黄仁勋回应婚外情细节、安全、接班人……》。先整理事件时间线、来源与各方说法；区分报道事实、因果解释和评论，检查是否遗漏关键背景。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -1824,7 +1824,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.inewsweek.cn/wh/2026-12-08/33545.shtml",
     "publishedAt": "2026-12-08",
     "summary": "据标题的阅读切入点：《顶级豪门，被球迷堵在训练场里》。先整理事件时间线、来源与各方说法；区分报道事实、因果解释和评论，检查是否遗漏关键背景。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -1833,7 +1833,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.inewsweek.cn/wh/2026-12-08/33528.shtml",
     "publishedAt": "2026-12-08",
     "summary": "据标题的阅读切入点：《知名歌手，自证清白》。先整理事件时间线、来源与各方说法；区分报道事实、因果解释和评论，检查是否遗漏关键背景。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -1842,7 +1842,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.inewsweek.cn/society/2026-12-08/33546.shtml",
     "publishedAt": "2026-12-08",
     "summary": "据标题的阅读切入点：《销售员陪客户喝了半斤白酒，不顾提醒仍醉驾，致2死1伤，从无期改判死缓》。先整理事件时间线、来源与各方说法；区分报道事实、因果解释和评论，检查是否遗漏关键背景。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -1851,7 +1851,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.inewsweek.cn/society/2026-12-08/33540.shtml",
     "publishedAt": "2026-12-08",
     "summary": "据标题的阅读切入点：《13岁女童患重度抑郁，住院治疗期间遭患者家属猥亵》。先整理事件时间线、来源与各方说法；区分报道事实、因果解释和评论，检查是否遗漏关键背景。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -1860,7 +1860,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.inewsweek.cn/society/2026-12-08/33539.shtml",
     "publishedAt": "2026-12-08",
     "summary": "据标题的阅读切入点：《多次朝马拉松志愿者吐口水，取消成绩、禁赛就完了？》。先整理事件时间线、来源与各方说法；区分报道事实、因果解释和评论，检查是否遗漏关键背景。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -1869,7 +1869,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.inewsweek.cn/society/2026-12-08/33538.shtml",
     "publishedAt": "2026-12-08",
     "summary": "据标题的阅读切入点：《致两幼童身亡、全身几百处伤口，李某某获刑》。先整理事件时间线、来源与各方说法；区分报道事实、因果解释和评论，检查是否遗漏关键背景。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -1878,7 +1878,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.inewsweek.cn/society/2026-12-08/33529.shtml",
     "publishedAt": "2026-12-08",
     "summary": "据标题的阅读切入点：《26人不幸死于隧道起火事故，“包车企业”2个月前被列入“高风险隐患重点”》。先整理事件时间线、来源与各方说法；区分报道事实、因果解释和评论，检查是否遗漏关键背景。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -1887,7 +1887,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.inewsweek.cn/finance/2026-12-08/33548.shtml",
     "publishedAt": "2026-12-08",
     "summary": "据标题的阅读切入点：《知名女星“盗图”，摄影师道歉就完了？》。先整理事件时间线、来源与各方说法；区分报道事实、因果解释和评论，检查是否遗漏关键背景。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -1896,7 +1896,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.inewsweek.cn/finance/2026-12-08/33536.shtml",
     "publishedAt": "2026-12-08",
     "summary": "据标题的阅读切入点：《52万人，一夜爆仓38亿美元，只因为几句话》。先整理事件时间线、来源与各方说法；区分报道事实、因果解释和评论，检查是否遗漏关键背景。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -1905,7 +1905,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.inewsweek.cn/finance/2026-12-08/33532.shtml",
     "publishedAt": "2026-12-08",
     "summary": "据标题的阅读切入点：《你的基金还好吗？》。核对收入、利润、现金流与估值各自的口径；关注风险由谁承担以及信息是否完整，不从报道直接推出交易决定。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -1914,7 +1914,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.inewsweek.cn/finance/2026-12-08/33531.shtml",
     "publishedAt": "2026-12-08",
     "summary": "据标题的阅读切入点：《桶装水告急，宗馥莉家族成员称娃哈哈集团“没人管”》。先整理事件时间线、来源与各方说法；区分报道事实、因果解释和评论，检查是否遗漏关键背景。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -1923,7 +1923,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.inewsweek.cn/finance/2026-12-08/33526.shtml",
     "publishedAt": "2026-12-08",
     "summary": "据标题的阅读切入点：《被厉娜带火的品牌，豪掷两个亿》。观察需求、定价、渠道与品牌定位如何相互作用；区分个别案例和市场趋势，核对数据时间及样本范围。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -1932,7 +1932,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.inewsweek.cn/finance/2026-12-08/33524.shtml",
     "publishedAt": "2026-12-08",
     "summary": "据标题的阅读切入点：《Prada集团突然更名为1913集团》。先整理事件时间线、来源与各方说法；区分报道事实、因果解释和评论，检查是否遗漏关键背景。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -1941,7 +1941,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.inewsweek.cn/finance/2026-12-08/33523.shtml",
     "publishedAt": "2026-12-08",
     "summary": "据标题的阅读切入点：《这家巨头，卖光也不够交税？多方回应》。先整理事件时间线、来源与各方说法；区分报道事实、因果解释和评论，检查是否遗漏关键背景。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -1950,7 +1950,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.inewsweek.cn/finance/2026-12-08/33520.shtml",
     "publishedAt": "2026-12-08",
     "summary": "据标题的阅读切入点：《178个老人，行程突然中断，底牌翻了》。先整理事件时间线、来源与各方说法；区分报道事实、因果解释和评论，检查是否遗漏关键背景。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -1959,7 +1959,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.inewsweek.cn/finance/2026-12-08/33518.shtml",
     "publishedAt": "2026-12-08",
     "summary": "据标题的阅读切入点：《全球第一背后的困局：国内几乎不用》。先整理事件时间线、来源与各方说法；区分报道事实、因果解释和评论，检查是否遗漏关键背景。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -1968,7 +1968,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.inewsweek.cn/finance/2026-12-08/33517.shtml",
     "publishedAt": "2026-12-08",
     "summary": "据标题的阅读切入点：《单次8000吨！破全球纪录》。先整理事件时间线、来源与各方说法；区分报道事实、因果解释和评论，检查是否遗漏关键背景。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -1977,7 +1977,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.inewsweek.cn/society/2026-12-04/33494.shtml",
     "publishedAt": "2026-12-04",
     "summary": "据标题的阅读切入点：《哀牢山树上挂香蕉喂野生长臂猿？官方回应》。先整理事件时间线、来源与各方说法；区分报道事实、因果解释和评论，检查是否遗漏关键背景。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -1986,7 +1986,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.inewsweek.cn/finance/2026-12-04/33493.shtml",
     "publishedAt": "2026-12-04",
     "summary": "据标题的阅读切入点：《知名CEO或离任，此前品牌多次陷负面舆论风波》。观察需求、定价、渠道与品牌定位如何相互作用；区分个别案例和市场趋势，核对数据时间及样本范围。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -1995,7 +1995,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.inewsweek.cn/finance/2026-12-04/33476.shtml",
     "publishedAt": "2026-12-04",
     "summary": "据标题的阅读切入点：《1000万人排过的餐厅，突然涨价》。先整理事件时间线、来源与各方说法；区分报道事实、因果解释和评论，检查是否遗漏关键背景。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -2040,7 +2040,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.inewsweek.cn/world/2026-12-03/33450.shtml",
     "publishedAt": "2026-12-03",
     "summary": "据标题的阅读切入点：《特朗普，愤怒“打假”》。先整理事件时间线、来源与各方说法；区分报道事实、因果解释和评论，检查是否遗漏关键背景。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -2049,7 +2049,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.inewsweek.cn/world/2026-12-03/33445.shtml",
     "publishedAt": "2026-12-03",
     "summary": "据标题的阅读切入点：《“不倒股神”走了》。先整理事件时间线、来源与各方说法；区分报道事实、因果解释和评论，检查是否遗漏关键背景。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -2121,7 +2121,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.inewsweek.cn/world/2026-12-02/33434.shtml",
     "publishedAt": "2026-12-02",
     "summary": "据标题的阅读切入点：《前总统出庭，“我不认罪”》。先梳理事件时间线和各方立场；把已核实事实、当事人说法与作者判断分开，再看制度和历史背景如何影响解释。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -2130,7 +2130,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.inewsweek.cn/wh/2026-12-02/33431.shtml",
     "publishedAt": "2026-12-02",
     "summary": "据标题的阅读切入点：《亚洲顶流偶像幕后大佬，突然去世》。先整理事件时间线、来源与各方说法；区分报道事实、因果解释和评论，检查是否遗漏关键背景。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -2184,7 +2184,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.inewsweek.cn/wh/2026-12-01/33416.shtml",
     "publishedAt": "2026-12-01",
     "summary": "据标题的阅读切入点：《多件疑似中国被盗青铜器，现身法国拍卖市场》。先整理事件时间线、来源与各方说法；区分报道事实、因果解释和评论，检查是否遗漏关键背景。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -2211,7 +2211,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.inewsweek.cn/world/2026-11-30/33389.shtml",
     "publishedAt": "2026-11-30",
     "summary": "据标题的阅读切入点：《特朗普“最想抓的头目”，抓到了》。先整理事件时间线、来源与各方说法；区分报道事实、因果解释和评论，检查是否遗漏关键背景。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -2220,7 +2220,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.inewsweek.cn/world/2026-11-30/33385.shtml",
     "publishedAt": "2026-11-30",
     "summary": "据标题的阅读切入点：《前总统心腹，“监听总统，密谋叛国”》。先梳理事件时间线和各方立场；把已核实事实、当事人说法与作者判断分开，再看制度和历史背景如何影响解释。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -2229,7 +2229,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.inewsweek.cn/wh/2026-11-30/33383.shtml",
     "publishedAt": "2026-11-30",
     "summary": "据标题的阅读切入点：《恐怖的，来了》。先整理事件时间线、来源与各方说法；区分报道事实、因果解释和评论，检查是否遗漏关键背景。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -2238,7 +2238,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.inewsweek.cn/wh/2026-11-30/33379.shtml",
     "publishedAt": "2026-11-30",
     "summary": "据标题的阅读切入点：《中国男篮，居然输给了沙特？！》。先整理事件时间线、来源与各方说法；区分报道事实、因果解释和评论，检查是否遗漏关键背景。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -3040,7 +3040,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nfpeople.com/article/14434",
     "publishedAt": "2026-12-07",
     "summary": "据标题的阅读切入点：《爷爷的遗产丨逝者》。沿着具体经历和选择阅读；注意叙述者视角及可核实细节，保留人物处境，避免把个体经验当作普遍答案。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -3049,7 +3049,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nfpeople.com/article/14433",
     "publishedAt": "2026-12-07",
     "summary": "据标题的阅读切入点：《《一切如你所见》：你什么都不会看见》。沿着具体经历和选择阅读；注意叙述者视角及可核实细节，保留人物处境，避免把个体经验当作普遍答案。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -3058,7 +3058,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nfpeople.com/article/14432",
     "publishedAt": "2026-12-07",
     "summary": "据标题的阅读切入点：《游戏、迷失与反思 ——走进卡斯滕·霍勒的“怀疑实验室”》。沿着具体经历和选择阅读；注意叙述者视角及可核实细节，保留人物处境，避免把个体经验当作普遍答案。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -3067,7 +3067,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nfpeople.com/article/14431",
     "publishedAt": "2026-12-07",
     "summary": "据标题的阅读切入点：《她是“鬼学家”，最会讲中国鬼故事的外国人》。沿着具体经历和选择阅读；注意叙述者视角及可核实细节，保留人物处境，避免把个体经验当作普遍答案。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -3076,7 +3076,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nfpeople.com/article/14429",
     "publishedAt": "2026-12-07",
     "summary": "据标题的阅读切入点：《“一场巨大的冒险”：40岁单身女子，出国借精生子》。沿着具体经历和选择阅读；注意叙述者视角及可核实细节，保留人物处境，避免把个体经验当作普遍答案。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -3085,7 +3085,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nfpeople.com/article/14428",
     "publishedAt": "2026-12-07",
     "summary": "据标题的阅读切入点：《五个月里的47次地震，把村民的房子震成了危房》。沿着具体经历和选择阅读；注意叙述者视角及可核实细节，保留人物处境，避免把个体经验当作普遍答案。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -3094,7 +3094,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nfpeople.com/article/14427",
     "publishedAt": "2026-12-07",
     "summary": "据标题的阅读切入点：《黄仁勋重返英伟达，为什么反转来得这么快？》。区分模型能力、产品体验与商业承诺；核对具体任务、比较基线、数据限制与使用成本，避免把演示当成普遍能力。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -3103,43 +3103,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nfpeople.com/article/14425",
     "publishedAt": "2026-12-07",
     "summary": "据标题的阅读切入点：《战火中的黎巴嫩孤儿院丨眼界》。沿着具体经历和选择阅读；注意叙述者视角及可核实细节，保留人物处境，避免把个体经验当作普遍答案。",
-    "checkedAt": "2026-12-10",
-    "summaryBasis": "title-and-publication"
-  },
-  {
-    "publication": "nfpeople",
-    "title": "我们从未如此高效地浪费彼此的时间丨维度",
-    "url": "https://www.nfpeople.com/article/14423",
-    "publishedAt": "2026-12-07",
-    "summary": "据标题的阅读切入点：《我们从未如此高效地浪费彼此的时间丨维度》。沿着具体经历和选择阅读；注意叙述者视角及可核实细节，保留人物处境，避免把个体经验当作普遍答案。",
-    "checkedAt": "2026-12-10",
-    "summaryBasis": "title-and-publication"
-  },
-  {
-    "publication": "nfpeople",
-    "title": "乌克兰如何打垮防御森严的刻赤大桥？丨军事",
-    "url": "https://www.nfpeople.com/article/14422",
-    "publishedAt": "2026-12-07",
-    "summary": "据标题的阅读切入点：《乌克兰如何打垮防御森严的刻赤大桥？丨军事》。沿着具体经历和选择阅读；注意叙述者视角及可核实细节，保留人物处境，避免把个体经验当作普遍答案。",
-    "checkedAt": "2026-12-10",
-    "summaryBasis": "title-and-publication"
-  },
-  {
-    "publication": "nfpeople",
-    "title": "回音（20261207）",
-    "url": "https://www.nfpeople.com/article/14421",
-    "publishedAt": "2026-12-07",
-    "summary": "据标题的阅读切入点：《回音（20261207）》。沿着具体经历和选择阅读；注意叙述者视角及可核实细节，保留人物处境，避免把个体经验当作普遍答案。",
-    "checkedAt": "2026-12-10",
-    "summaryBasis": "title-and-publication"
-  },
-  {
-    "publication": "nfpeople",
-    "title": "偶像是精神的力量丨记者手记",
-    "url": "https://www.nfpeople.com/article/14420",
-    "publishedAt": "2026-12-07",
-    "summary": "据标题的阅读切入点：《偶像是精神的力量丨记者手记》。沿着具体经历和选择阅读；注意叙述者视角及可核实细节，保留人物处境，避免把个体经验当作普遍答案。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -3148,7 +3112,43 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nfpeople.com/article/14424",
     "publishedAt": "2026-12-07",
     "summary": "据标题的阅读切入点：《美国加州：巨浪来袭丨眼界》。先梳理事件时间线和各方立场；把已核实事实、当事人说法与作者判断分开，再看制度和历史背景如何影响解释。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
+    "summaryBasis": "title-and-publication"
+  },
+  {
+    "publication": "nfpeople",
+    "title": "我们从未如此高效地浪费彼此的时间丨维度",
+    "url": "https://www.nfpeople.com/article/14423",
+    "publishedAt": "2026-12-07",
+    "summary": "据标题的阅读切入点：《我们从未如此高效地浪费彼此的时间丨维度》。沿着具体经历和选择阅读；注意叙述者视角及可核实细节，保留人物处境，避免把个体经验当作普遍答案。",
+    "checkedAt": "2026-12-11",
+    "summaryBasis": "title-and-publication"
+  },
+  {
+    "publication": "nfpeople",
+    "title": "乌克兰如何打垮防御森严的刻赤大桥？丨军事",
+    "url": "https://www.nfpeople.com/article/14422",
+    "publishedAt": "2026-12-07",
+    "summary": "据标题的阅读切入点：《乌克兰如何打垮防御森严的刻赤大桥？丨军事》。沿着具体经历和选择阅读；注意叙述者视角及可核实细节，保留人物处境，避免把个体经验当作普遍答案。",
+    "checkedAt": "2026-12-11",
+    "summaryBasis": "title-and-publication"
+  },
+  {
+    "publication": "nfpeople",
+    "title": "回音（20261207）",
+    "url": "https://www.nfpeople.com/article/14421",
+    "publishedAt": "2026-12-07",
+    "summary": "据标题的阅读切入点：《回音（20261207）》。沿着具体经历和选择阅读；注意叙述者视角及可核实细节，保留人物处境，避免把个体经验当作普遍答案。",
+    "checkedAt": "2026-12-11",
+    "summaryBasis": "title-and-publication"
+  },
+  {
+    "publication": "nfpeople",
+    "title": "偶像是精神的力量丨记者手记",
+    "url": "https://www.nfpeople.com/article/14420",
+    "publishedAt": "2026-12-07",
+    "summary": "据标题的阅读切入点：《偶像是精神的力量丨记者手记》。沿着具体经历和选择阅读；注意叙述者视角及可核实细节，保留人物处境，避免把个体经验当作普遍答案。",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -3157,7 +3157,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nfpeople.com/article/14419",
     "publishedAt": "2026-11-30",
     "summary": "据标题的阅读切入点：《丁度·巴拉斯：情色的，未必是关键的丨逝者》。沿着具体经历和选择阅读；注意叙述者视角及可核实细节，保留人物处境，避免把个体经验当作普遍答案。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -3166,7 +3166,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nfpeople.com/article/14418",
     "publishedAt": "2026-11-30",
     "summary": "据标题的阅读切入点：《《可能的爱》：剥削埋伏在温情脉脉的体面之下》。沿着具体经历和选择阅读；注意叙述者视角及可核实细节，保留人物处境，避免把个体经验当作普遍答案。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -3175,7 +3175,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nfpeople.com/article/14417",
     "publishedAt": "2026-11-30",
     "summary": "据标题的阅读切入点：《李颖：在洞庭湖的黄昏中，重新看见父母与故乡》。区分个体经验、调查结果与教育主张；关注年龄、家庭及制度背景，避免把单一案例变成对所有人的要求。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -3184,7 +3184,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nfpeople.com/article/14416",
     "publishedAt": "2026-11-30",
     "summary": "据标题的阅读切入点：《张斌：我不是来占有的，我是来流动的》。沿着具体经历和选择阅读；注意叙述者视角及可核实细节，保留人物处境，避免把个体经验当作普遍答案。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -3193,7 +3193,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nfpeople.com/article/14415",
     "publishedAt": "2026-11-30",
     "summary": "据标题的阅读切入点：《游戏工业王冠上的GTA回到了它忠实的罪恶都市》。沿着具体经历和选择阅读；注意叙述者视角及可核实细节，保留人物处境，避免把个体经验当作普遍答案。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -3202,7 +3202,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nfpeople.com/article/14414",
     "publishedAt": "2026-11-30",
     "summary": "据标题的阅读切入点：《上课的椅子都不够用的法国学生， 正在街头为自己争一个未来》。区分个体经验、调查结果与教育主张；关注年龄、家庭及制度背景，避免把单一案例变成对所有人的要求。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -3211,7 +3211,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nfpeople.com/article/14413",
     "publishedAt": "2026-11-30",
     "summary": "据标题的阅读切入点：《理论计算机博士：我的行业被AI核爆了！》。沿着具体经历和选择阅读；注意叙述者视角及可核实细节，保留人物处境，避免把个体经验当作普遍答案。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -3220,7 +3220,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nfpeople.com/article/14411",
     "publishedAt": "2026-11-30",
     "summary": "据标题的阅读切入点：《尼泊尔德里苏利河沿岸灾区现状丨眼界》。沿着具体经历和选择阅读；注意叙述者视角及可核实细节，保留人物处境，避免把个体经验当作普遍答案。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -3274,7 +3274,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nfpeople.com/article/14405",
     "publishedAt": "2026-11-16",
     "summary": "据标题的阅读切入点：《“帕特里克，你真是个幸运的混蛋”丨逝者》。沿着具体经历和选择阅读；注意叙述者视角及可核实细节，保留人物处境，避免把个体经验当作普遍答案。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -3283,7 +3283,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nfpeople.com/article/14404",
     "publishedAt": "2026-11-16",
     "summary": "据标题的阅读切入点：《一个阿富汗女性的漫长出逃》。沿着具体经历和选择阅读；注意叙述者视角及可核实细节，保留人物处境，避免把个体经验当作普遍答案。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -3292,7 +3292,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nfpeople.com/article/14403",
     "publishedAt": "2026-11-16",
     "summary": "据标题的阅读切入点：《从纽约到伦敦，一位伟大的女诗人为独立而挣扎》。留意受访者或作者的具体经历、表达语境与选择；把个人叙述和可核实事实分开，记录一个值得继续追问的问题。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -3301,7 +3301,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nfpeople.com/article/14402",
     "publishedAt": "2026-11-16",
     "summary": "据标题的阅读切入点：《李静睿：选择不是得到，而是必须付出的代价》。沿着具体经历和选择阅读；注意叙述者视角及可核实细节，保留人物处境，避免把个体经验当作普遍答案。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -3310,7 +3310,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nfpeople.com/article/14401",
     "publishedAt": "2026-11-16",
     "summary": "据标题的阅读切入点：《孙歌：研究战后的日本，对中国有什么用？》。沿着具体经历和选择阅读；注意叙述者视角及可核实细节，保留人物处境，避免把个体经验当作普遍答案。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -3319,7 +3319,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nfpeople.com/article/14400",
     "publishedAt": "2026-11-16",
     "summary": "据标题的阅读切入点：《民主党中期选举赢麻了，但好像又赢早了》。先梳理事件时间线和各方立场；把已核实事实、当事人说法与作者判断分开，再看制度和历史背景如何影响解释。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -3328,7 +3328,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nfpeople.com/article/14399",
     "publishedAt": "2026-11-16",
     "summary": "据标题的阅读切入点：《从疯狂涨价到被迫降价，奢侈品正在失去向往它的普通人》。沿着具体经历和选择阅读；注意叙述者视角及可核实细节，保留人物处境，避免把个体经验当作普遍答案。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -3782,7 +3782,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://magazine.caijing.com.cn/20261208/5196199.shtml",
     "publishedAt": "2026-12-08",
     "summary": "据标题的阅读切入点：《横店自救账本》。核对商业模式、成本与利益分配；把案例叙述和数据证据分开，观察结论适用于什么市场与时间范围。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -3791,7 +3791,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://magazine.caijing.com.cn/20261208/5196198.shtml",
     "publishedAt": "2026-12-08",
     "summary": "据标题的阅读切入点：《上海地铁调价》。核对商业模式、成本与利益分配；把案例叙述和数据证据分开，观察结论适用于什么市场与时间范围。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -3800,7 +3800,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://magazine.caijing.com.cn/20261208/5196196.shtml",
     "publishedAt": "2026-12-08",
     "summary": "据标题的阅读切入点：《探索延长义务教育年限》。区分个体经验、调查结果与教育主张；关注年龄、家庭及制度背景，避免把单一案例变成对所有人的要求。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -3809,7 +3809,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://magazine.caijing.com.cn/20261208/5196195.shtml",
     "publishedAt": "2026-12-08",
     "summary": "据标题的阅读切入点：《中国人能治好艾滋病吗？》。核对商业模式、成本与利益分配；把案例叙述和数据证据分开，观察结论适用于什么市场与时间范围。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -3818,7 +3818,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://magazine.caijing.com.cn/20261208/5196194.shtml",
     "publishedAt": "2026-12-08",
     "summary": "据标题的阅读切入点：《A股稳市升级：信心与机遇》。核对商业模式、成本与利益分配；把案例叙述和数据证据分开，观察结论适用于什么市场与时间范围。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -3827,7 +3827,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://magazine.caijing.com.cn/20261208/5196193.shtml",
     "publishedAt": "2026-12-08",
     "summary": "据标题的阅读切入点：《全球货币政策分化》。核对商业模式、成本与利益分配；把案例叙述和数据证据分开，观察结论适用于什么市场与时间范围。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -3836,7 +3836,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://magazine.caijing.com.cn/20261110/5192764.shtml",
     "publishedAt": "2026-11-10",
     "summary": "据标题的阅读切入点：《布雷特·奥赖利：“不要忘记那些没有坐在这张桌子旁的经济体”》。核对商业模式、成本与利益分配；把案例叙述和数据证据分开，观察结论适用于什么市场与时间范围。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -3845,7 +3845,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://magazine.caijing.com.cn/20261110/5192763.shtml",
     "publishedAt": "2026-11-10",
     "summary": "据标题的阅读切入点：《李子文：穿越那条太平洋的文化脐带》。核对商业模式、成本与利益分配；把案例叙述和数据证据分开，观察结论适用于什么市场与时间范围。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -3854,7 +3854,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://magazine.caijing.com.cn/20261110/5192761.shtml",
     "publishedAt": "2026-11-10",
     "summary": "据标题的阅读切入点：《詹姆斯·戈尔：中小微企业的亚太命题》。核对商业模式、成本与利益分配；把案例叙述和数据证据分开，观察结论适用于什么市场与时间范围。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -3863,7 +3863,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://magazine.caijing.com.cn/20261110/5192759.shtml",
     "publishedAt": "2026-11-10",
     "summary": "据标题的阅读切入点：《在共识与差异之间：安东尼奥·巴西利奥的ABAC观察》。核对商业模式、成本与利益分配；把案例叙述和数据证据分开，观察结论适用于什么市场与时间范围。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -3872,7 +3872,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://magazine.caijing.com.cn/20261110/5192758.shtml",
     "publishedAt": "2026-11-10",
     "summary": "据标题的阅读切入点：《AI产业爆发前夜，深圳迭代调研实录》。核对商业模式、成本与利益分配；把案例叙述和数据证据分开，观察结论适用于什么市场与时间范围。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -3881,7 +3881,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://magazine.caijing.com.cn/20261110/5192757.shtml",
     "publishedAt": "2026-11-10",
     "summary": "据标题的阅读切入点：《亚太新图景》。核对商业模式、成本与利益分配；把案例叙述和数据证据分开，观察结论适用于什么市场与时间范围。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -3890,7 +3890,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://magazine.caijing.com.cn/20261026/5189745.shtml",
     "publishedAt": "2026-10-26",
     "summary": "按题目选读：从材料产业链角度追问矿石品位、基础设施、运输成本与投产节奏各起什么作用；标题本身不能证明供应规模或经济性。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "featuredReason": "从材料产业链读资源、运输与成本：可把报道里的矿石指标和基础设施条件逐项列证据，再判断“储量”与“可稳定供应”之间还缺什么。",
     "featuredPriority": 3
   },
@@ -3900,7 +3900,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://magazine.caijing.com.cn/20261026/5189744.shtml",
     "publishedAt": "2026-10-26",
     "summary": "按题目选读：先查受挫对应临床、审批还是商业环节，再看具体试验终点与适用人群；不能由新闻标题推断个体用药选择。",
-    "checkedAt": "2026-12-10"
+    "checkedAt": "2026-12-11"
   },
   {
     "publication": "caijing",
@@ -3908,7 +3908,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://magazine.caijing.com.cn/20261026/5189742.shtml",
     "publishedAt": "2026-10-26",
     "summary": "按题目选读：把文章提出的增长来源逐项对应可观察指标，区分需求、供给与政策预期；不把宏观判断直接当成个人投资结论。",
-    "checkedAt": "2026-12-10"
+    "checkedAt": "2026-12-11"
   },
   {
     "publication": "caijing",
@@ -3916,7 +3916,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://magazine.caijing.com.cn/20261026/5189741.shtml",
     "publishedAt": "2026-10-26",
     "summary": "按题目选读：区分直接投资、财务投资与产业合作，核对资金流向的时间和统计范围，再看技术限制如何影响交易。",
-    "checkedAt": "2026-12-10"
+    "checkedAt": "2026-12-11"
   },
   {
     "publication": "caijing",
@@ -3932,7 +3932,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://magazine.caijing.com.cn/20261012/5187292.shtml",
     "publishedAt": "2026-10-12",
     "summary": "据标题的阅读切入点：《“宁王”的九月围城》。核对商业模式、成本与利益分配；把案例叙述和数据证据分开，观察结论适用于什么市场与时间范围。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -3941,7 +3941,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://magazine.caijing.com.cn/20261012/5187290.shtml",
     "publishedAt": "2026-10-12",
     "summary": "据标题的阅读切入点：《一粒药到患者手中加价几成？》。先确认是细胞、动物还是人体证据，再看对照、样本量和风险；科研报道的可能性不能直接当作个人诊疗建议。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -3950,7 +3950,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://magazine.caijing.com.cn/20261012/5187289.shtml",
     "publishedAt": "2026-10-12",
     "summary": "据标题的阅读切入点：《百亿基金经理大迁徙》。核对收入、利润、现金流与估值各自的口径；关注风险由谁承担以及信息是否完整，不从报道直接推出交易决定。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -3959,7 +3959,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://magazine.caijing.com.cn/20261012/5187286.shtml",
     "publishedAt": "2026-10-12",
     "summary": "据标题的阅读切入点：《中欧经贸磋商再迎关键节点》。核对商业模式、成本与利益分配；把案例叙述和数据证据分开，观察结论适用于什么市场与时间范围。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -3968,7 +3968,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://magazine.caijing.com.cn/20261012/5187285.shtml",
     "publishedAt": "2026-10-12",
     "summary": "据标题的阅读切入点：《清欠连环债》。核对商业模式、成本与利益分配；把案例叙述和数据证据分开，观察结论适用于什么市场与时间范围。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -3977,7 +3977,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://magazine.caijing.com.cn/20261010/5187070.shtml",
     "publishedAt": "2026-10-10",
     "summary": "据标题的阅读切入点：《美国加密货币立法失败》。先梳理事件时间线和各方立场；把已核实事实、当事人说法与作者判断分开，再看制度和历史背景如何影响解释。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -3986,7 +3986,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://magazine.caijing.com.cn/20261010/5187069.shtml",
     "publishedAt": "2026-10-10",
     "summary": "据标题的阅读切入点：《国内外药企押注降压疫苗》。先确认是细胞、动物还是人体证据，再看对照、样本量和风险；科研报道的可能性不能直接当作个人诊疗建议。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -3995,7 +3995,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://magazine.caijing.com.cn/20261010/5187068.shtml",
     "publishedAt": "2026-10-10",
     "summary": "据标题的阅读切入点：《未来五年，香港资本市场进阶路》。核对商业模式、成本与利益分配；把案例叙述和数据证据分开，观察结论适用于什么市场与时间范围。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -4004,7 +4004,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://magazine.caijing.com.cn/20261010/5187067.shtml",
     "publishedAt": "2026-10-10",
     "summary": "据标题的阅读切入点：《脑机接口的两个故事版本》。区分相关性、实验干预与机制解释；留意参与者范围、测量方法和结果能否迁移到日常生活。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -4013,7 +4013,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://magazine.caijing.com.cn/20261010/5187065.shtml",
     "publishedAt": "2026-10-10",
     "summary": "据标题的阅读切入点：《寻找地方新税源》。核对商业模式、成本与利益分配；把案例叙述和数据证据分开，观察结论适用于什么市场与时间范围。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -4195,7 +4195,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://magazine.caijing.com.cn/20261127/5194490.shtml",
     "publishedAt": null,
     "summary": "据标题的阅读切入点：《亚太合作再出发》。核对商业模式、成本与利益分配；把案例叙述和数据证据分开，观察结论适用于什么市场与时间范围。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -4204,7 +4204,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://magazine.caijing.com.cn/20261127/5194489.shtml",
     "publishedAt": null,
     "summary": "据标题的阅读切入点：《GDP30强城市排名出炉，谁在晋级？》。核对商业模式、成本与利益分配；把案例叙述和数据证据分开，观察结论适用于什么市场与时间范围。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -4213,7 +4213,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://magazine.caijing.com.cn/20261127/5194488.shtml",
     "publishedAt": null,
     "summary": "据标题的阅读切入点：《谁在扛起银行信贷增量大旗？》。核对商业模式、成本与利益分配；把案例叙述和数据证据分开，观察结论适用于什么市场与时间范围。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -4222,7 +4222,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://magazine.caijing.com.cn/20261127/5194487.shtml",
     "publishedAt": null,
     "summary": "据标题的阅读切入点：《详解恒生科技指数改革——专访恒生指数公司执行董事长李文龙》。留意受访者或作者的具体经历、表达语境与选择；把个人叙述和可核实事实分开，记录一个值得继续追问的问题。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -4231,7 +4231,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://magazine.caijing.com.cn/20261127/5194484.shtml",
     "publishedAt": null,
     "summary": "据标题的阅读切入点：《英伟达易帅冲击波》。区分模型能力、产品体验与商业承诺；核对具体任务、比较基线、数据限制与使用成本，避免把演示当成普遍能力。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -4240,7 +4240,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://weekly.caixin.com/2026-12-07/102512557.html",
     "publishedAt": "2026-12-07",
     "summary": "据标题的阅读切入点：《做成下一款畅销品：东鹏饮料的“上新”功夫》。核对商业模式、成本与利益分配；把案例叙述和数据证据分开，观察结论适用于什么市场与时间范围。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -4249,7 +4249,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://weekly.caixin.com/2026-12-07/102512555.html",
     "publishedAt": "2026-12-07",
     "summary": "据标题的阅读切入点：《商业航天保险新突破！》。核对商业模式、成本与利益分配；把案例叙述和数据证据分开，观察结论适用于什么市场与时间范围。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -4258,7 +4258,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://weekly.caixin.com/2026-12-05/102512004.html",
     "publishedAt": "2026-12-05",
     "summary": "据标题的阅读切入点：《回溯｜一周回溯（《财新周刊》2026年第47期）》。核对商业模式、成本与利益分配；把案例叙述和数据证据分开，观察结论适用于什么市场与时间范围。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -4267,7 +4267,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://weekly.caixin.com/2026-12-05/102511995.html",
     "publishedAt": "2026-12-05",
     "summary": "据标题的阅读切入点：《答疑（《财新周刊》2026年第47期）》。核对商业模式、成本与利益分配；把案例叙述和数据证据分开，观察结论适用于什么市场与时间范围。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -4276,7 +4276,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://weekly.caixin.com/2026-12-05/102511994.html",
     "publishedAt": "2026-12-05",
     "summary": "据标题的阅读切入点：《融媒精选（《财新周刊》2026年第47期）》。核对商业模式、成本与利益分配；把案例叙述和数据证据分开，观察结论适用于什么市场与时间范围。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -4285,7 +4285,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://weekly.caixin.com/2026-12-05/102511993.html",
     "publishedAt": "2026-12-05",
     "summary": "据标题的阅读切入点：《读周刊 看视频（《财新周刊》2026年第47期）》。核对商业模式、成本与利益分配；把案例叙述和数据证据分开，观察结论适用于什么市场与时间范围。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -4294,7 +4294,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://weekly.caixin.com/2026-12-05/102511992.html",
     "publishedAt": "2026-12-05",
     "summary": "据标题的阅读切入点：《回声（《财新周刊》2026年第46期）》。核对商业模式、成本与利益分配；把案例叙述和数据证据分开，观察结论适用于什么市场与时间范围。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -4303,7 +4303,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://weekly.caixin.com/2026-12-05/102511991.html",
     "publishedAt": "2026-12-05",
     "summary": "据标题的阅读切入点：《天眼｜黄仁勋听证》。核对商业模式、成本与利益分配；把案例叙述和数据证据分开，观察结论适用于什么市场与时间范围。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -4312,7 +4312,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://weekly.caixin.com/2026-12-05/102511990.html",
     "publishedAt": "2026-12-05",
     "summary": "据标题的阅读切入点：《心智｜人的建构》。核对商业模式、成本与利益分配；把案例叙述和数据证据分开，观察结论适用于什么市场与时间范围。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -4321,7 +4321,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://weekly.caixin.com/2026-12-05/102511989.html",
     "publishedAt": "2026-12-05",
     "summary": "据标题的阅读切入点：《国风｜微短剧“凡播必审”“全量人审”》。区分作品或赛事本身、产业环境和个人评价；找出支撑判断的具体细节，避免只记住评分、输赢或热度。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -4330,7 +4330,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://weekly.caixin.com/2026-12-05/102511988.html",
     "publishedAt": "2026-12-05",
     "summary": "据标题的阅读切入点：《前瞻｜马来西亚东海岸铁路将通车》。核对商业模式、成本与利益分配；把案例叙述和数据证据分开，观察结论适用于什么市场与时间范围。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -4339,7 +4339,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://weekly.caixin.com/2026-12-05/102511987.html",
     "publishedAt": "2026-12-05",
     "summary": "据标题的阅读切入点：《专栏｜谁照顾，谁继承》。留意受访者或作者的具体经历、表达语境与选择；把个人叙述和可核实事实分开，记录一个值得继续追问的问题。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -4348,7 +4348,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://weekly.caixin.com/2026-12-05/102511986.html",
     "publishedAt": "2026-12-05",
     "summary": "据标题的阅读切入点：《阅读｜人在仙台，念想鲁迅》。核对商业模式、成本与利益分配；把案例叙述和数据证据分开，观察结论适用于什么市场与时间范围。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -4357,7 +4357,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://weekly.caixin.com/2026-12-05/102511985.html",
     "publishedAt": "2026-12-05",
     "summary": "据标题的阅读切入点：《逝者｜巴菲特：财富、时间与平常心》。核对商业模式、成本与利益分配；把案例叙述和数据证据分开，观察结论适用于什么市场与时间范围。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -4366,7 +4366,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://weekly.caixin.com/2026-12-05/102511984.html",
     "publishedAt": "2026-12-05",
     "summary": "据标题的阅读切入点：《财新周刊｜绿电招商：盐城的曲折故事》。核对商业模式、成本与利益分配；把案例叙述和数据证据分开，观察结论适用于什么市场与时间范围。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -4375,7 +4375,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://weekly.caixin.com/2026-12-05/102511983.html",
     "publishedAt": "2026-12-05",
     "summary": "据标题的阅读切入点：《财新周刊｜探路个人智能体》。核对商业模式、成本与利益分配；把案例叙述和数据证据分开，观察结论适用于什么市场与时间范围。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -4384,7 +4384,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://weekly.caixin.com/2026-12-05/102511982.html",
     "publishedAt": "2026-12-05",
     "summary": "据标题的阅读切入点：《财新周刊｜灵活就业者社保怎么缴？》。从岗位、组织和个人选择三个层面读；核对案例背景与制度约束，思考哪些经验可迁移、哪些依赖特定条件。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -4393,7 +4393,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://weekly.caixin.com/2026-12-05/102511981.html",
     "publishedAt": "2026-12-05",
     "summary": "据标题的阅读切入点：《专栏｜货币供应量迷思》。留意受访者或作者的具体经历、表达语境与选择；把个人叙述和可核实事实分开，记录一个值得继续追问的问题。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -4402,7 +4402,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://weekly.caixin.com/2026-12-05/102511980.html",
     "publishedAt": "2026-12-05",
     "summary": "据标题的阅读切入点：《财新周刊｜上市公司系私募退潮》。核对收入、利润、现金流与估值各自的口径；关注风险由谁承担以及信息是否完整，不从报道直接推出交易决定。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -4411,7 +4411,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://weekly.caixin.com/2026-12-05/102511979.html",
     "publishedAt": "2026-12-05",
     "summary": "据标题的阅读切入点：《财新周刊｜离岸人民币市场频发力》。先核对指标定义、统计时点和传导路径；把已发生的数据与政策预期分开，留意结论依赖的经济情景。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -4420,7 +4420,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://weekly.caixin.com/2026-12-05/102511978.html",
     "publishedAt": "2026-12-05",
     "summary": "据标题的阅读切入点：《专栏｜警惕全球存量失衡的调整》。留意受访者或作者的具体经历、表达语境与选择；把个人叙述和可核实事实分开，记录一个值得继续追问的问题。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -4429,7 +4429,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://weekly.caixin.com/2026-12-05/102511977.html",
     "publishedAt": "2026-12-05",
     "summary": "据标题的阅读切入点：《财新周刊｜消费税改革如何破题》。观察需求、定价、渠道与品牌定位如何相互作用；区分个别案例和市场趋势，核对数据时间及样本范围。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -4438,7 +4438,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://weekly.caixin.com/2026-12-05/102511976.html",
     "publishedAt": "2026-12-05",
     "summary": "据标题的阅读切入点：《财新周刊｜西班牙左翼败选》。核对商业模式、成本与利益分配；把案例叙述和数据证据分开，观察结论适用于什么市场与时间范围。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -4447,7 +4447,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://weekly.caixin.com/2026-12-05/102511975.html",
     "publishedAt": "2026-12-05",
     "summary": "据标题的阅读切入点：《财新周刊｜谁杀死蔡天凤？》。核对商业模式、成本与利益分配；把案例叙述和数据证据分开，观察结论适用于什么市场与时间范围。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -4456,7 +4456,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://weekly.caixin.com/2026-12-05/102511974.html",
     "publishedAt": "2026-12-05",
     "summary": "据标题的阅读切入点：《财新观察｜让服务贸易与货物贸易并驾齐驱》。核对商业模式、成本与利益分配；把案例叙述和数据证据分开，观察结论适用于什么市场与时间范围。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -4465,7 +4465,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://weekly.caixin.com/2026-12-04/102511537.html",
     "publishedAt": "2026-12-04",
     "summary": "据标题的阅读切入点：《封面报道｜当电诈与盗刷合流》。核对商业模式、成本与利益分配；把案例叙述和数据证据分开，观察结论适用于什么市场与时间范围。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -4967,11 +4967,56 @@ window.MAGAZINE_ARTICLES = [
   },
   {
     "publication": "infzm",
+    "title": "中医药正直奔一条新路",
+    "url": "https://www.infzm.com/contents/347056",
+    "publishedAt": "2026-12-11",
+    "summary": "据标题的阅读切入点：《中医药正直奔一条新路》。先确认是细胞、动物还是人体证据，再看对照、样本量和风险；科研报道的可能性不能直接当作个人诊疗建议。",
+    "checkedAt": "2026-12-11",
+    "summaryBasis": "title-and-publication"
+  },
+  {
+    "publication": "infzm",
+    "title": "钩织拼豆捏捏陶艺造景贴纸……大家怎么都染上手作了？",
+    "url": "https://www.infzm.com/contents/346638",
+    "publishedAt": "2026-12-11",
+    "summary": "据标题的阅读切入点：《钩织拼豆捏捏陶艺造景贴纸……大家怎么都染上手作了？》。先整理事件时间线、来源与各方说法；区分报道事实、因果解释和评论，检查是否遗漏关键背景。",
+    "checkedAt": "2026-12-11",
+    "summaryBasis": "title-and-publication"
+  },
+  {
+    "publication": "infzm",
+    "title": "他们没有见过面，却一起为乡村儿童建了6000座操场",
+    "url": "https://www.infzm.com/contents/347054",
+    "publishedAt": "2026-12-10",
+    "summary": "据标题的阅读切入点：《他们没有见过面，却一起为乡村儿童建了6000座操场》。先整理事件时间线、来源与各方说法；区分报道事实、因果解释和评论，检查是否遗漏关键背景。",
+    "checkedAt": "2026-12-11",
+    "summaryBasis": "title-and-publication"
+  },
+  {
+    "publication": "infzm",
+    "title": "珠海航展三十年，国产战机唱主角",
+    "url": "https://www.infzm.com/contents/347052",
+    "publishedAt": "2026-12-10",
+    "summary": "据标题的阅读切入点：《珠海航展三十年，国产战机唱主角》。先整理事件时间线、来源与各方说法；区分报道事实、因果解释和评论，检查是否遗漏关键背景。",
+    "checkedAt": "2026-12-11",
+    "summaryBasis": "title-and-publication"
+  },
+  {
+    "publication": "infzm",
+    "title": "ESG重塑全球航运，中国船舶海事业在风口上｜ESG助力中企出海",
+    "url": "https://www.infzm.com/contents/347050",
+    "publishedAt": "2026-12-10",
+    "summary": "据标题的阅读切入点：《ESG重塑全球航运，中国船舶海事业在风口上｜ESG助力中企出海》。先整理事件时间线、来源与各方说法；区分报道事实、因果解释和评论，检查是否遗漏关键背景。",
+    "checkedAt": "2026-12-11",
+    "summaryBasis": "title-and-publication"
+  },
+  {
+    "publication": "infzm",
     "title": "梁杰财遇害，美国华裔“不再沉默”",
     "url": "https://www.infzm.com/contents/347048",
     "publishedAt": "2026-12-10",
     "summary": "据标题的阅读切入点：《梁杰财遇害，美国华裔“不再沉默”》。先梳理事件时间线和各方立场；把已核实事实、当事人说法与作者判断分开，再看制度和历史背景如何影响解释。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -4980,7 +5025,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.infzm.com/contents/346959",
     "publishedAt": "2026-12-10",
     "summary": "据标题的阅读切入点：《“出海三样”三连换，中国能源三级跳》。区分装机、实际发电与可调度能力；关注供需时段、基础设施和成本由谁承担，再判断方案的适用条件。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -4989,7 +5034,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.infzm.com/contents/346907",
     "publishedAt": "2026-12-10",
     "summary": "据标题的阅读切入点：《那种“可能做了一辈子啥也没做”的徒劳，也可以轰轰烈烈》。先整理事件时间线、来源与各方说法；区分报道事实、因果解释和评论，检查是否遗漏关键背景。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -4998,7 +5043,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.infzm.com/contents/346901",
     "publishedAt": "2026-12-10",
     "summary": "据标题的阅读切入点：《3558元医药费卡住一桩农村“搭伴养老”》。先确认是细胞、动物还是人体证据，再看对照、样本量和风险；科研报道的可能性不能直接当作个人诊疗建议。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -5007,7 +5052,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.infzm.com/contents/346899",
     "publishedAt": "2026-12-10",
     "summary": "据标题的阅读切入点：《银行业进退易形：“全能”选手、“尖兵突围”者与低分区的常客｜2026年“金标杆”》。先整理事件时间线、来源与各方说法；区分报道事实、因果解释和评论，检查是否遗漏关键背景。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -5016,7 +5061,43 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.infzm.com/contents/346877",
     "publishedAt": "2026-12-10",
     "summary": "据标题的阅读切入点：《B/C端分化加剧，卫生与社会行业“换王”丨2026行业科创力解读》。区分作品或赛事本身、产业环境和个人评价；找出支撑判断的具体细节，避免只记住评分、输赢或热度。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
+    "summaryBasis": "title-and-publication"
+  },
+  {
+    "publication": "infzm",
+    "title": "偶像是精神的力量丨记者手记",
+    "url": "https://www.infzm.com/contents/346692",
+    "publishedAt": "2026-12-10",
+    "summary": "据标题的阅读切入点：《偶像是精神的力量丨记者手记》。先整理事件时间线、来源与各方说法；区分报道事实、因果解释和评论，检查是否遗漏关键背景。",
+    "checkedAt": "2026-12-11",
+    "summaryBasis": "title-and-publication"
+  },
+  {
+    "publication": "infzm",
+    "title": "郭富城新刊花絮",
+    "url": "https://www.infzm.com/contents/345520",
+    "publishedAt": "2026-12-10",
+    "summary": "据标题的阅读切入点：《郭富城新刊花絮》。先整理事件时间线、来源与各方说法；区分报道事实、因果解释和评论，检查是否遗漏关键背景。",
+    "checkedAt": "2026-12-11",
+    "summaryBasis": "title-and-publication"
+  },
+  {
+    "publication": "infzm",
+    "title": "郭富城新刊预告",
+    "url": "https://www.infzm.com/contents/345518",
+    "publishedAt": "2026-12-10",
+    "summary": "据标题的阅读切入点：《郭富城新刊预告》。先整理事件时间线、来源与各方说法；区分报道事实、因果解释和评论，检查是否遗漏关键背景。",
+    "checkedAt": "2026-12-11",
+    "summaryBasis": "title-and-publication"
+  },
+  {
+    "publication": "infzm",
+    "title": "老年人爆火的“百元一日聚”，开始收割年轻人的钱包？",
+    "url": "https://www.infzm.com/contents/342798",
+    "publishedAt": "2026-12-10",
+    "summary": "据标题的阅读切入点：《老年人爆火的“百元一日聚”，开始收割年轻人的钱包？》。先整理事件时间线、来源与各方说法；区分报道事实、因果解释和评论，检查是否遗漏关键背景。",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -5039,51 +5120,28 @@ window.MAGAZINE_ARTICLES = [
   },
   {
     "publication": "infzm",
-    "title": "偶像是精神的力量丨记者手记",
-    "url": "https://www.infzm.com/contents/346692",
-    "publishedAt": "2026-12-10",
-    "summary": "据标题的阅读切入点：《偶像是精神的力量丨记者手记》。先整理事件时间线、来源与各方说法；区分报道事实、因果解释和评论，检查是否遗漏关键背景。",
-    "checkedAt": "2026-12-10",
-    "summaryBasis": "title-and-publication"
-  },
-  {
-    "publication": "infzm",
-    "title": "郭富城新刊花絮",
-    "url": "https://www.infzm.com/contents/345520",
-    "publishedAt": "2026-12-10",
-    "summary": "据标题的阅读切入点：《郭富城新刊花絮》。先整理事件时间线、来源与各方说法；区分报道事实、因果解释和评论，检查是否遗漏关键背景。",
-    "checkedAt": "2026-12-10",
-    "summaryBasis": "title-and-publication"
-  },
-  {
-    "publication": "infzm",
-    "title": "郭富城新刊预告",
-    "url": "https://www.infzm.com/contents/345518",
-    "publishedAt": "2026-12-10",
-    "summary": "据标题的阅读切入点：《郭富城新刊预告》。先整理事件时间线、来源与各方说法；区分报道事实、因果解释和评论，检查是否遗漏关键背景。",
-    "checkedAt": "2026-12-10",
-    "summaryBasis": "title-and-publication"
-  },
-  {
-    "publication": "infzm",
-    "title": "老年人爆火的“百元一日聚”，开始收割年轻人的钱包？",
-    "url": "https://www.infzm.com/contents/342798",
-    "publishedAt": "2026-12-10",
-    "summary": "据标题的阅读切入点：《老年人爆火的“百元一日聚”，开始收割年轻人的钱包？》。先整理事件时间线、来源与各方说法；区分报道事实、因果解释和评论，检查是否遗漏关键背景。",
-    "checkedAt": "2026-12-10",
-    "summaryBasis": "title-and-publication"
-  },
-  {
-    "publication": "infzm",
     "title": "百元命案：嫖客、母亲、高学历女儿们",
     "url": "https://www.infzm.com/contents/346889",
     "publishedAt": "2026-12-09",
     "summary": "据标题的阅读切入点：《百元命案：嫖客、母亲、高学历女儿们》。先整理事件时间线、来源与各方说法；区分报道事实、因果解释和评论，检查是否遗漏关键背景。",
-    "checkedAt": "2026-12-10",
-    "hotRank": 3,
+    "checkedAt": "2026-12-11",
+    "hotRank": 1,
     "hotSource": "https://www.infzm.com/hot_contents?format=json",
     "hotLabel": "南方周末热门文章",
-    "hotCheckedAt": "2026-12-10",
+    "hotCheckedAt": "2026-12-11",
+    "summaryBasis": "title-and-publication"
+  },
+  {
+    "publication": "infzm",
+    "title": "1000份离婚判决书背后：难以认定的家暴",
+    "url": "https://www.infzm.com/contents/346849",
+    "publishedAt": "2026-12-09",
+    "summary": "据标题的阅读切入点：《1000份离婚判决书背后：难以认定的家暴》。先整理事件时间线、来源与各方说法；区分报道事实、因果解释和评论，检查是否遗漏关键背景。",
+    "checkedAt": "2026-12-11",
+    "hotRank": 10,
+    "hotSource": "https://www.infzm.com/hot_contents?format=json",
+    "hotLabel": "南方周末热门文章",
+    "hotCheckedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -5128,11 +5186,11 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.infzm.com/contents/346686",
     "publishedAt": "2026-12-08",
     "summary": "据标题的阅读切入点：《停牌九个月、总裁被驱逐：中国最大殡葬公司“刮骨疗毒”？》。先整理事件时间线、来源与各方说法；区分报道事实、因果解释和评论，检查是否遗漏关键背景。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "hotRank": 7,
     "hotSource": "https://www.infzm.com/hot_contents?format=json",
     "hotLabel": "南方周末热门文章",
-    "hotCheckedAt": "2026-12-10",
+    "hotCheckedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -5231,12 +5289,12 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.infzm.com/contents/346703",
     "publishedAt": "2026-12-07",
     "summary": "据标题的阅读切入点：《我们从未如此高效地浪费彼此的时间》。先整理事件时间线、来源与各方说法；区分报道事实、因果解释和评论，检查是否遗漏关键背景。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication",
-    "hotRank": 2,
+    "hotRank": 4,
     "hotSource": "https://www.infzm.com/hot_contents?format=json",
     "hotLabel": "南方周末热门文章",
-    "hotCheckedAt": "2026-12-10"
+    "hotCheckedAt": "2026-12-11"
   },
   {
     "publication": "infzm",
@@ -5244,12 +5302,12 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.infzm.com/contents/346682",
     "publishedAt": "2026-12-07",
     "summary": "据标题的阅读切入点：《一次性补缴居民养老金：多地仍可办，但窗口在收紧》。先整理事件时间线、来源与各方说法；区分报道事实、因果解释和评论，检查是否遗漏关键背景。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication",
     "hotRank": 6,
     "hotSource": "https://www.infzm.com/hot_contents?format=json",
     "hotLabel": "南方周末热门文章",
-    "hotCheckedAt": "2026-12-10"
+    "hotCheckedAt": "2026-12-11"
   },
   {
     "publication": "infzm",
@@ -5257,8 +5315,12 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.infzm.com/contents/346664",
     "publishedAt": "2026-12-07",
     "summary": "据标题的阅读切入点：《亦官亦商，一名“功臣”官员的公私账簿》。先整理事件时间线、来源与各方说法；区分报道事实、因果解释和评论，检查是否遗漏关键背景。",
-    "checkedAt": "2026-12-09",
-    "summaryBasis": "title-and-publication"
+    "checkedAt": "2026-12-11",
+    "summaryBasis": "title-and-publication",
+    "hotRank": 3,
+    "hotSource": "https://www.infzm.com/hot_contents?format=json",
+    "hotLabel": "南方周末热门文章",
+    "hotCheckedAt": "2026-12-11"
   },
   {
     "publication": "infzm",
@@ -5374,12 +5436,12 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.infzm.com/contents/346628",
     "publishedAt": "2026-12-06",
     "summary": "据标题的阅读切入点：《逃生的司机，未开的车门：沈海高速吉坑隧道夺命一夜》。先整理事件时间线、来源与各方说法；区分报道事实、因果解释和评论，检查是否遗漏关键背景。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication",
-    "hotRank": 1,
+    "hotRank": 2,
     "hotSource": "https://www.infzm.com/hot_contents?format=json",
     "hotLabel": "南方周末热门文章",
-    "hotCheckedAt": "2026-12-10"
+    "hotCheckedAt": "2026-12-11"
   },
   {
     "publication": "infzm",
@@ -5387,12 +5449,12 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.infzm.com/contents/346614",
     "publishedAt": "2026-12-06",
     "summary": "据标题的阅读切入点：《沈海高速隧道内起火造成重大伤亡：查明真相，依法追责》。先整理事件时间线、来源与各方说法；区分报道事实、因果解释和评论，检查是否遗漏关键背景。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication",
     "hotRank": 8,
     "hotSource": "https://www.infzm.com/hot_contents?format=json",
     "hotLabel": "南方周末热门文章",
-    "hotCheckedAt": "2026-12-10"
+    "hotCheckedAt": "2026-12-11"
   },
   {
     "publication": "infzm",
@@ -5450,29 +5512,25 @@ window.MAGAZINE_ARTICLES = [
   },
   {
     "publication": "infzm",
+    "title": "觉得自己“一事无成”的大学女老师，决定去保加利亚教汉语",
+    "url": "https://www.infzm.com/contents/346503",
+    "publishedAt": "2026-12-05",
+    "summary": "据标题的阅读切入点：《觉得自己“一事无成”的大学女老师，决定去保加利亚教汉语》。区分个体经验、调查结果与教育主张；关注年龄、家庭及制度背景，避免把单一案例变成对所有人的要求。",
+    "checkedAt": "2026-12-11",
+    "summaryBasis": "title-and-publication",
+    "hotRank": 5,
+    "hotSource": "https://www.infzm.com/hot_contents?format=json",
+    "hotLabel": "南方周末热门文章",
+    "hotCheckedAt": "2026-12-11"
+  },
+  {
+    "publication": "infzm",
     "title": "从青楼到卢浮宫，她靠画画改命的一生",
     "url": "https://www.infzm.com/contents/346545",
     "publishedAt": "2026-12-05",
     "summary": "据标题的阅读切入点：《从青楼到卢浮宫，她靠画画改命的一生》。先整理事件时间线、来源与各方说法；区分报道事实、因果解释和评论，检查是否遗漏关键背景。",
     "checkedAt": "2026-12-10",
-    "summaryBasis": "title-and-publication",
-    "hotRank": 10,
-    "hotSource": "https://www.infzm.com/hot_contents?format=json",
-    "hotLabel": "南方周末热门文章",
-    "hotCheckedAt": "2026-12-10"
-  },
-  {
-    "publication": "infzm",
-    "title": "觉得自己“一事无成”的大学女老师，决定去保加利亚教汉语",
-    "url": "https://www.infzm.com/contents/346503",
-    "publishedAt": "2026-12-05",
-    "summary": "据标题的阅读切入点：《觉得自己“一事无成”的大学女老师，决定去保加利亚教汉语》。区分个体经验、调查结果与教育主张；关注年龄、家庭及制度背景，避免把单一案例变成对所有人的要求。",
-    "checkedAt": "2026-12-10",
-    "summaryBasis": "title-and-publication",
-    "hotRank": 5,
-    "hotSource": "https://www.infzm.com/hot_contents?format=json",
-    "hotLabel": "南方周末热门文章",
-    "hotCheckedAt": "2026-12-10"
+    "summaryBasis": "title-and-publication"
   },
   {
     "publication": "infzm",
@@ -5543,12 +5601,12 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.infzm.com/contents/346511",
     "publishedAt": "2026-12-04",
     "summary": "据标题的阅读切入点：《性侵、命案与宵禁：日美同盟“牺牲”了谁？》。先整理事件时间线、来源与各方说法；区分报道事实、因果解释和评论，检查是否遗漏关键背景。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication",
     "hotRank": 9,
     "hotSource": "https://www.infzm.com/hot_contents?format=json",
     "hotLabel": "南方周末热门文章",
-    "hotCheckedAt": "2026-12-10"
+    "hotCheckedAt": "2026-12-11"
   },
   {
     "publication": "infzm",
@@ -5647,11 +5705,7 @@ window.MAGAZINE_ARTICLES = [
     "publishedAt": "2026-12-03",
     "summary": "据标题的阅读切入点：《收入差距可能会改变人们的道德观念》。先整理事件时间线、来源与各方说法；区分报道事实、因果解释和评论，检查是否遗漏关键背景。",
     "checkedAt": "2026-12-10",
-    "summaryBasis": "title-and-publication",
-    "hotRank": 4,
-    "hotSource": "https://www.infzm.com/hot_contents?format=json",
-    "hotLabel": "南方周末热门文章",
-    "hotCheckedAt": "2026-12-10"
+    "summaryBasis": "title-and-publication"
   },
   {
     "publication": "infzm",
@@ -5669,78 +5723,6 @@ window.MAGAZINE_ARTICLES = [
     "publishedAt": "2026-12-03",
     "summary": "据标题的阅读切入点：《《星洲日报》总编辑陈汉光：未来几年，不会用AI干不了媒体》。先整理事件时间线、来源与各方说法；区分报道事实、因果解释和评论，检查是否遗漏关键背景。",
     "checkedAt": "2026-12-04",
-    "summaryBasis": "title-and-publication"
-  },
-  {
-    "publication": "infzm",
-    "title": "不可复制的巴菲特",
-    "url": "https://www.infzm.com/contents/346394",
-    "publishedAt": "2026-12-03",
-    "summary": "据标题的阅读切入点：《不可复制的巴菲特》。先整理事件时间线、来源与各方说法；区分报道事实、因果解释和评论，检查是否遗漏关键背景。",
-    "checkedAt": "2026-12-04",
-    "summaryBasis": "title-and-publication"
-  },
-  {
-    "publication": "infzm",
-    "title": "当书店不再有试读本，你还愿意推门进去吗？",
-    "url": "https://www.infzm.com/contents/346318",
-    "publishedAt": "2026-12-03",
-    "summary": "据标题的阅读切入点：《当书店不再有试读本，你还愿意推门进去吗？》。先整理事件时间线、来源与各方说法；区分报道事实、因果解释和评论，检查是否遗漏关键背景。",
-    "checkedAt": "2026-12-04",
-    "summaryBasis": "title-and-publication"
-  },
-  {
-    "publication": "infzm",
-    "title": "燕麦坚果+水果，哈佛营养学“大咖”教你一日三餐这样吃更健康",
-    "url": "https://www.infzm.com/contents/346286",
-    "publishedAt": "2026-12-03",
-    "summary": "据标题的阅读切入点：《燕麦坚果+水果，哈佛营养学“大咖”教你一日三餐这样吃更健康》。先整理事件时间线、来源与各方说法；区分报道事实、因果解释和评论，检查是否遗漏关键背景。",
-    "checkedAt": "2026-12-04",
-    "summaryBasis": "title-and-publication"
-  },
-  {
-    "publication": "infzm",
-    "title": "万事皆可上门服务，人到底可以“懒”成什么样？",
-    "url": "https://www.infzm.com/contents/342808",
-    "publishedAt": "2026-12-03",
-    "summary": "据标题的阅读切入点：《万事皆可上门服务，人到底可以“懒”成什么样？》。先整理事件时间线、来源与各方说法；区分报道事实、因果解释和评论，检查是否遗漏关键背景。",
-    "checkedAt": "2026-12-04",
-    "summaryBasis": "title-and-publication"
-  },
-  {
-    "publication": "infzm",
-    "title": "财商“教父”周文强落网，南方周末记者曾卧底调查",
-    "url": "https://www.infzm.com/contents/346371",
-    "publishedAt": "2026-12-02",
-    "summary": "据标题的阅读切入点：《财商“教父”周文强落网，南方周末记者曾卧底调查》。先整理事件时间线、来源与各方说法；区分报道事实、因果解释和评论，检查是否遗漏关键背景。",
-    "checkedAt": "2026-12-09",
-    "summaryBasis": "title-and-publication"
-  },
-  {
-    "publication": "infzm",
-    "title": "退休金流向直播间：老年在线教培，一条高增长的隐秘赛道",
-    "url": "https://www.infzm.com/contents/346341",
-    "publishedAt": "2026-12-02",
-    "summary": "据标题的阅读切入点：《退休金流向直播间：老年在线教培，一条高增长的隐秘赛道》。先整理事件时间线、来源与各方说法；区分报道事实、因果解释和评论，检查是否遗漏关键背景。",
-    "checkedAt": "2026-12-09",
-    "summaryBasis": "title-and-publication"
-  },
-  {
-    "publication": "infzm",
-    "title": "巴菲特去世，股神的“加时赛”结束了",
-    "url": "https://www.infzm.com/contents/346323",
-    "publishedAt": "2026-12-02",
-    "summary": "据标题的阅读切入点：《巴菲特去世，股神的“加时赛”结束了》。先整理事件时间线、来源与各方说法；区分报道事实、因果解释和评论，检查是否遗漏关键背景。",
-    "checkedAt": "2026-12-09",
-    "summaryBasis": "title-and-publication"
-  },
-  {
-    "publication": "infzm",
-    "title": "一对“搭伴”老人的散伙：卡在一笔医药费上",
-    "url": "https://www.infzm.com/contents/346278",
-    "publishedAt": "2026-12-02",
-    "summary": "据标题的阅读切入点：《一对“搭伴”老人的散伙：卡在一笔医药费上》。先确认是细胞、动物还是人体证据，再看对照、样本量和风险；科研报道的可能性不能直接当作个人诊疗建议。",
-    "checkedAt": "2026-12-09",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -5776,11 +5758,29 @@ window.MAGAZINE_ARTICLES = [
   },
   {
     "publication": "scientificamerican",
+    "title": "Unusual twin cyclones spin on opposite sides of the equator",
+    "url": "https://www.scientificamerican.com/article/unusual-twin-cyclones-spin-on-opposite-sides-of-the-equator/",
+    "publishedAt": "2026-12-10",
+    "summary": "据标题的阅读切入点：《Unusual twin cyclones spin on opposite sides of the equator》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
+    "checkedAt": "2026-12-11",
+    "summaryBasis": "title-and-publication"
+  },
+  {
+    "publication": "scientificamerican",
+    "title": "THC drinks are everywhere—and about to become illegal. Here’s what to know",
+    "url": "https://www.scientificamerican.com/article/thc-drinks-are-everywhere-and-about-to-become-illegal-heres-what-to-know/",
+    "publishedAt": "2026-12-10",
+    "summary": "据标题的阅读切入点：《THC drinks are everywhere—and about to become illegal. Here’s what to know》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
+    "checkedAt": "2026-12-11",
+    "summaryBasis": "title-and-publication"
+  },
+  {
+    "publication": "scientificamerican",
     "title": "This endangered California fish spotlights controversial changes to Endangered Species Act",
     "url": "https://www.scientificamerican.com/article/this-endangered-california-fish-spotlights-controversial-changes-to-endangered-species-act/",
     "publishedAt": "2026-12-10",
     "summary": "据标题的阅读切入点：《This endangered California fish spotlights controversial changes to Endangered Species Act》。关注观察地点、季节与样本范围；把物种行为、环境压力和人的解释分开，核对结论的适用边界。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -5789,7 +5789,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.scientificamerican.com/article/when-the-nobel-prize-flops-a-brief-history-of-prestigious-failures/",
     "publishedAt": "2026-12-10",
     "summary": "据标题的阅读切入点：《When the Nobel Prize flops—a brief history of prestigious failures》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -5798,7 +5798,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.scientificamerican.com/article/last-big-question-in-topology-solved-by-ai-through-infinite-hordes-of-exotic-spheres/",
     "publishedAt": "2026-12-10",
     "summary": "据标题的阅读切入点：《Last big question in topology solved by AI through infinite hordes of exotic spheres》。先写清问题的定义与假设，再找关键论证；哪些是已证明结果，哪些是数值迹象或尚未解决的猜想？",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -5807,16 +5807,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.scientificamerican.com/article/how-elliptic-curve-cryptography-works-and-why-ai-could-break-it/",
     "publishedAt": "2026-12-09",
     "summary": "据标题的阅读切入点：《This is the math problem that has the NSA and AI start-ups worried》。先写清问题的定义与假设，再找关键论证；哪些是已证明结果，哪些是数值迹象或尚未解决的猜想？",
-    "checkedAt": "2026-12-10",
-    "summaryBasis": "title-and-publication"
-  },
-  {
-    "publication": "scientificamerican",
-    "title": "2.6 million years ago, ancient humans feasted on elephants",
-    "url": "https://www.scientificamerican.com/article/2-6-million-years-ago-ancient-humans-feasted-on-elephants/",
-    "publishedAt": "2026-12-09",
-    "summary": "据标题的阅读切入点：《2.6 million years ago, ancient humans feasted on elephants》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -5825,7 +5816,16 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.scientificamerican.com/article/sausage-dogs-and-other-breeds-have-a-far-more-ancient-lineage-than-we-thought/",
     "publishedAt": "2026-12-09",
     "summary": "据标题的阅读切入点：《Sausage dogs and other breeds have a far more ancient lineage than we thought》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
+    "summaryBasis": "title-and-publication"
+  },
+  {
+    "publication": "scientificamerican",
+    "title": "2.6 million years ago, ancient humans feasted on elephants",
+    "url": "https://www.scientificamerican.com/article/2-6-million-years-ago-ancient-humans-feasted-on-elephants/",
+    "publishedAt": "2026-12-09",
+    "summary": "据标题的阅读切入点：《2.6 million years ago, ancient humans feasted on elephants》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -5834,7 +5834,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.scientificamerican.com/article/exomoons-at-last-astronomers-spy-three-candidates-around-a-single-world/",
     "publishedAt": "2026-12-09",
     "summary": "据标题的阅读切入点：《Exomoons at last? Astronomers spy three candidates around a single world》。把直接观测与模型推断分开记录；结论依赖哪些仪器、样本和误差范围，还有哪些替代解释？",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -5843,7 +5843,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.scientificamerican.com/article/physicists-squeeze-a-tiny-mirror-toward-the-quantum-realm/",
     "publishedAt": "2026-12-09",
     "summary": "据标题的阅读切入点：《Physicists squeeze a tiny mirror toward the quantum realm》。先分清研究对象、观测量与实验条件；哪些结论依赖理想模型，作者如何排除其他解释？",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -5852,7 +5852,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.scientificamerican.com/article/el-nino-is-causing-earths-co2-levels-to-rise-twice-as-fast/",
     "publishedAt": "2026-12-09",
     "summary": "据标题的阅读切入点：《El Niño is causing Earth’s CO2 levels to rise twice as fast》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -5861,7 +5861,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.scientificamerican.com/podcast/episode/eating-roadkill-why-wildlife-salvage-is-growing-across-the-u-s/",
     "publishedAt": "2026-12-09",
     "summary": "据标题的阅读切入点：《Eating roadkill—why wildlife salvage is growing across the U.S.》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -5870,7 +5870,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.scientificamerican.com/article/spacexs-tennessee-data-center-emits-far-more-pollutants-than-reported-satellite-readings-show/",
     "publishedAt": "2026-12-08",
     "summary": "据标题的阅读切入点：《SpaceX’s Tennessee data center emits far more pollutants than reported, satellite readings show》。把直接观测与模型推断分开记录；结论依赖哪些仪器、样本和误差范围，还有哪些替代解释？",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -5879,7 +5879,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.scientificamerican.com/article/tomb-raiders-status-as-an-all-time-classic-video-game-owes-itself-to-this-equation/",
     "publishedAt": "2026-12-08",
     "summary": "据标题的阅读切入点：《Tomb Raider’s status as an all-time classic video game owes itself to this equation》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -5888,7 +5888,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.scientificamerican.com/article/astronomer-discovers-new-dwarf-planet-with-anthropics-claude/",
     "publishedAt": "2026-12-08",
     "summary": "据标题的阅读切入点：《Astronomer discovers new dwarf planet with Anthropic’s Claude》。把直接观测与模型推断分开记录；结论依赖哪些仪器、样本和误差范围，还有哪些替代解释？",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -5897,7 +5897,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.scientificamerican.com/article/the-arctic-ocean-is-in-such-dire-straits-that-it-is-becoming-corrosive-report-warns/",
     "publishedAt": "2026-12-08",
     "summary": "据标题的阅读切入点：《The Arctic Ocean is in such dire straits that it is becoming ‘corrosive,’ report warns》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -5906,7 +5906,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.scientificamerican.com/article/no-the-riemann-hypothesis-proof-is-not-alien-math/",
     "publishedAt": "2026-12-08",
     "summary": "据标题的阅读切入点：《No, the Riemann hypothesis proof is not ‘alien math’》。先写清问题的定义与假设，再找关键论证；哪些是已证明结果，哪些是数值迹象或尚未解决的猜想？",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -5915,7 +5915,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.scientificamerican.com/article/anthropic-employee-claims-to-have-toppled-several-of-maths-most-famous-problems/",
     "publishedAt": "2026-12-08",
     "summary": "据标题的阅读切入点：《Anthropic researcher claims to have toppled several of math’s most famous problems》。先写清问题的定义与假设，再找关键论证；哪些是已证明结果，哪些是数值迹象或尚未解决的猜想？",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -5924,16 +5924,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.scientificamerican.com/article/what-my-brca2-result-reveals-about-the-limits-of-cancer-genetic-tests/",
     "publishedAt": "2026-12-08",
     "summary": "据标题的阅读切入点：《What my BRCA2 result reveals about the limits of cancer genetic tests》。先确认是细胞、动物还是人体证据，再看对照、样本量和风险；科研报道的可能性不能直接当作个人诊疗建议。",
-    "checkedAt": "2026-12-10",
-    "summaryBasis": "title-and-publication"
-  },
-  {
-    "publication": "scientificamerican",
-    "title": "How gene-editing tech could make ultrarare diseases treatable",
-    "url": "https://www.scientificamerican.com/article/how-gene-editing-tech-could-make-ultrarare-diseases-treatable/",
-    "publishedAt": "2026-12-08",
-    "summary": "据标题的阅读切入点：《How gene-editing tech could make ultrarare diseases treatable》。先确认是细胞、动物还是人体证据，再看对照、样本量和风险；科研报道的可能性不能直接当作个人诊疗建议。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -5942,7 +5933,16 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.scientificamerican.com/article/why-ovaries-could-be-the-key-to-longevity/",
     "publishedAt": "2026-12-08",
     "summary": "据标题的阅读切入点：《Why ovaries could be the key to longevity》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
+    "summaryBasis": "title-and-publication"
+  },
+  {
+    "publication": "scientificamerican",
+    "title": "How gene-editing tech could make ultrarare diseases treatable",
+    "url": "https://www.scientificamerican.com/article/how-gene-editing-tech-could-make-ultrarare-diseases-treatable/",
+    "publishedAt": "2026-12-08",
+    "summary": "据标题的阅读切入点：《How gene-editing tech could make ultrarare diseases treatable》。先确认是细胞、动物还是人体证据，再看对照、样本量和风险；科研报道的可能性不能直接当作个人诊疗建议。",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -5951,7 +5951,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.scientificamerican.com/article/gravity-could-push-instead-of-pull-if-its-quantum/",
     "publishedAt": "2026-12-08",
     "summary": "据标题的阅读切入点：《Gravity could push instead of pull—if it’s quantum》。先分清研究对象、观测量与实验条件；哪些结论依赖理想模型，作者如何排除其他解释？",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -5960,7 +5960,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.scientificamerican.com/article/speculation-swirls-around-chinese-test-of-space-based-weapon-system/",
     "publishedAt": "2026-12-07",
     "summary": "据标题的阅读切入点：《Speculation swirls around Chinese test of space-based weapon system》。把直接观测与模型推断分开记录；结论依赖哪些仪器、样本和误差范围，还有哪些替代解释？",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -5969,7 +5969,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.scientificamerican.com/article/first-images-from-nasas-roman-space-telescope-kick-off-new-astronomical-era/",
     "publishedAt": "2026-12-07",
     "summary": "据标题的阅读切入点：《First images from NASA’s Roman Space Telescope kick off new astronomical era》。把直接观测与模型推断分开记录；结论依赖哪些仪器、样本和误差范围，还有哪些替代解释？",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -5978,7 +5978,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.scientificamerican.com/article/kelving-waves-from-the-super-el-nino-are-about-to-push-californias-sea-levels-even-higher/",
     "publishedAt": "2026-12-07",
     "summary": "据标题的阅读切入点：《Kelvin waves from the Super El Niño are about to push California’s sea levels even higher》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -5987,7 +5987,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.scientificamerican.com/article/a-chinese-spacecraft-just-took-a-bite-out-of-one-of-earths-quasi-moons/",
     "publishedAt": "2026-12-07",
     "summary": "据标题的阅读切入点：《A Chinese spacecraft just took a bite out of one of Earth’s ‘quasi-moons’》。把直接观测与模型推断分开记录；结论依赖哪些仪器、样本和误差范围，还有哪些替代解释？",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -5996,7 +5996,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.scientificamerican.com/article/how-venus-spun-out-into-a-scorched-hellhole/",
     "publishedAt": "2026-12-07",
     "summary": "据标题的阅读切入点：《How Venus spun out into a scorched hellhole》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -6005,7 +6005,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.scientificamerican.com/podcast/episode/el-nino-fuels-california-flooding-as-global-temperatures-hit-record-highs/",
     "publishedAt": "2026-12-07",
     "summary": "据标题的阅读切入点：《El Niño fuels California flooding as global temperatures hit record highs》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -6014,7 +6014,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.scientificamerican.com/article/what-counts-as-alive-these-million-year-old-microbes-test-the-limit/",
     "publishedAt": "2026-12-07",
     "summary": "据标题的阅读切入点：《What counts as alive? These million-year-old microbes test the limit》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -6023,7 +6023,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.scientificamerican.com/article/neil-the-seal-is-so-chaotic-that-australia-has-a-27-page-contingency-plan/",
     "publishedAt": "2026-12-06",
     "summary": "据标题的阅读切入点：《Neil the Seal is so chaotic that Australia has a 27-page contingency plan》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -6032,7 +6032,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.scientificamerican.com/article/can-science-re-create-the-hanukkah-story-without-divine-intervention-we-asked-a-combustion-expert/",
     "publishedAt": "2026-12-05",
     "summary": "据标题的阅读切入点：《Can science re-create the Hanukkah story without divine intervention? We asked a combustion expert》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -6041,7 +6041,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.scientificamerican.com/article/math-puzzle-herding-cats/",
     "publishedAt": "2026-12-05",
     "summary": "据标题的阅读切入点：《Math Puzzle: Herding cats》。先写清问题的定义与假设，再找关键论证；哪些是已证明结果，哪些是数值迹象或尚未解决的猜想？",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -6050,7 +6050,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.scientificamerican.com/article/trump-administration-cuts-to-key-nasa-center-eroded-space-science-technology-and-safety-new-report-says/",
     "publishedAt": "2026-12-04",
     "summary": "据标题的阅读切入点：《Trump administration cuts to key NASA center eroded space science, technology and safety, new report says》。把直接观测与模型推断分开记录；结论依赖哪些仪器、样本和误差范围，还有哪些替代解释？",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -6059,7 +6059,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.scientificamerican.com/article/astronomers-watch-as-exoworlds-collide/",
     "publishedAt": "2026-12-04",
     "summary": "据标题的阅读切入点：《Astronomers watch as exoworlds collide》。把直接观测与模型推断分开记录；结论依赖哪些仪器、样本和误差范围，还有哪些替代解释？",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -6068,7 +6068,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.scientificamerican.com/podcast/episode/why-you-need-a-plan-for-your-digital-afterlife/",
     "publishedAt": "2026-12-04",
     "summary": "据标题的阅读切入点：《Why you need a plan for your digital afterlife》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -6077,7 +6077,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.scientificamerican.com/article/see-the-geminid-meteor-shower-light-up-the-winter-night-sky/",
     "publishedAt": "2026-12-04",
     "summary": "据标题的阅读切入点：《See the Geminid meteor shower light up the winter night sky》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -6086,7 +6086,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.scientificamerican.com/article/tech-is-on-high-alert-over-encryption-threats-heres-what-you-need-to-know/",
     "publishedAt": "2026-12-03",
     "summary": "据标题的阅读切入点：《Tech is on high alert over encryption threats—here’s what you need to know》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -6095,7 +6095,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.scientificamerican.com/article/these-tiny-bobtail-squid-have-a-bizarre-method-for-growing-their-brains/",
     "publishedAt": "2026-12-03",
     "summary": "据标题的阅读切入点：《These tiny bobtail squid have a bizarre method for growing their brains》。区分相关性、实验干预与机制解释；留意参与者范围、测量方法和结果能否迁移到日常生活。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -6104,7 +6104,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.scientificamerican.com/article/nuclear-power-clean-energy-and-endangered-species-are-all-affected-by-the-baaja-bill-heres-what-to-know/",
     "publishedAt": "2026-12-03",
     "summary": "据标题的阅读切入点：《Nuclear power, clean energy and endangered species are all affected by the BAAJA bill—here’s what to know》。关注观察地点、季节与样本范围；把物种行为、环境压力和人的解释分开，核对结论的适用边界。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -6113,7 +6113,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.scientificamerican.com/article/nasa-spacecraft-slingshots-past-earth-on-its-way-to-jupiters-icy-moon-europa/",
     "publishedAt": "2026-12-03",
     "summary": "据标题的阅读切入点：《NASA spacecraft slingshots past Earth on its way to Jupiter’s icy moon Europa》。把直接观测与模型推断分开记录；结论依赖哪些仪器、样本和误差范围，还有哪些替代解释？",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -6122,7 +6122,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.scientificamerican.com/article/a-new-ultracold-competition-is-heating-up-between-the-u-s-and-china-in-space/",
     "publishedAt": "2026-12-03",
     "summary": "据标题的阅读切入点：《A new ‘ultracold’ competition is heating up between the U.S. and China in space》。把直接观测与模型推断分开记录；结论依赖哪些仪器、样本和误差范围，还有哪些替代解释？",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -6131,7 +6131,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.scientificamerican.com/article/november-just-shattered-another-dire-temperature-record-the-first-month-above-2-degrees-c-of-warming/",
     "publishedAt": "2026-12-03",
     "summary": "据标题的阅读切入点：《November just ‘shattered’ another dire temperature record—the first month above 2 degrees C of warming》。核对空间范围、时间尺度与基线；分清观测趋势、情景预测和政策判断，关注不确定性如何表达。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -6140,7 +6140,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.scientificamerican.com/article/the-scientific-american-staffs-62-favorite-books-of-2026/",
     "publishedAt": "2026-12-03",
     "summary": "据标题的阅读切入点：《The Scientific American staff’s 62 favorite books of 2026》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -6149,7 +6149,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.scientificamerican.com/article/global-warming-is-raising-the-risk-of-shark-bites-on-the-u-s-east-coast/",
     "publishedAt": "2026-12-03",
     "summary": "据标题的阅读切入点：《Global warming is raising the risk of shark bites on the U.S. East Coast》。核对空间范围、时间尺度与基线；分清观测趋势、情景预测和政策判断，关注不确定性如何表达。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -6158,7 +6158,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.scientificamerican.com/article/the-nsa-wants-everyone-handling-vital-data-to-get-ready-for-a-postquantum-encryption-world/",
     "publishedAt": "2026-12-02",
     "summary": "据标题的阅读切入点：《The NSA wants everyone handling vital data to get ready for a postquantum encryption world》。先分清研究对象、观测量与实验条件；哪些结论依赖理想模型，作者如何排除其他解释？",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -6167,7 +6167,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.scientificamerican.com/article/astronomers-are-aghast-at-spacexs-one-million-satellite-starmind-plan/",
     "publishedAt": "2026-12-02",
     "summary": "据标题的阅读切入点：《Astronomers are aghast at SpaceX’s one-million-satellite ‘Starmind’ plan》。把直接观测与模型推断分开记录；结论依赖哪些仪器、样本和误差范围，还有哪些替代解释？",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -6176,7 +6176,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.scientificamerican.com/podcast/episode/the-physicist-marvel-calls-to-help-build-its-cinematic-universe/",
     "publishedAt": "2026-12-02",
     "summary": "据标题的阅读切入点：《The physicist Marvel calls to help build its cinematic universe》。区分作品或赛事本身、产业环境和个人评价；找出支撑判断的具体细节，避免只记住评分、输赢或热度。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -6185,7 +6185,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.scientificamerican.com/article/gaias-latest-greatest-data-release-is-a-gold-mine-of-galactic-discovery/",
     "publishedAt": "2026-12-02",
     "summary": "据标题的阅读切入点：《Gaia’s latest, greatest data release is a gold mine of galactic discovery》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -6194,7 +6194,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.scientificamerican.com/article/climate-change-is-driving-an-explosion-in-dengue-fever-cases/",
     "publishedAt": "2026-12-01",
     "summary": "据标题的阅读切入点：《Climate change is driving an explosion in dengue fever cases》。核对空间范围、时间尺度与基线；分清观测趋势、情景预测和政策判断，关注不确定性如何表达。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -6203,7 +6203,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.scientificamerican.com/article/rfk-jr-names-maha-mom-sara-brenner-to-lead-fda-on-interim-basis-once-again/",
     "publishedAt": "2026-12-01",
     "summary": "据标题的阅读切入点：《RFK, Jr., names ‘MAHA mom’ Sara Brenner to lead FDA on interim basis once again》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -6478,24 +6478,6 @@ window.MAGAZINE_ARTICLES = [
   },
   {
     "publication": "scientificamerican",
-    "title": "Why solving the Riemann hypothesis won’t break encryption",
-    "url": "https://www.scientificamerican.com/article/why-solving-the-riemann-hypothesis-wont-break-encryption/",
-    "publishedAt": "2026-11-24",
-    "summary": "据标题的阅读切入点：《Why solving the Riemann hypothesis won’t break encryption》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-05",
-    "summaryBasis": "title-and-publication"
-  },
-  {
-    "publication": "scientificamerican",
-    "title": "Who is Levent Alpöge, the reclusive genius behind AI’s math conquest?",
-    "url": "https://www.scientificamerican.com/article/who-is-levent-alpoege-the-reclusive-genius-behind-ais-math-conquest/",
-    "publishedAt": "2026-11-24",
-    "summary": "据标题的阅读切入点：《Who is Levent Alpöge, the reclusive genius behind AI’s math conquest?》。先写清问题的定义与假设，再找关键论证；哪些是已证明结果，哪些是数值迹象或尚未解决的猜想？",
-    "checkedAt": "2026-12-05",
-    "summaryBasis": "title-and-publication"
-  },
-  {
-    "publication": "scientificamerican",
     "title": "This implant burns up excess blood sugar with electricity",
     "url": "https://www.scientificamerican.com/article/this-implant-burns-up-excess-blood-sugar-with-electricity/",
     "publishedAt": "2026-10-22",
@@ -6542,7 +6524,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nature.com/articles/d41586-026-03991-3",
     "publishedAt": "2026-12-10",
     "summary": "据标题的阅读切入点：《The maggot makes the Malbec》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -6551,7 +6533,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nature.com/articles/d41586-026-03758-w",
     "publishedAt": "2026-12-10",
     "summary": "据标题的阅读切入点：《How to spot a sham scientific society — and protect your reputation》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -6560,7 +6542,25 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nature.com/articles/d41586-026-04034-7",
     "publishedAt": "2026-12-10",
     "summary": "据标题的阅读切入点：《I work with an astronaut on Earth-bound research — perhaps you could, too》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
+    "summaryBasis": "title-and-publication"
+  },
+  {
+    "publication": "nature",
+    "title": "This ‘immortal’ jellyfish can escape death — now biologists know how",
+    "url": "https://www.nature.com/articles/d41586-026-04041-8",
+    "publishedAt": "2026-12-10",
+    "summary": "据标题的阅读切入点：《This ‘immortal’ jellyfish can escape death — now biologists know how》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
+    "checkedAt": "2026-12-11",
+    "summaryBasis": "title-and-publication"
+  },
+  {
+    "publication": "nature",
+    "title": "What’s a Nobel prize really worth?",
+    "url": "https://www.nature.com/articles/d41586-026-03850-1",
+    "publishedAt": "2026-12-10",
+    "summary": "据标题的阅读切入点：《What’s a Nobel prize really worth?》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -6569,7 +6569,61 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nature.com/articles/d41586-026-03855-w",
     "publishedAt": "2026-12-10",
     "summary": "据标题的阅读切入点：《Know your Santa Claws from your ski jumps? Take Nature’s festive science quiz》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
+    "summaryBasis": "title-and-publication"
+  },
+  {
+    "publication": "nature",
+    "title": "AI researchers’ big fear: being responsible for a technology they do not control",
+    "url": "https://www.nature.com/articles/d41586-026-04063-2",
+    "publishedAt": "2026-12-10",
+    "summary": "据标题的阅读切入点：《AI researchers’ big fear: being responsible for a technology they do not control》。区分模型能力、产品体验与商业承诺；核对具体任务、比较基线、数据限制与使用成本，避免把演示当成普遍能力。",
+    "checkedAt": "2026-12-11",
+    "summaryBasis": "title-and-publication"
+  },
+  {
+    "publication": "nature",
+    "title": "Author Correction: Discovery of WRN inhibitor HRO761 with synthetic lethality in MSI cancers",
+    "url": "https://www.nature.com/articles/s41586-026-11471-x",
+    "publishedAt": "2026-12-10",
+    "summary": "据标题的阅读切入点：《Author Correction: Discovery of WRN inhibitor HRO761 with synthetic lethality in MSI cancers》。先确认是细胞、动物还是人体证据，再看对照、样本量和风险；科研报道的可能性不能直接当作个人诊疗建议。",
+    "checkedAt": "2026-12-11",
+    "summaryBasis": "title-and-publication"
+  },
+  {
+    "publication": "nature",
+    "title": "Brains co-opted by cancer can unleash damage across the body",
+    "url": "https://www.nature.com/articles/d41586-026-04009-8",
+    "publishedAt": "2026-12-10",
+    "summary": "据标题的阅读切入点：《Brains co-opted by cancer can unleash damage across the body》。先确认是细胞、动物还是人体证据，再看对照、样本量和风险；科研报道的可能性不能直接当作个人诊疗建议。",
+    "checkedAt": "2026-12-11",
+    "summaryBasis": "title-and-publication"
+  },
+  {
+    "publication": "nature",
+    "title": "What the world’s fastest growing bacteria are teaching biologists about evolution",
+    "url": "https://www.nature.com/articles/d41586-026-04030-x",
+    "publishedAt": "2026-12-10",
+    "summary": "据标题的阅读切入点：《What the world’s fastest growing bacteria are teaching biologists about evolution》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
+    "checkedAt": "2026-12-11",
+    "summaryBasis": "title-and-publication"
+  },
+  {
+    "publication": "nature",
+    "title": "New AlphaFold model maps hidden chemical signals in cells",
+    "url": "https://www.nature.com/articles/d41586-026-04042-7",
+    "publishedAt": "2026-12-10",
+    "summary": "据标题的阅读切入点：《New AlphaFold model maps hidden chemical signals in cells》。记录研究尺度、实验体系和关键对照；作者从分子现象推到生物功能时，还需要补上哪些验证？",
+    "checkedAt": "2026-12-11",
+    "summaryBasis": "title-and-publication"
+  },
+  {
+    "publication": "nature",
+    "title": "Author Correction: Food systems transformation would reshape global agriculture",
+    "url": "https://www.nature.com/articles/s41586-026-11529-w",
+    "publishedAt": "2026-12-10",
+    "summary": "据标题的阅读切入点：《Author Correction: Food systems transformation would reshape global agriculture》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -6578,7 +6632,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nature.com/articles/d41586-026-04029-4",
     "publishedAt": "2026-12-09",
     "summary": "据标题的阅读切入点：《Cut marks and a smashed skull reveal evidence of ancient elephant butchery》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -6587,7 +6641,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nature.com/articles/d41586-026-03962-8",
     "publishedAt": "2026-12-09",
     "summary": "据标题的阅读切入点：《Breakthrough ‘metalens’ tech could transform medicine — and your phone》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -6596,7 +6650,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nature.com/articles/d41586-026-03918-y",
     "publishedAt": "2026-12-09",
     "summary": "据标题的阅读切入点：《China is the global leader in clinical trials — and it’s changing what drugs get made》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -6605,7 +6659,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nature.com/articles/d41586-026-03786-6",
     "publishedAt": "2026-12-09",
     "summary": "据标题的阅读切入点：《Humanoid robots have achieved a surgical first — what comes next?》。区分演示、基准评测与真实场景部署；重点核对任务边界、失效情形、数据条件和人工介入。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -6614,7 +6668,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nature.com/articles/d41586-026-03619-6",
     "publishedAt": "2026-12-09",
     "summary": "据标题的阅读切入点：《Ancient DNA traces the origins of European dog breeds》。记录研究尺度、实验体系和关键对照；作者从分子现象推到生物功能时，还需要补上哪些验证？",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -6623,7 +6677,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nature.com/articles/d41586-026-03996-y",
     "publishedAt": "2026-12-09",
     "summary": "据标题的阅读切入点：《These are the top wild creatures living in people’s homes》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -6632,7 +6686,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nature.com/articles/d41586-026-03956-6",
     "publishedAt": "2026-12-09",
     "summary": "据标题的阅读切入点：《‘There’s a lot of fear’: inside the AI shake-up of computer-science education》。区分模型能力、产品体验与商业承诺；核对具体任务、比较基线、数据限制与使用成本，避免把演示当成普遍能力。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -6641,7 +6695,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nature.com/articles/d41586-026-04049-0",
     "publishedAt": "2026-12-09",
     "summary": "据标题的阅读切入点：《Daily briefing: How much water does AI really consume?》。区分模型能力、产品体验与商业承诺；核对具体任务、比较基线、数据限制与使用成本，避免把演示当成普遍能力。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -6650,7 +6704,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nature.com/articles/s41586-026-11492-6",
     "publishedAt": "2026-12-09",
     "summary": "据标题的阅读切入点：《Author Correction: Domain-alteration chimeras rewire oncogenic complexes in prostate cancer》。先确认是细胞、动物还是人体证据，再看对照、样本量和风险；科研报道的可能性不能直接当作个人诊疗建议。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -6659,7 +6713,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nature.com/articles/d41586-026-03617-8",
     "publishedAt": "2026-12-09",
     "summary": "据标题的阅读切入点：《Global warming will weaken ocean currents — could this make Europe colder?》。核对空间范围、时间尺度与基线；分清观测趋势、情景预测和政策判断，关注不确定性如何表达。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -6668,7 +6722,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nature.com/articles/d41586-026-03457-6",
     "publishedAt": "2026-12-09",
     "summary": "据标题的阅读切入点：《Peak crisis for Cuban science as power cuts bite》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -6677,7 +6731,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nature.com/articles/d41586-026-04004-z",
     "publishedAt": "2026-12-09",
     "summary": "据标题的阅读切入点：《Sperm ‘scissors’ help explain why mitochondria don’t have dad’s DNA》。记录研究尺度、实验体系和关键对照；作者从分子现象推到生物功能时，还需要补上哪些验证？",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -6686,7 +6740,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nature.com/articles/d41586-026-03688-7",
     "publishedAt": "2026-12-09",
     "summary": "据标题的阅读切入点：《Breakthrough in self-assembly process could usher in next-generation displays》。记录研究尺度、实验体系和关键对照；作者从分子现象推到生物功能时，还需要补上哪些验证？",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -6695,7 +6749,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nature.com/articles/d41586-026-03997-x",
     "publishedAt": "2026-12-09",
     "summary": "据标题的阅读切入点：《The Milky Way is blowing ‘superbubbles’ — vast map pinpoints dozens of them》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -6704,7 +6758,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nature.com/articles/d41586-026-03933-z",
     "publishedAt": "2026-12-09",
     "summary": "据标题的阅读切入点：《Quantum-photonic circuits made at chip size by combining materials》。先分清研究对象、观测量与实验条件；哪些结论依赖理想模型，作者如何排除其他解释？",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -6713,7 +6767,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nature.com/articles/d41586-026-03528-8",
     "publishedAt": "2026-12-09",
     "summary": "据标题的阅读切入点：《The Patch Man》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -6722,7 +6776,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nature.com/articles/d41586-026-03698-5",
     "publishedAt": "2026-12-09",
     "summary": "据标题的阅读切入点：《Elephant carcass sheds light on early human tool-making and diet》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -6731,7 +6785,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nature.com/articles/d41586-026-03460-x",
     "publishedAt": "2026-12-09",
     "summary": "据标题的阅读切入点：《Why some scientists leave the lab for finance》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -6740,7 +6794,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nature.com/articles/d41586-026-04017-8",
     "publishedAt": "2026-12-09",
     "summary": "据标题的阅读切入点：《AI’s water use is colossal — scientists are now revealing just how big》。区分模型能力、产品体验与商业承诺；核对具体任务、比较基线、数据限制与使用成本，避免把演示当成普遍能力。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -6749,7 +6803,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nature.com/articles/s41586-026-11364-z",
     "publishedAt": "2026-12-09",
     "summary": "据标题的阅读切入点：《Superbubble breakout shapes the Milky Way and the Radcliffe Wave》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -6758,7 +6812,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nature.com/articles/s41586-026-11383-w",
     "publishedAt": "2026-12-09",
     "summary": "据标题的阅读切入点：《Lineages leading to European dog breeds diverged by the high Middle Ages》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -6767,7 +6821,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nature.com/articles/s41586-026-11404-8",
     "publishedAt": "2026-12-09",
     "summary": "据标题的阅读切入点：《Paralogue screens reveal RNF19A–RNF19B as redundant suppressors of tumour immunity》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -6776,7 +6830,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nature.com/articles/s41586-026-11131-0",
     "publishedAt": "2026-12-09",
     "summary": "据标题的阅读切入点：《Young donor extracellular vesicles enhance mRNA vaccination in aged mice》。记录研究尺度、实验体系和关键对照；作者从分子现象推到生物功能时，还需要补上哪些验证？",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -6785,7 +6839,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nature.com/articles/s41586-026-11362-1",
     "publishedAt": "2026-12-09",
     "summary": "据标题的阅读切入点：《Age-dependent cGAS–STING activation impairs microglial amyloid clearance》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -6794,7 +6848,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nature.com/articles/s41586-026-11419-1",
     "publishedAt": "2026-12-09",
     "summary": "据标题的阅读切入点：《Rapid global growth and intensification of dengue since 1990》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -6803,7 +6857,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nature.com/articles/s41586-026-11296-8",
     "publishedAt": "2026-12-09",
     "summary": "据标题的阅读切入点：《Perovskite/silicon tandem solar modules for automotive photovoltaics》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -6812,7 +6866,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nature.com/articles/s41586-026-11402-w",
     "publishedAt": "2026-12-09",
     "summary": "据标题的阅读切入点：《Microscopic light-emitting diode integration by fluidic self-assembly》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -6821,7 +6875,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nature.com/articles/s41586-026-11407-5",
     "publishedAt": "2026-12-09",
     "summary": "据标题的阅读切入点：《Collateral mutagenesis funnels varied DNA damage types into signature SBS5》。记录研究尺度、实验体系和关键对照；作者从分子现象推到生物功能时，还需要补上哪些验证？",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -6830,7 +6884,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nature.com/articles/s41586-026-11374-x",
     "publishedAt": "2026-12-09",
     "summary": "据标题的阅读切入点：《The safety and scalability trade-off over 20 years of autonomous driving》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -6839,7 +6893,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nature.com/articles/s41586-026-11414-6",
     "publishedAt": "2026-12-09",
     "summary": "据标题的阅读切入点：《Diffusion-limited redox catalysis in covalently constrained protein interfaces》。分清理论、实验装置与工程应用；关注稳定性、能量收支和验证条件，避免把单点突破当成可用系统。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -6848,7 +6902,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nature.com/articles/s41586-026-11386-7",
     "publishedAt": "2026-12-09",
     "summary": "据标题的阅读切入点：《The oldest known elephant butchery event》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -6857,7 +6911,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nature.com/articles/s41586-026-11400-y",
     "publishedAt": "2026-12-09",
     "summary": "据标题的阅读切入点：《Phosphatidylethanolamine lipids secreted by CD8+ T cells mediate cytotoxic immunity》。记录研究尺度、实验体系和关键对照；作者从分子现象推到生物功能时，还需要补上哪些验证？",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -6866,7 +6920,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nature.com/articles/s41586-026-11389-4",
     "publishedAt": "2026-12-09",
     "summary": "据标题的阅读切入点：《The contribution of animal pollinators to world crops》。关注观察地点、季节与样本范围；把物种行为、环境压力和人的解释分开，核对结论的适用边界。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -6875,7 +6929,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nature.com/articles/s41586-026-11344-3",
     "publishedAt": "2026-12-09",
     "summary": "据标题的阅读切入点：《Electric and magnetic multipoles in g-wave altermagnet CrSb》。核对收入、利润、现金流与估值各自的口径；关注风险由谁承担以及信息是否完整，不从报道直接推出交易决定。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -6884,7 +6938,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nature.com/articles/s41586-026-11377-8",
     "publishedAt": "2026-12-09",
     "summary": "据标题的阅读切入点：《Multiscale wrinkling and folding dynamics in epithelial shells》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -6893,7 +6947,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nature.com/articles/s41586-026-11412-8",
     "publishedAt": "2026-12-09",
     "summary": "据标题的阅读切入点：《Polo-like kinase 3 restricts HIV-1 translation in resting CD4+ T cells》。记录研究尺度、实验体系和关键对照；作者从分子现象推到生物功能时，还需要补上哪些验证？",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -6902,7 +6956,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nature.com/articles/s41586-026-11384-9",
     "publishedAt": "2026-12-09",
     "summary": "据标题的阅读切入点：《Trans-branching controls polyubiquitin chain signalling in DNA replication》。记录研究尺度、实验体系和关键对照；作者从分子现象推到生物功能时，还需要补上哪些验证？",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -6911,7 +6965,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nature.com/articles/s41586-026-11408-4",
     "publishedAt": "2026-12-09",
     "summary": "据标题的阅读切入点：《Ordered Pyrin inflammasome assembly is licensed by regulated condensation》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -6920,7 +6974,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nature.com/articles/s41586-026-11415-5",
     "publishedAt": "2026-12-09",
     "summary": "据标题的阅读切入点：《FGF induces reversible oligodendrocyte disease states and myelin damage》。先确认是细胞、动物还是人体证据，再看对照、样本量和风险；科研报道的可能性不能直接当作个人诊疗建议。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -6929,7 +6983,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nature.com/articles/s41586-026-11387-6",
     "publishedAt": "2026-12-09",
     "summary": "据标题的阅读切入点：《Attosecond interferometry of electron recollision in solutions》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -6938,7 +6992,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nature.com/articles/s41586-026-11441-3",
     "publishedAt": "2026-12-09",
     "summary": "据标题的阅读切入点：《Bridging the surgical gap in an FDA IDE transcontinental telesurgery trial》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -6947,7 +7001,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nature.com/articles/s41586-026-11130-1",
     "publishedAt": "2026-12-09",
     "summary": "据标题的阅读切入点：《Lipid kinase PI5P4Kγ suppresses dendritic cell-driven anti-tumour immunity》。记录研究尺度、实验体系和关键对照；作者从分子现象推到生物功能时，还需要补上哪些验证？",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -6956,7 +7010,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nature.com/articles/s41586-026-11361-2",
     "publishedAt": "2026-12-09",
     "summary": "据标题的阅读切入点：《AMOC weakening unlikely to cool large parts of Europe in a warming climate》。核对空间范围、时间尺度与基线；分清观测趋势、情景预测和政策判断，关注不确定性如何表达。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -6965,7 +7019,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nature.com/articles/s41586-026-11307-8",
     "publishedAt": "2026-12-09",
     "summary": "据标题的阅读切入点：《Reaction-generated Zn3(OH)3–Cu interfaces for CO2 hydrogenation to methanol》。记录研究尺度、实验体系和关键对照；作者从分子现象推到生物功能时，还需要补上哪些验证？",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -6974,7 +7028,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nature.com/articles/s41586-026-11444-0",
     "publishedAt": "2026-12-09",
     "summary": "据标题的阅读切入点：《Origin of Earth’s volatiles from mercury isotopes in Ryugu and Bennu》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -6983,7 +7037,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nature.com/articles/s41586-026-11397-4",
     "publishedAt": "2026-12-09",
     "summary": "据标题的阅读切入点：《Gene therapy improves phenotypes in a SHANK3 marmoset model of autism》。先确认是细胞、动物还是人体证据，再看对照、样本量和风险；科研报道的可能性不能直接当作个人诊疗建议。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -6992,7 +7046,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nature.com/articles/s41586-026-11385-8",
     "publishedAt": "2026-12-09",
     "summary": "据标题的阅读切入点：《High-temperature superconductivity in Nd0.85Sr0.15NiO2 membranes under pressure》。分清理论、实验装置与工程应用；关注稳定性、能量收支和验证条件，避免把单点突破当成可用系统。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -7001,7 +7055,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nature.com/articles/d41586-026-03727-3",
     "publishedAt": "2026-12-08",
     "summary": "据标题的阅读切入点：《Festive wishes from Nature》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -7010,7 +7064,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nature.com/articles/d41586-026-04008-9",
     "publishedAt": "2026-12-08",
     "summary": "据标题的阅读切入点：《Research careers should extend beyond university walls》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -7019,7 +7073,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nature.com/articles/d41586-026-04006-x",
     "publishedAt": "2026-12-08",
     "summary": "据标题的阅读切入点：《We should plan for the possibility of AI suffering》。区分模型能力、产品体验与商业承诺；核对具体任务、比较基线、数据限制与使用成本，避免把演示当成普遍能力。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -7028,7 +7082,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nature.com/articles/d41586-026-03923-1",
     "publishedAt": "2026-12-08",
     "summary": "据标题的阅读切入点：《Seafood farms breed a boom in rivers’ drug-resistant microbes》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -7037,7 +7091,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nature.com/articles/s41586-026-11516-1",
     "publishedAt": "2026-12-08",
     "summary": "据标题的阅读切入点：《One-step azetidine synthesis by C(sp3)–H amination of free amines》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -7046,7 +7100,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nature.com/articles/d41586-026-04007-w",
     "publishedAt": "2026-12-08",
     "summary": "据标题的阅读切入点：《Clinical guidelines should flag pivotal trials》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -7055,7 +7109,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nature.com/articles/d41586-026-03983-3",
     "publishedAt": "2026-12-08",
     "summary": "据标题的阅读切入点：《Found: supervolcano’s secret magma stash》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -7064,7 +7118,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nature.com/articles/d41586-026-04005-y",
     "publishedAt": "2026-12-08",
     "summary": "据标题的阅读切入点：《AI should free workers, not overburden them》。区分模型能力、产品体验与商业承诺；核对具体任务、比较基线、数据限制与使用成本，避免把演示当成普遍能力。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -7073,7 +7127,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nature.com/articles/d41586-026-03977-1",
     "publishedAt": "2026-12-08",
     "summary": "据标题的阅读切入点：《AI’s dangers were exposed in 2026 — but they are not inevitable》。区分模型能力、产品体验与商业承诺；核对具体任务、比较基线、数据限制与使用成本，避免把演示当成普遍能力。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -7082,7 +7136,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nature.com/articles/s41586-026-11510-7",
     "publishedAt": "2026-12-08",
     "summary": "据标题的阅读切入点：《A universal log for medical AI》。区分模型能力、产品体验与商业承诺；核对具体任务、比较基线、数据限制与使用成本，避免把演示当成普遍能力。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -7091,7 +7145,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nature.com/articles/d41586-026-03965-5",
     "publishedAt": "2026-12-08",
     "summary": "据标题的阅读切入点：《How to advance universal health coverage in the poorest countries》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -7100,7 +7154,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nature.com/articles/d41586-026-04027-6",
     "publishedAt": "2026-12-08",
     "summary": "据标题的阅读切入点：《Daily briefing: Meet the people who shaped science in 2026》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -7109,7 +7163,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nature.com/articles/d41586-026-04018-7",
     "publishedAt": "2026-12-08",
     "summary": "据标题的阅读切入点：《Fast-warming Arctic sets record for greenness in 2026》。核对空间范围、时间尺度与基线；分清观测趋势、情景预测和政策判断，关注不确定性如何表达。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -7118,7 +7172,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nature.com/articles/d41586-026-03970-8",
     "publishedAt": "2026-12-08",
     "summary": "据标题的阅读切入点：《The NSF has never gone this long without a permanent leader — and there’s no end in sight》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -7127,7 +7181,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nature.com/articles/d41586-026-03961-9",
     "publishedAt": "2026-12-08",
     "summary": "据标题的阅读切入点：《The world is facing a critical shortage of metals — these rock-eating microbes could help》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -7136,7 +7190,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.nature.com/articles/d41586-026-03618-7",
     "publishedAt": "2026-12-08",
     "summary": "据标题的阅读切入点：《Accelerating extinction risk for reef-building corals》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -7182,78 +7236,6 @@ window.MAGAZINE_ARTICLES = [
     "publishedAt": "2026-12-07",
     "summary": "据标题的阅读切入点：《Photochemical deconstruction of alkenes into alkylating reagents》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
     "checkedAt": "2026-12-10",
-    "summaryBasis": "title-and-publication"
-  },
-  {
-    "publication": "nature",
-    "title": "Cracked — researchers solve the paradox of egg shells",
-    "url": "https://www.nature.com/articles/d41586-026-03990-4",
-    "publishedAt": "2026-12-07",
-    "summary": "据标题的阅读切入点：《Cracked — researchers solve the paradox of egg shells》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
-    "summaryBasis": "title-and-publication"
-  },
-  {
-    "publication": "nature",
-    "title": "Author Correction: Structure and mechanism of the human bile acid transporter OSTα–OSTβ",
-    "url": "https://www.nature.com/articles/s41586-026-11515-2",
-    "publishedAt": "2026-12-07",
-    "summary": "据标题的阅读切入点：《Author Correction: Structure and mechanism of the human bile acid transporter OSTα–OSTβ》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
-    "summaryBasis": "title-and-publication"
-  },
-  {
-    "publication": "nature",
-    "title": "Will vibe-coded software help your research?",
-    "url": "https://www.nature.com/articles/d41586-026-03814-5",
-    "publishedAt": "2026-12-07",
-    "summary": "据标题的阅读切入点：《Will vibe-coded software help your research?》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
-    "summaryBasis": "title-and-publication"
-  },
-  {
-    "publication": "nature",
-    "title": "Beyond big pharma: these innovative routes can transform drug development",
-    "url": "https://www.nature.com/articles/d41586-026-03960-w",
-    "publishedAt": "2026-12-07",
-    "summary": "据标题的阅读切入点：《Beyond big pharma: these innovative routes can transform drug development》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-09",
-    "summaryBasis": "title-and-publication"
-  },
-  {
-    "publication": "nature",
-    "title": "The oncologist who helped to develop a treatment for ‘undruggable’ pancreatic cancer",
-    "url": "https://www.nature.com/articles/d41586-026-03734-4",
-    "publishedAt": "2026-12-07",
-    "summary": "据标题的阅读切入点：《The oncologist who helped to develop a treatment for ‘undruggable’ pancreatic cancer》。先确认是细胞、动物还是人体证据，再看对照、样本量和风险；科研报道的可能性不能直接当作个人诊疗建议。",
-    "checkedAt": "2026-12-09",
-    "summaryBasis": "title-and-publication"
-  },
-  {
-    "publication": "nature",
-    "title": "The queen’s secret: this neuroscientist unlocked a major mystery of naked mole rat society",
-    "url": "https://www.nature.com/articles/d41586-026-03737-1",
-    "publishedAt": "2026-12-07",
-    "summary": "据标题的阅读切入点：《The queen’s secret: this neuroscientist unlocked a major mystery of naked mole rat society》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-09",
-    "summaryBasis": "title-and-publication"
-  },
-  {
-    "publication": "nature",
-    "title": "Stunning first images from NASA’s Roman telescope bring some astronomers to tears",
-    "url": "https://www.nature.com/articles/d41586-026-03928-w",
-    "publishedAt": "2026-12-07",
-    "summary": "据标题的阅读切入点：《Stunning first images from NASA’s Roman telescope bring some astronomers to tears》。把直接观测与模型推断分开记录；结论依赖哪些仪器、样本和误差范围，还有哪些替代解释？",
-    "checkedAt": "2026-12-09",
-    "summaryBasis": "title-and-publication"
-  },
-  {
-    "publication": "nature",
-    "title": "This physicist found incredibly rare ‘glueball’ particles after a two-decade hunt",
-    "url": "https://www.nature.com/articles/d41586-026-03732-6",
-    "publishedAt": "2026-12-07",
-    "summary": "据标题的阅读切入点：《This physicist found incredibly rare ‘glueball’ particles after a two-decade hunt》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-09",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -7362,11 +7344,20 @@ window.MAGAZINE_ARTICLES = [
   },
   {
     "publication": "sciencenews",
+    "title": "Evidence for climate change’s impact on health continues to mount",
+    "url": "https://www.sciencenews.org/article/climate-change-health-endangerment",
+    "publishedAt": "2026-12-10",
+    "summary": "据标题的阅读切入点：《Evidence for climate change’s impact on health continues to mount》。核对空间范围、时间尺度与基线；分清观测趋势、情景预测和政策判断，关注不确定性如何表达。",
+    "checkedAt": "2026-12-11",
+    "summaryBasis": "title-and-publication"
+  },
+  {
+    "publication": "sciencenews",
     "title": "A second person has died from alpha-gal syndrome",
     "url": "https://www.sciencenews.org/article/alpha-gal-syndrome-death-tick-red-meat-allergy",
     "publishedAt": "2026-12-10",
     "summary": "据标题的阅读切入点：《A second person has died from alpha-gal syndrome》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -7375,7 +7366,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.sciencenews.org/article/ai-internet-security-encryption-data",
     "publishedAt": "2026-12-09",
     "summary": "据标题的阅读切入点：《AI found a weakness in internet security. Here’s what that could mean》。区分模型能力、产品体验与商业承诺；核对具体任务、比较基线、数据限制与使用成本，避免把演示当成普遍能力。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -7384,7 +7375,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.sciencenews.org/article/apps-skin-cancer-scan-ai-mole-benign",
     "publishedAt": "2026-12-09",
     "summary": "据标题的阅读切入点：《Using apps to detect skin cancer? Proceed with caution》。先确认是细胞、动物还是人体证据，再看对照、样本量和风险；科研报道的可能性不能直接当作个人诊疗建议。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -7393,7 +7384,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.sciencenews.org/article/carrier-snails-picky-decorators-shells",
     "publishedAt": "2026-12-09",
     "summary": "据标题的阅读切入点：《Carrier snails are picky decorators》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -7402,7 +7393,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.sciencenews.org/article/never-home-alone-critters-indoors-database",
     "publishedAt": "2026-12-08",
     "summary": "据标题的阅读切入点：《You’re never home alone thanks to these common critters》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -7411,7 +7402,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.sciencenews.org/article/first-images-nasa-roman-space-telescope",
     "publishedAt": "2026-12-07",
     "summary": "据标题的阅读切入点：《See the first images from NASA’s Roman space telescope》。把直接观测与模型推断分开记录；结论依赖哪些仪器、样本和误差范围，还有哪些替代解释？",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -7420,7 +7411,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.sciencenews.org/article/ai-question-languages-energy-english",
     "publishedAt": "2026-12-07",
     "summary": "据标题的阅读切入点：《Ask AI the same question in another language and its energy use can soar》。区分模型能力、产品体验与商业承诺；核对具体任务、比较基线、数据限制与使用成本，避免把演示当成普遍能力。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -7429,7 +7420,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.sciencenews.org/article/billion-people-water-insecurity-access",
     "publishedAt": "2026-12-07",
     "summary": "据标题的阅读切入点：《Nearly a billion people face water challenges — and not always from lack》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -7438,12 +7429,12 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.sciencenews.org/article/theoretical-physics-ai-calculation",
     "publishedAt": "2026-12-04",
     "summary": "据标题的阅读切入点：《Theoretical physicists brace for AI’s impact》。区分模型能力、产品体验与商业承诺；核对具体任务、比较基线、数据限制与使用成本，避免把演示当成普遍能力。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication",
     "hotRank": 6,
     "hotSource": "https://www.sciencenews.org/",
     "hotLabel": "Trending Stories",
-    "hotCheckedAt": "2026-12-10"
+    "hotCheckedAt": "2026-12-11"
   },
   {
     "publication": "sciencenews",
@@ -7451,7 +7442,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.sciencenews.org/article/planet-x2-odd-orbit-outer-solar-system",
     "publishedAt": "2026-12-04",
     "summary": "据标题的阅读切入点：《Can a Planet X2 explain the oddities of the outer solar system?》。把直接观测与模型推断分开记录；结论依赖哪些仪器、样本和误差范围，还有哪些替代解释？",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -7460,7 +7451,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.sciencenews.org/article/earliest-animal-transport-wallabies-sea",
     "publishedAt": "2026-12-03",
     "summary": "据标题的阅读切入点：《People may have sailed the seas with wallabies in tow 42,000 years ago》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -7469,7 +7460,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.sciencenews.org/article/chloroquine-malaria-drug-artemisinin",
     "publishedAt": "2026-12-03",
     "summary": "据标题的阅读切入点：《An old weapon against malaria might work again》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -7478,7 +7469,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.sciencenews.org/article/hpv-vaccine-kids-cancer-prevention",
     "publishedAt": "2026-12-02",
     "summary": "据标题的阅读切入点：《Starting HPV shots earlier could protect more kids from cancer》。先确认是细胞、动物还是人体证据，再看对照、样本量和风险；科研报道的可能性不能直接当作个人诊疗建议。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -7487,7 +7478,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.sciencenews.org/article/gaia-spotted-26-hidden-black-holes-star",
     "publishedAt": "2026-12-02",
     "summary": "据标题的阅读切入点：《Gaia has now spotted 26 hidden black holes by tracking stars》。把直接观测与模型推断分开记录；结论依赖哪些仪器、样本和误差范围，还有哪些替代解释？",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -7496,7 +7487,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.sciencenews.org/article/marine-compound-brain-eating-amoeba",
     "publishedAt": "2026-12-01",
     "summary": "据标题的阅读切入点：《A newfound compound may slow the rampage of a brain-eating amoeba》。区分相关性、实验干预与机制解释；留意参与者范围、测量方法和结果能否迁移到日常生活。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -7505,7 +7496,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.sciencenews.org/article/fossil-owl-nocturnal-diurnal-47-million",
     "publishedAt": "2026-12-01",
     "summary": "据标题的阅读切入点：《This fossilized bird was no night owl》。关注观察地点、季节与样本范围；把物种行为、环境压力和人的解释分开，核对结论的适用边界。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -7514,7 +7505,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.sciencenews.org/article/space-nuclear-explosion-satellites",
     "publishedAt": "2026-11-30",
     "summary": "据标题的阅读切入点：《A nuclear explosion in space could devastate most of Earth’s satellites》。把直接观测与模型推断分开记录；结论依赖哪些仪器、样本和误差范围，还有哪些替代解释？",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -7523,7 +7514,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.sciencenews.org/article/semaglutide-obesity-young-children-bmi",
     "publishedAt": "2026-11-30",
     "summary": "据标题的阅读切入点：《Semaglutide could help manage obesity in young children》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -7532,12 +7523,12 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.sciencenews.org/article/legless-geckos-evolved-like-snakes",
     "publishedAt": "2026-11-25",
     "summary": "据标题的阅读切入点：《Australia’s legless geckos evolved like snakes did》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication",
     "hotRank": 7,
     "hotSource": "https://www.sciencenews.org/",
     "hotLabel": "Trending Stories",
-    "hotCheckedAt": "2026-12-10"
+    "hotCheckedAt": "2026-12-11"
   },
   {
     "publication": "sciencenews",
@@ -7545,7 +7536,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.sciencenews.org/article/close-supernova-secrets-white-dwarf",
     "publishedAt": "2026-11-25",
     "summary": "据标题的阅读切入点：《A cosmically close supernova may spill the stellar explosion’s secrets》。把直接观测与模型推断分开记录；结论依赖哪些仪器、样本和误差范围，还有哪些替代解释？",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -7581,12 +7572,12 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.sciencenews.org/article/riemann-hypothesis-solved-math-ai",
     "publishedAt": "2026-11-23",
     "summary": "据标题的阅读切入点：《Math’s holy grail, the Riemann hypothesis, appears solved with AI’s help》。先写清问题的定义与假设，再找关键论证；哪些是已证明结果，哪些是数值迹象或尚未解决的猜想？",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication",
     "hotRank": 1,
     "hotSource": "https://www.sciencenews.org/",
     "hotLabel": "Trending Stories",
-    "hotCheckedAt": "2026-12-10"
+    "hotCheckedAt": "2026-12-11"
   },
   {
     "publication": "sciencenews",
@@ -7594,12 +7585,12 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.sciencenews.org/article/positive-masculinity-male-studies-field",
     "publishedAt": "2026-11-23",
     "summary": "据标题的阅读切入点：《The notion of ‘positive masculinity’ is dividing the male studies field》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication",
     "hotRank": 8,
     "hotSource": "https://www.sciencenews.org/",
     "hotLabel": "Trending Stories",
-    "hotCheckedAt": "2026-12-10"
+    "hotCheckedAt": "2026-12-11"
   },
   {
     "publication": "sciencenews",
@@ -7670,12 +7661,12 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.sciencenews.org/article/super-el-nino-historic-effect-hurricane",
     "publishedAt": "2026-11-20",
     "summary": "据标题的阅读切入点：《This year’s El Niño is unlike any other on record》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication",
-    "hotRank": 4,
+    "hotRank": 3,
     "hotSource": "https://www.sciencenews.org/",
     "hotLabel": "Trending Stories",
-    "hotCheckedAt": "2026-12-10"
+    "hotCheckedAt": "2026-12-11"
   },
   {
     "publication": "sciencenews",
@@ -7764,12 +7755,12 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.sciencenews.org/article/stars-andromeda-galaxy-merge-little-bao",
     "publishedAt": "2026-11-18",
     "summary": "据标题的阅读切入点：《Two stars in the Andromeda galaxy merged before astronomers’ eyes》。把直接观测与模型推断分开记录；结论依赖哪些仪器、样本和误差范围，还有哪些替代解释？",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication",
-    "hotRank": 3,
+    "hotRank": 2,
     "hotSource": "https://www.sciencenews.org/",
     "hotLabel": "Trending Stories",
-    "hotCheckedAt": "2026-12-10"
+    "hotCheckedAt": "2026-12-11"
   },
   {
     "publication": "sciencenews",
@@ -7876,12 +7867,12 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.sciencenews.org/article/dark-magic-mushroom-psilocybin-amatoxin",
     "publishedAt": "2026-11-11",
     "summary": "据标题的阅读切入点：《This magic mushroom can kill》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication",
     "hotRank": 5,
     "hotSource": "https://www.sciencenews.org/",
     "hotLabel": "Trending Stories",
-    "hotCheckedAt": "2026-12-10"
+    "hotCheckedAt": "2026-12-11"
   },
   {
     "publication": "sciencenews",
@@ -7934,12 +7925,12 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.sciencenews.org/article/semaglutide-chronic-kidney-disease",
     "publishedAt": "2026-11-09",
     "summary": "据标题的阅读切入点：《Drugs like Ozempic may help reverse chronic kidney disease》。先确认是细胞、动物还是人体证据，再看对照、样本量和风险；科研报道的可能性不能直接当作个人诊疗建议。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication",
-    "hotRank": 2,
+    "hotRank": 4,
     "hotSource": "https://www.sciencenews.org/",
     "hotLabel": "Trending Stories",
-    "hotCheckedAt": "2026-12-10"
+    "hotCheckedAt": "2026-12-11"
   },
   {
     "publication": "sciencenews",
@@ -8105,15 +8096,6 @@ window.MAGAZINE_ARTICLES = [
   },
   {
     "publication": "sciencenews",
-    "title": "Some of the world’s biggest bats are getting smaller",
-    "url": "https://www.sciencenews.org/article/bats-get-smaller-madagascan-flying-fox",
-    "publishedAt": "2026-10-29",
-    "summary": "据标题的阅读切入点：《Some of the world’s biggest bats are getting smaller》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-11-09",
-    "summaryBasis": "title-and-publication"
-  },
-  {
-    "publication": "sciencenews",
     "title": "AI could turn scientific papers into research assistants",
     "url": "https://www.sciencenews.org/article/ai-scientific-papers-research-assistant",
     "publishedAt": "2026-10-21",
@@ -8121,15 +8103,6 @@ window.MAGAZINE_ARTICLES = [
     "checkedAt": "2026-10-26",
     "featuredReason": "直接服务研究生的方法训练：报道介绍将论文附带代码、方法和数据整理为经过参考输出测试的工具，可据此为自己的文献复现建立依赖、测试与结果核对清单。",
     "featuredPriority": 15
-  },
-  {
-    "publication": "sciencenews",
-    "title": "These tiny snakes cartwheel to escape danger",
-    "url": "https://www.sciencenews.org/article/tiny-snakes-cartwheel-escape-video",
-    "publishedAt": "2026-10-19",
-    "summary": "据标题的阅读切入点：《These tiny snakes cartwheel to escape danger》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-09",
-    "summaryBasis": "title-and-publication"
   },
   {
     "title": "Artemis II results show how much science people can do at the moon",
@@ -9669,11 +9642,74 @@ window.MAGAZINE_ARTICLES = [
   },
   {
     "publication": "smithsonian",
+    "title": "Princess Diana's Iconic 'Revenge Dress' Sat in a Wooden Chest in Scotland for Decades. It Just Sold for a Record $7.2 Million at Auction",
+    "url": "https://www.smithsonianmag.com/smart-news/princess-dianas-iconic-revenge-dress-sat-in-a-wooden-chest-in-scotland-for-decades-it-just-sold-for-a-record-7-million-at-auction-180990019/",
+    "publishedAt": "2026-12-10",
+    "summary": "据标题的阅读切入点：《Princess Diana's Iconic 'Revenge Dress' Sat in a Wooden Chest in Scotland for Decades. It Just Sold for a Record $7.2 Million at Auction》。从作者选取的细节与观察角度入手；区分个人体验、文化解释与普遍判断，记录一个与你自身经验相关的问题。",
+    "checkedAt": "2026-12-11",
+    "summaryBasis": "title-and-publication"
+  },
+  {
+    "publication": "smithsonian",
+    "title": "El Niño Has Been Sending Sea-Level Raising Kelvin Waves to California's Coast—and Another One Might Arrive Next Week",
+    "url": "https://www.smithsonianmag.com/smart-news/el-nino-has-been-sending-sea-level-raising-kelvin-waves-to-californias-coast-and-another-one-might-arrive-next-week-180990017/",
+    "publishedAt": "2026-12-10",
+    "summary": "据标题的阅读切入点：《El Niño Has Been Sending Sea-Level Raising Kelvin Waves to California's Coast—and Another One Might Arrive Next Week》。从作者选取的细节与观察角度入手；区分个人体验、文化解释与普遍判断，记录一个与你自身经验相关的问题。",
+    "checkedAt": "2026-12-11",
+    "summaryBasis": "title-and-publication"
+  },
+  {
+    "publication": "smithsonian",
+    "title": "From 'Finding Nemo' to '9 to 5,' These 25 'Culturally, Historically or Aesthetically' Significant Movies Are Now Joining the National Film Registry for Preservation",
+    "url": "https://www.smithsonianmag.com/smart-news/from-finding-nemo-to-9-to-5-these-25-culturally-historically-or-aesthetically-significant-movies-are-now-joining-the-national-film-registry-for-preservation-180990015/",
+    "publishedAt": "2026-12-10",
+    "summary": "据标题的阅读切入点：《From 'Finding Nemo' to '9 to 5,' These 25 'Culturally, Historically or Aesthetically' Significant Movies Are Now Joining the National Film Registry for Preservation》。区分作品或赛事本身、产业环境和个人评价；找出支撑判断的具体细节，避免只记住评分、输赢或热度。",
+    "checkedAt": "2026-12-11",
+    "summaryBasis": "title-and-publication"
+  },
+  {
+    "publication": "smithsonian",
+    "title": "These Iconic, Fearsome Velociraptors May Have Belonged to Four Different Species, According to New Research",
+    "url": "https://www.smithsonianmag.com/smart-news/these-iconic-fearsome-velociraptors-may-have-belonged-to-four-different-species-according-to-new-research-180990010/",
+    "publishedAt": "2026-12-10",
+    "summary": "据标题的阅读切入点：《These Iconic, Fearsome Velociraptors May Have Belonged to Four Different Species, According to New Research》。关注观察地点、季节与样本范围；把物种行为、环境压力和人的解释分开，核对结论的适用边界。",
+    "checkedAt": "2026-12-11",
+    "summaryBasis": "title-and-publication"
+  },
+  {
+    "publication": "smithsonian",
+    "title": "Earth's Biggest Migration Happens in the Ocean's Twilight Zone. But These Vertical Movements of Plankton, Shrimp and Fish Are in Peril, With the Whole Ecosystem at Stake",
+    "url": "https://www.smithsonianmag.com/science-nature/earths-biggest-migration-happens-in-the-oceans-twilight-zone-but-these-vertical-movements-of-plankton-shrimp-and-fish-are-in-peril-with-the-whole-ecosystem-at-stake-180989983/",
+    "publishedAt": "2026-12-10",
+    "summary": "据标题的阅读切入点：《Earth's Biggest Migration Happens in the Ocean's Twilight Zone. But These Vertical Movements of Plankton, Shrimp and Fish Are in Peril, With the Whole Ecosystem at Stake》。从作者选取的细节与观察角度入手；区分个人体验、文化解释与普遍判断，记录一个与你自身经验相关的问题。",
+    "checkedAt": "2026-12-11",
+    "summaryBasis": "title-and-publication"
+  },
+  {
+    "publication": "smithsonian",
+    "title": "Venus May Have Once Been Able to Host Life—but Only for a Brief Time Early in Its History, Computer Simulations Suggest",
+    "url": "https://www.smithsonianmag.com/smart-news/venus-may-have-once-been-able-to-host-life-but-only-for-a-brief-time-early-in-its-history-computer-simulations-suggest-180990011/",
+    "publishedAt": "2026-12-10",
+    "summary": "据标题的阅读切入点：《Venus May Have Once Been Able to Host Life—but Only for a Brief Time Early in Its History, Computer Simulations Suggest》。从作者选取的细节与观察角度入手；区分个人体验、文化解释与普遍判断，记录一个与你自身经验相关的问题。",
+    "checkedAt": "2026-12-11",
+    "summaryBasis": "title-and-publication"
+  },
+  {
+    "publication": "smithsonian",
+    "title": "A New Ceremony Is Coming to Stonehenge. In 2027, Four Lucky Couples Can Get Married at the Millennia-Old Monument",
+    "url": "https://www.smithsonianmag.com/smart-news/a-new-ceremony-is-coming-to-stonehenge-in-2027-four-lucky-couples-can-get-married-at-the-millennia-old-monument-180990012/",
+    "publishedAt": "2026-12-10",
+    "summary": "据标题的阅读切入点：《A New Ceremony Is Coming to Stonehenge. In 2027, Four Lucky Couples Can Get Married at the Millennia-Old Monument》。从作者选取的细节与观察角度入手；区分个人体验、文化解释与普遍判断，记录一个与你自身经验相关的问题。",
+    "checkedAt": "2026-12-11",
+    "summaryBasis": "title-and-publication"
+  },
+  {
+    "publication": "smithsonian",
     "title": "A Small, Smushed Reptile Skull From More Than 270 Million Years Ago Could Hold the Earliest Evidence of an Eardrum Among Land Animals",
     "url": "https://www.smithsonianmag.com/smithsonian-institution/a-small-smushed-reptile-skull-from-more-than-270-million-years-ago-could-hold-the-earliest-evidence-of-an-eardrum-among-land-animals-180990013/",
     "publishedAt": "2026-12-10",
     "summary": "据标题的阅读切入点：《A Small, Smushed Reptile Skull From More Than 270 Million Years Ago Could Hold the Earliest Evidence of an Eardrum Among Land Animals》。关注观察地点、季节与样本范围；把物种行为、环境压力和人的解释分开，核对结论的适用边界。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -9682,7 +9718,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.smithsonianmag.com/smart-news/what-happens-when-internet-art-enters-the-physical-realm-a-new-exhibition-puts-25-years-of-digitial-works-into-a-giant-desktop-style-gallery-180990006/",
     "publishedAt": "2026-12-09",
     "summary": "据标题的阅读切入点：《What Happens When Internet Art Enters the Physical Realm? A New Exhibition Puts 25 Years of Digital Works Into a Giant Desktop-Style Gallery》。从作者选取的细节与观察角度入手；区分个人体验、文化解释与普遍判断，记录一个与你自身经验相关的问题。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -9691,16 +9727,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.smithsonianmag.com/smart-news/napoleon-carried-this-gilded-saber-into-the-pivotal-battle-of-marengo-in-180ss-it-is-now-poised-to-leave-his-family-possession-for-the-first-time-ever-180990007/",
     "publishedAt": "2026-12-09",
     "summary": "据标题的阅读切入点：《Napoleon Carried This Gilded Saber Into the Pivotal Battle of Marengo in 1800. It's Now Poised to Leave His Family's Possession for the First Time Ever》。从作者选取的细节与观察角度入手；区分个人体验、文化解释与普遍判断，记录一个与你自身经验相关的问题。",
-    "checkedAt": "2026-12-10",
-    "summaryBasis": "title-and-publication"
-  },
-  {
-    "publication": "smithsonian",
-    "title": "The Geminid Meteor Shower Peaks This Weekend. Here's How to Watch the Dazzling Display of Shooting Stars",
-    "url": "https://www.smithsonianmag.com/smart-news/the-geminid-meteor-shower-peaks-this-weekend-heres-how-to-watch-the-dazzling-display-of-shooting-stars-180990008/",
-    "publishedAt": "2026-12-09",
-    "summary": "据标题的阅读切入点：《The Geminid Meteor Shower Peaks This Weekend. Here's How to Watch the Dazzling Display of Shooting Stars》。从作者选取的细节与观察角度入手；区分个人体验、文化解释与普遍判断，记录一个与你自身经验相关的问题。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -9709,6 +9736,15 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.smithsonianmag.com/arts-culture/clouds-have-inspired-great-artists-for-centuries-this-photographer-turned-his-snapshots-of-them-into-stunning-self-portraits-180990009/",
     "publishedAt": "2026-12-09",
     "summary": "据标题的阅读切入点：《Clouds Have Inspired Great Artists for Centuries. This Photographer Turned His Snapshots of Them Into Stunning Self-Portraits》。留意受访者或作者的具体经历、表达语境与选择；把个人叙述和可核实事实分开，记录一个值得继续追问的问题。",
+    "checkedAt": "2026-12-11",
+    "summaryBasis": "title-and-publication"
+  },
+  {
+    "publication": "smithsonian",
+    "title": "The Geminid Meteor Shower Peaks This Weekend. Here's How to Watch the Dazzling Display of Shooting Stars",
+    "url": "https://www.smithsonianmag.com/smart-news/the-geminid-meteor-shower-peaks-this-weekend-heres-how-to-watch-the-dazzling-display-of-shooting-stars-180990008/",
+    "publishedAt": "2026-12-09",
+    "summary": "据标题的阅读切入点：《The Geminid Meteor Shower Peaks This Weekend. Here's How to Watch the Dazzling Display of Shooting Stars》。从作者选取的细节与观察角度入手；区分个人体验、文化解释与普遍判断，记录一个与你自身经验相关的问题。",
     "checkedAt": "2026-12-10",
     "summaryBasis": "title-and-publication"
   },
@@ -9790,7 +9826,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.smithsonianmag.com/history/this-best-selling-1579-book-offered-advice-on-just-about-everything-from-weight-loss-to-alchemy-to-killing-bugs-180989942/",
     "publishedAt": "2026-12-07",
     "summary": "据标题的阅读切入点：《This Best-Selling 1579 Book Offered Advice on Just About Everything, From Weight Loss to Alchemy to Killing Bugs》。从作者选取的细节与观察角度入手；区分个人体验、文化解释与普遍判断，记录一个与你自身经验相关的问题。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -9862,7 +9898,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.smithsonianmag.com/arts-culture/the-ten-best-photography-books-of-2026-180989904/",
     "publishedAt": "2026-12-04",
     "summary": "据标题的阅读切入点：《The Ten Best Photography Books of 2026》。从作者选取的细节与观察角度入手；区分个人体验、文化解释与普遍判断，记录一个与你自身经验相关的问题。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -9943,7 +9979,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.smithsonianmag.com/history/agatha-christie-disappeared-for-11-days-in-december-1926-what-really-happened-when-the-beloved-novelist-went-missing-180989926/",
     "publishedAt": "2026-12-03",
     "summary": "据标题的阅读切入点：《Agatha Christie Disappeared for 11 Days in December 1926. What Really Happened When the Beloved Novelist Went Missing?》。从作者选取的细节与观察角度入手；区分个人体验、文化解释与普遍判断，记录一个与你自身经验相关的问题。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -10087,7 +10123,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.smithsonianmag.com/arts-culture/why-mike-loves-greatest-legacy-may-be-his-advocacy-for-meditation-as-a-way-to-live-a-better-life-180989966/",
     "publishedAt": "2026-12-01",
     "summary": "据标题的阅读切入点：《Why Mike Love’s Greatest Legacy May Be His Advocacy for Meditation as a Way to Live a Better Life》。从作者选取的细节与观察角度入手；区分个人体验、文化解释与普遍判断，记录一个与你自身经验相关的问题。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -10096,7 +10132,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.smithsonianmag.com/arts-culture/the-best-books-of-2026-180989958/",
     "publishedAt": "2026-12-01",
     "summary": "据标题的阅读切入点：《The Best Books of 2026》。从作者选取的细节与观察角度入手；区分个人体验、文化解释与普遍判断，记录一个与你自身经验相关的问题。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -10177,7 +10213,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.smithsonianmag.com/history/how-german-journalist-discovered-his-grandfathers-role-in-the-massacre-of-25000-jews-during-world-war-ii-180989921/",
     "publishedAt": "2026-11-30",
     "summary": "据标题的阅读切入点：《How a German Journalist Uncovered His Grandfather's Role in the Massacre of 25,000 Jews During World War II》。记录研究尺度、实验体系和关键对照；作者从分子现象推到生物功能时，还需要补上哪些验证？",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -10267,7 +10303,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.smithsonianmag.com/arts-culture/the-ten-best-books-about-food-of-2026-180989914/",
     "publishedAt": "2026-11-25",
     "summary": "据标题的阅读切入点：《The Ten Best Books About Food of 2026》。从作者选取的细节与观察角度入手；区分个人体验、文化解释与普遍判断，记录一个与你自身经验相关的问题。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -10326,69 +10362,6 @@ window.MAGAZINE_ARTICLES = [
   },
   {
     "publication": "smithsonian",
-    "title": "The Ten Best History Books of 2026",
-    "url": "https://www.smithsonianmag.com/history/the-ten-best-history-books-of-2026-180989900/",
-    "publishedAt": "2026-11-24",
-    "summary": "据标题的阅读切入点：《The Ten Best History Books of 2026》。从作者选取的细节与观察角度入手；区分个人体验、文化解释与普遍判断，记录一个与你自身经验相关的问题。",
-    "checkedAt": "2026-12-10",
-    "summaryBasis": "title-and-publication"
-  },
-  {
-    "publication": "smithsonian",
-    "title": "The First-Ever Children's Booker Prize Revealed Its Eight Shortlisted Finalists. Meet the Four Young Judges Deciding the Winner",
-    "url": "https://www.smithsonianmag.com/smart-news/the-first-ever-childrens-booker-prize-revealed-its-eight-shortlisted-finalists-meet-the-four-young-judges-deciding-the-winner-180989940/",
-    "publishedAt": "2026-11-24",
-    "summary": "据标题的阅读切入点：《The First-Ever Children's Booker Prize Revealed Its Eight Shortlisted Finalists. Meet the Four Young Judges Deciding the Winner》。从作者选取的细节与观察角度入手；区分个人体验、文化解释与普遍判断，记录一个与你自身经验相关的问题。",
-    "checkedAt": "2026-11-29",
-    "summaryBasis": "title-and-publication"
-  },
-  {
-    "publication": "smithsonian",
-    "title": "A.I. Cracked the Riemann Hypothesis, the Most Famous Unsolved Math Problem. The Proof Is 17 Million Lines Long",
-    "url": "https://www.smithsonianmag.com/innovation/ai-cracked-the-riemann-hypothesis-the-most-famous-unsolved-math-problem-the-proof-is-17-million-lines-long-180989939/",
-    "publishedAt": "2026-11-24",
-    "summary": "据标题的阅读切入点：《A.I. Cracked the Riemann Hypothesis, the Most Famous Unsolved Math Problem. The Proof Is 17 Million Lines Long》。先写清问题的定义与假设，再找关键论证；哪些是已证明结果，哪些是数值迹象或尚未解决的猜想？",
-    "checkedAt": "2026-11-29",
-    "summaryBasis": "title-and-publication"
-  },
-  {
-    "publication": "smithsonian",
-    "title": "In the Heart of Harlem, a New Museum Tells the Overlooked Story of the Civil Rights Movement in the North",
-    "url": "https://www.smithsonianmag.com/smart-news/in-the-heart-of-harlem-a-new-museum-tells-the-overlooked-story-of-civil-rights-movement-in-the-north-180989934/",
-    "publishedAt": "2026-11-24",
-    "summary": "据标题的阅读切入点：《In the Heart of Harlem, a New Museum Tells the Overlooked Story of the Civil Rights Movement in the North》。从作者选取的细节与观察角度入手；区分个人体验、文化解释与普遍判断，记录一个与你自身经验相关的问题。",
-    "checkedAt": "2026-11-27",
-    "summaryBasis": "title-and-publication"
-  },
-  {
-    "publication": "smithsonian",
-    "title": "The Six Biggest Takeaways From COP31, Which Ended Without an Agreement After Talks Broke Down",
-    "url": "https://www.smithsonianmag.com/science-nature/the-six-biggest-takeaways-from-cop31-which-ended-without-an-agreement-after-talks-broke-down-180989933/",
-    "publishedAt": "2026-11-24",
-    "summary": "据标题的阅读切入点：《The Six Biggest Takeaways From COP31, Which Ended Without an Agreement After Talks Broke Down》。从作者选取的细节与观察角度入手；区分个人体验、文化解释与普遍判断，记录一个与你自身经验相关的问题。",
-    "checkedAt": "2026-11-25",
-    "summaryBasis": "title-and-publication"
-  },
-  {
-    "publication": "smithsonian",
-    "title": "Where Does Language Originate in the Brain? New Research Challenges Our 150-Year-Old Understanding",
-    "url": "https://www.smithsonianmag.com/smart-news/where-does-language-originate-in-the-brain-new-research-challenges-our-150-year-old-understanding-180989929/",
-    "publishedAt": "2026-11-24",
-    "summary": "据标题的阅读切入点：《Where Does Language Originate in the Brain? New Research Challenges Our 150-Year-Old Understanding》。区分相关性、实验干预与机制解释；留意参与者范围、测量方法和结果能否迁移到日常生活。",
-    "checkedAt": "2026-11-25",
-    "summaryBasis": "title-and-publication"
-  },
-  {
-    "publication": "smithsonian",
-    "title": "Biologists Discover a 'One-in-a-Million' Bright Yellow Burbot Fish in New York's Oswego Harbor",
-    "url": "https://www.smithsonianmag.com/smart-news/biologists-discovere-a-one-in-a-million-bright-yellow-burbot-fish-in-new-yorks-oswego-harbor-180989928/",
-    "publishedAt": "2026-11-24",
-    "summary": "据标题的阅读切入点：《Biologists Discover a 'One-in-a-Million' Bright Yellow Burbot Fish in New York's Oswego Harbor》。从作者选取的细节与观察角度入手；区分个人体验、文化解释与普遍判断，记录一个与你自身经验相关的问题。",
-    "checkedAt": "2026-11-25",
-    "summaryBasis": "title-and-publication"
-  },
-  {
-    "publication": "smithsonian",
     "title": "Researchers Claimed a Blurry Object on Apple Maps Was 'Very Likely' Amelia Earhart's Missing Plane. It Turned Out to Be a 'Collection of Large Trees'",
     "url": "https://www.smithsonianmag.com/smart-news/researchers-claimed-a-blurry-object-on-apple-maps-was-very-likely-amelia-earharts-missing-plane-it-turned-out-to-be-a-collection-of-large-trees-180989734/",
     "publishedAt": "2026-10-22",
@@ -10435,11 +10408,11 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
     "publishedAt": "2026-12-09",
     "summary": "据标题的阅读切入点：《AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem》。先分清研究对象、观测量与实验条件；哪些结论依赖理想模型，作者如何排除其他解释？",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "hotRank": 4,
     "hotSource": "https://www.quantamagazine.org/",
     "hotLabel": "Past Week · Most Read Articles",
-    "hotCheckedAt": "2026-12-10",
+    "hotCheckedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -10448,11 +10421,11 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207/",
     "publishedAt": "2026-12-07",
     "summary": "据标题的阅读切入点：《What Can We Learn From the Absurdity of Boltzmann Brains?》。区分相关性、实验干预与机制解释；留意参与者范围、测量方法和结果能否迁移到日常生活。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "hotRank": 3,
     "hotSource": "https://www.quantamagazine.org/",
     "hotLabel": "Past Week · Most Read Articles",
-    "hotCheckedAt": "2026-12-10",
+    "hotCheckedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -10461,12 +10434,12 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/",
     "publishedAt": "2026-12-04",
     "summary": "据标题的阅读切入点：《‘They Should Be Dead’: How Snow Insects Survive Freezing Temps》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication",
     "hotRank": 5,
     "hotSource": "https://www.quantamagazine.org/",
     "hotLabel": "Past Week · Most Read Articles",
-    "hotCheckedAt": "2026-12-10"
+    "hotCheckedAt": "2026-12-11"
   },
   {
     "publication": "quanta",
@@ -10474,12 +10447,12 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/",
     "publishedAt": "2026-12-02",
     "summary": "据标题的阅读切入点：《With a Counterexample, Mathematicians Show That It’s an Unfair World》。先写清问题的定义与假设，再找关键论证；哪些是已证明结果，哪些是数值迹象或尚未解决的猜想？",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication",
     "hotRank": 2,
     "hotSource": "https://www.quantamagazine.org/",
     "hotLabel": "Past Week · Most Read Articles",
-    "hotCheckedAt": "2026-12-10"
+    "hotCheckedAt": "2026-12-11"
   },
   {
     "publication": "quanta",
@@ -10487,12 +10460,12 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
     "publishedAt": "2026-11-30",
     "summary": "据标题的阅读切入点：《Does Behavior Emerge From Beyond the Physical World?》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication",
     "hotRank": 1,
     "hotSource": "https://www.quantamagazine.org/",
     "hotLabel": "Past Week · Most Read Articles",
-    "hotCheckedAt": "2026-12-10"
+    "hotCheckedAt": "2026-12-11"
   },
   {
     "publication": "quanta",
@@ -10500,7 +10473,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.quantamagazine.org/novel-experiments-expand-the-hunt-for-ultralight-dark-matter-20261125/",
     "publishedAt": "2026-11-25",
     "summary": "据标题的阅读切入点：《Novel Experiments Expand the Hunt for ‘Ultralight’ Dark Matter》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -10509,7 +10482,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.quantamagazine.org/the-incredible-elegant-dna-repair-system-makes-gene-editing-work-20261123/",
     "publishedAt": "2026-11-23",
     "summary": "据标题的阅读切入点：《The Incredible, Elegant DNA Repair System Makes Gene Editing Work》。记录研究尺度、实验体系和关键对照；作者从分子现象推到生物功能时，还需要补上哪些验证？",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -10518,7 +10491,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.quantamagazine.org/network-researchers-nail-down-theory-of-perfect-resilience-20261120/",
     "publishedAt": "2026-11-20",
     "summary": "据标题的阅读切入点：《Network Researchers Nail Down Theory of ‘Perfect Resilience’》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -10527,7 +10500,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.quantamagazine.org/how-m-c-eschers-art-creates-bizarre-mathematical-worlds-20261118/",
     "publishedAt": "2026-11-18",
     "summary": "据标题的阅读切入点：《How M.C. Escher’s Art Creates Bizarre Mathematical Worlds》。先写清问题的定义与假设，再找关键论证；哪些是已证明结果，哪些是数值迹象或尚未解决的猜想？",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -10536,7 +10509,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.quantamagazine.org/what-makes-up-the-cosmos-a-20-year-survey-hints-that-something-is-missing-20261116/",
     "publishedAt": "2026-11-16",
     "summary": "据标题的阅读切入点：《What Makes Up the Cosmos? A 20-Year Survey Hints That Something Is Missing.》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -10545,7 +10518,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.quantamagazine.org/can-network-science-transform-health-and-nutrition-20261112/",
     "publishedAt": "2026-11-12",
     "summary": "据标题的阅读切入点：《Can Network Science Transform Health and Nutrition?》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -10554,7 +10527,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.quantamagazine.org/a-new-era-for-the-dawn-of-life-20261112/",
     "publishedAt": "2026-11-12",
     "summary": "据标题的阅读切入点：《A New Era for the Dawn of Life》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -10563,7 +10536,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.quantamagazine.org/the-evolving-story-of-how-chemistry-became-biology-20261112/",
     "publishedAt": "2026-11-12",
     "summary": "据标题的阅读切入点：《The Evolving Story of How Chemistry Became Biology》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -10572,7 +10545,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.quantamagazine.org/what-is-the-metabolism-first-theory-for-the-origin-of-life-20261111/",
     "publishedAt": "2026-11-11",
     "summary": "据标题的阅读切入点：《How a Metabolic Spark Could Have Jump-Started Life》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -10581,7 +10554,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.quantamagazine.org/the-case-for-a-bubble-at-lifes-start-20261110/",
     "publishedAt": "2026-11-10",
     "summary": "据标题的阅读切入点：《The Case for a Bubble at Life’s Start》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -10590,7 +10563,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.quantamagazine.org/did-life-begin-in-an-rna-world-20261109/",
     "publishedAt": "2026-11-09",
     "summary": "据标题的阅读切入点：《Did Life Begin in an RNA World?》。记录研究尺度、实验体系和关键对照；作者从分子现象推到生物功能时，还需要补上哪些验证？",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -10599,12 +10572,12 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.quantamagazine.org/a-strange-quantum-theorem-has-killed-einsteins-reality-20261106/",
     "publishedAt": "2026-11-06",
     "summary": "据标题的阅读切入点：《A Strange Quantum Theorem Has Killed Einstein’s Reality》。先分清研究对象、观测量与实验条件；哪些结论依赖理想模型，作者如何排除其他解释？",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication",
     "hotRank": 6,
     "hotSource": "https://www.quantamagazine.org/",
     "hotLabel": "Past Week · Most Read Articles",
-    "hotCheckedAt": "2026-12-10"
+    "hotCheckedAt": "2026-12-11"
   },
   {
     "publication": "quanta",
@@ -10612,7 +10585,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.quantamagazine.org/new-research-tests-whether-ai-models-know-their-own-thoughts-20261104/",
     "publishedAt": "2026-11-04",
     "summary": "据标题的阅读切入点：《New Research Tests Whether AI Models Know Their Own Thoughts》。区分模型能力、产品体验与商业承诺；核对具体任务、比较基线、数据限制与使用成本，避免把演示当成普遍能力。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -10621,7 +10594,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
     "publishedAt": "2026-11-02",
     "summary": "据标题的阅读切入点：《Is There Anything Left in the Dream of Cold Fusion?》。分清理论、实验装置与工程应用；关注稳定性、能量收支和验证条件，避免把单点突破当成可用系统。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -10630,7 +10603,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.quantamagazine.org/a-new-map-of-empty-space-challenges-a-tranquil-picture-of-the-galaxy-20261030/",
     "publishedAt": "2026-10-30",
     "summary": "据标题的阅读切入点：《A New Map of ‘Empty’ Space Challenges a Tranquil Picture of the Galaxy》。把直接观测与模型推断分开记录；结论依赖哪些仪器、样本和误差范围，还有哪些替代解释？",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -10639,7 +10612,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.quantamagazine.org/how-do-you-take-a-picture-of-a-black-hole-20261029/",
     "publishedAt": "2026-10-29",
     "summary": "据标题的阅读切入点：《How Do You Take a Picture of a Black Hole?》。把直接观测与模型推断分开记录；结论依赖哪些仪器、样本和误差范围，还有哪些替代解释？",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -10648,7 +10621,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.quantamagazine.org/how-spiders-spin-silk-dope-into-natures-toughest-material-20261028/",
     "publishedAt": "2026-10-28",
     "summary": "据标题的阅读切入点：《How Spiders Spin ‘Silk Dope’ Into Nature’s Toughest Material》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -10657,7 +10630,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.quantamagazine.org/how-voting-is-like-a-klein-bottle-20261026/",
     "publishedAt": "2026-10-26",
     "summary": "据标题的阅读切入点：《How Voting Is Like a Klein Bottle》。先确认研究问题、证据类型与验证条件；记录一个关键变量和一项限制，分清观测、推断与应用设想。",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "summaryBasis": "title-and-publication"
   },
   {
@@ -10666,7 +10639,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.quantamagazine.org/malaria-parasite-caught-in-the-act-of-breaking-and-entering-20261023/",
     "publishedAt": "2026-10-23",
     "summary": "按题目选读：疟原虫侵入细胞的过程如何被捕捉？重点看时间分辨率、模型体系和可重复观察。",
-    "checkedAt": "2026-12-10"
+    "checkedAt": "2026-12-11"
   },
   {
     "publication": "quanta",
@@ -10674,7 +10647,7 @@ window.MAGAZINE_ARTICLES = [
     "url": "https://www.quantamagazine.org/see-inside-cells-like-never-before-in-these-vivid-microscopic-images-20261021/",
     "publishedAt": "2026-10-21",
     "summary": "从新显微图像能显示哪些细胞结构切入，同时关注成像方法的分辨率与限制，避免把清晰图像等同完整机制。",
-    "checkedAt": "2026-12-10"
+    "checkedAt": "2026-12-11"
   },
   {
     "publication": "quanta",

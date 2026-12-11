@@ -1096,6 +1096,10 @@ const NEW = [
   { t:`第二十一届研究生学术活动月专家学术报告——Towards Multiscale Metrology: Overcome the Resolution-Throughput Trade-off（弘毅讲坛第八百二十六期）`, src:`研究生院`, date:`2026-12-04`, cat:`school`, tag:`grad`, col:`研究生院通知`,
     url:`https://www.cqut.edu.cn/info/1105/73558.htm`,
     sum:`据研究生院通知栏目列表：弘毅讲坛第826期报告题为「Towards Multiscale Metrology: Overcome the Resolution-Throughput Trade-off」，2026-12-06 15:00 在学生活动中心 C108，由研究生院组织、机械工程学院承办，发布日期 2026-12-04；单篇正文未逐字读取，报告人姓名不复述。` },
+  // ===== 2026-12-11 维护：首页通知公告新增当日停电通知 =====
+  { t:`花溪校区第一实验楼停电通知`, src:`学校`, date:`2026-12-11`, cat:`school`, tag:`svc`, col:`学校通知`,
+    url:`https://www.cqut.edu.cn/2025clnr.jsp?urltype=news.NewsContentUrl&wbnewsid=73589&wbtreeid=1101`,
+    sum:`据重庆理工大学官网首页「通知公告」栏：花溪校区第一实验楼停电通知，发布日期 2026-12-11。单篇页面今日提示无权访问，停电时段与影响范围以官方原文为准，不补造细节。` },
 ];
 
 // build final objects, bounded summary for non-verified
@@ -1142,7 +1146,7 @@ const tagsSrc = '[\n' + tags.map(function(t){
 }).join(',\n') + '\n]';
 const out =
   head +
-  'window.CQUT_UPDATED = "2026-12-10";\n\n' +
+  'window.CQUT_UPDATED = "2026-12-11";\n\n' +
   'window.CQUT_REL_NOTE = "🎯 与我相关：按研究生院/研工部、化工·材料学院、研究生培养与学位、科研项目与成果、化工材料方向、学科竞赛、奖助、文献资源、校园运行等公开信号自动标记（依据 src/tag/标题，规则见 _cqut_relevance.js）；仅作快速定位，不替代逐条阅读，也不隐藏任何通知。";\n\n' +
   'window.CQUT_TAGS = ' + tagsSrc + ';\n\n' +
   'window.CQUT_NOTICES = ' + JSON.stringify(mergedWithRel, null, 2) + ';\n\n' +
@@ -1153,6 +1157,6 @@ fs.writeFileSync(file, out, 'utf8');
 // full-file syntax validation (catches unterminated comment / broken script)
 new vm.Script(out);
 const relCount = mergedWithRel.filter(n => n.rel === 1).length;
-console.log('syntax OK; total notices now:', merged.length, ' UPDATED=2026-12-10',
+console.log('syntax OK; total notices now:', merged.length, ' UPDATED=2026-12-11',
   ' 与我相关:', relCount, '（强相关', mergedWithRel.filter(n => n.w === 2).length,
   '｜可能相关', mergedWithRel.filter(n => n.w === 1).length, '）');
