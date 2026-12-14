@@ -1100,6 +1100,19 @@ const NEW = [
   { t:`花溪校区第一实验楼停电通知`, src:`学校`, date:`2026-12-11`, cat:`school`, tag:`svc`, col:`学校通知`,
     url:`https://www.cqut.edu.cn/2025clnr.jsp?urltype=news.NewsContentUrl&wbnewsid=73589&wbtreeid=1101`,
     sum:`据重庆理工大学官网首页「通知公告」栏：花溪校区第一实验楼停电通知，发布日期 2026-12-11。单篇页面今日提示无权访问，停电时段与影响范围以官方原文为准，不补造细节。` },
+  // ===== 2026-12-14 维护：全栏目逐栏核查，按 URL / 事件三重去重补收 12-14 当日新发与 12-11 漏收条目 =====
+  { t:`关于召开学校思政工作例会的通知`, src:`党委宣传部`, date:`2026-12-14`, cat:`school`, tag:`party`, col:`学校通知`,
+    url:`https://www.cqut.edu.cn/info/1101/73615.htm`,
+    sum:`来源：学校通知单篇正文（发布日期 2026-12-14，已读取核实）。学校决定召开 2026 年第 7 次思政工作例会，时间 12月15日 14:30、地点明德楼 400 会议室；参会为有关校领导、各二级党组织主要负责人及党政办等职能部门主要负责人，原则上不安排本部门其他同志代会。联系人姓名与电话不复述。` },
+  { t:`党政办公室关于第十六周校领导接待日安排的通知`, src:`党政办公室`, date:`2026-12-14`, cat:`school`, tag:`svc`, col:`学校通知`,
+    url:`https://www.cqut.edu.cn/2025clnr.jsp?urltype=news.NewsContentUrl&wbnewsid=73612&wbtreeid=1101`,
+    sum:`据学校通知列表页正文摘要（发布日期 2026-12-14）：党政办公室公布 2026 年秋季学期第十六周校领导接待日安排，接待时间 12月16日（周三）、地点花溪校区明德楼 307 室，接待校领导为党委副书记张晓洪，含预约登记程序。预约电话与联系人姓名不复述，以官方原文为准。` },
+  { t:`关于2026年教师系列专业技术职务任职资格的情况公示`, src:`学校`, date:`2026-12-14`, cat:`school`, tag:`pub`, col:`学校通知`,
+    url:`https://www.cqut.edu.cn/2025clnr.jsp?urltype=news.NewsContentUrl&wbnewsid=73611&wbtreeid=1101`,
+    sum:`据学校通知列表页正文摘要（发布日期 2026-12-14）：按重庆市职改办规定，对学校今年申报教师系列专业技术职务任职资格的综合情况面向全校公示，公示期 2026年12月14日至12月18日；异议须在公示期内以书面、署名形式反映。申报人名单等个人身份信息不复述，以官方原文为准。` },
+  { t:`关于转发科技部《国家体育总局关于发布国家重点研发计划“科技强体”重点专项2026年度公开竞争项目申报指南的通知》等2项项目申报指南的通知`, src:`科研院`, date:`2026-12-11`, cat:`school`, tag:`rs`, col:`科研通知`,
+    url:`https://www.cqut.edu.cn/info/1104/73598.htm`,
+    sum:`据科研通知栏目列表页正文摘要（发布日期 2026-12-11，已核实）：重理工科研字[2026] 362号，转发科技部《国家体育总局关于发布国家重点研发计划“科技强体”重点专项 2026 年度公开竞争项目申报指南的通知》等 2 项重点专项申报指南，请各二级单位积极组织教师申报，涉及专项内容 2 个。具体申报条件与截止以官方原文及附件为准。` },
 ];
 
 // build final objects, bounded summary for non-verified
@@ -1146,7 +1159,7 @@ const tagsSrc = '[\n' + tags.map(function(t){
 }).join(',\n') + '\n]';
 const out =
   head +
-  'window.CQUT_UPDATED = "2026-12-11";\n\n' +
+  'window.CQUT_UPDATED = "2026-12-14";\n\n' +
   'window.CQUT_REL_NOTE = "🎯 与我相关：按研究生院/研工部、化工·材料学院、研究生培养与学位、科研项目与成果、化工材料方向、学科竞赛、奖助、文献资源、校园运行等公开信号自动标记（依据 src/tag/标题，规则见 _cqut_relevance.js）；仅作快速定位，不替代逐条阅读，也不隐藏任何通知。";\n\n' +
   'window.CQUT_TAGS = ' + tagsSrc + ';\n\n' +
   'window.CQUT_NOTICES = ' + JSON.stringify(mergedWithRel, null, 2) + ';\n\n' +
@@ -1157,6 +1170,6 @@ fs.writeFileSync(file, out, 'utf8');
 // full-file syntax validation (catches unterminated comment / broken script)
 new vm.Script(out);
 const relCount = mergedWithRel.filter(n => n.rel === 1).length;
-console.log('syntax OK; total notices now:', merged.length, ' UPDATED=2026-12-11',
+console.log('syntax OK; total notices now:', merged.length, ' UPDATED=2026-12-14',
   ' 与我相关:', relCount, '（强相关', mergedWithRel.filter(n => n.w === 2).length,
   '｜可能相关', mergedWithRel.filter(n => n.w === 1).length, '）');
