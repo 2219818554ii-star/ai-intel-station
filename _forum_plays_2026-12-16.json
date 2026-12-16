@@ -1,0 +1,53 @@
+{
+  "reviewDate": "2026-12-16",
+  "attemptedAt": "2026-12-16T12:59:00+08:00",
+  "completedAt": "2026-12-16T12:59:00+08:00",
+  "scope": "单条抽样：B站官方 view API 完整浏览器请求头读取 BV1va4y1s7k8；仅为该条逐视频证据，不代表全量同期核实或全片可播。",
+  "attempts": [
+    {
+      "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1va4y1s7k8",
+      "checkedAt": "2026-12-16",
+      "checkedAtTime": "2026-12-16T12:59:00+08:00",
+      "status": 200,
+      "http": 200,
+      "curlExit": 0,
+      "finalURL": "https://api.bilibili.com/x/web-interface/view?bvid=BV1va4y1s7k8",
+      "complete": true,
+      "error": null,
+      "completedAt": "2026-12-16T12:59:00+08:00",
+      "bytes": 2027,
+      "sha256": "be26908d555d043ea2412e65d7db6f9df687bb56dcdc336239ce411d6aba2b4b",
+      "title": "马云在上海外滩金融峰会上的演讲，内容劲爆，火力全开。",
+      "usableContent": true,
+      "bvid": "BV1va4y1s7k8",
+      "storedTitle": "马云在上海外滩金融峰会上的演讲，内容劲爆，火力全开。",
+      "storedPlay": 3681299,
+      "apiCode": 0,
+      "apiMessage": "OK",
+      "officialData": {
+        "bvid": "BV1va4y1s7k8",
+        "aid": 670193892,
+        "title": "马云在上海外滩金融峰会上的演讲，内容劲爆，火力全开。",
+        "view": 3681651,
+        "danmaku": 80852,
+        "reply": 9454
+      },
+      "verified": true
+    }
+  ],
+  "summary": {
+    "attempts": 1,
+    "http200": 1,
+    "apiCode0": 1,
+    "usable": 1,
+    "updated": 1
+  },
+  "applied": [
+    {
+      "bvid": "BV1va4y1s7k8",
+      "oldPlay": 3681299,
+      "newPlay": 3681651,
+      "playCapturedAt": "2026-12-16"
+    }
+  ]
+}
