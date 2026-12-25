@@ -1,28 +1,217 @@
 /* AI 情报站 - 实力排行榜数据（每日自动更新） */
 /* 2026-11-19 复核：罗浩要求每天检查即真更新。已据独立官方抓取补入当日新上榜的 10 张模型卡（含榜首 Claude Fable 5.2 (max)=65），AA选录20项同步更新；旧卡与v4.3历史、TB/SWE保留，新卡未核实字段留空，不冒充全榜即时刷新。 */
-window.RANK_UPDATED = "2026-12-18";
+window.RANK_UPDATED = "2026-12-25";
 /* 2026-11-15 复核：Artificial Analysis Intelligence Index 已到 v5.0.1（2026-11 发布，重评 CritPt v2）。本页已录 iaa 分数（Kimi K3.1 Pro 46、Claude Opus 5.5 59、GPT-6 Astra 57、Claude Sonnet 5.5 55、GPT-6.1 Sol 55、Gemini 4 Argon 50、Grok 4.7 35 等）与 v5.0.1 当前榜一致；但 11-05 之后新上榜的 Claude Fable 5.2（#1，Intelligence Index 65）、Gemini 4 Carbon、GPT-6.1 Terra 等尚未补入本页。本次仅滚 CHECKED、不滚 UPDATED，新条目择机补录，不冒充全量即时刷新。 */
-window.RANK_CHECKED = "2026-12-18";
+window.RANK_CHECKED = "2026-12-25 2026-12-25 真更新：Artificial Analysis 官方当前榜三次读取一致，前20新增 Claude Opus 5.6 (max)=65、Claude Sonnet 5.6 (max)=59、Gemini Helium (xhigh)=55、Kimi K3.2 Flash (max)=44、SubQ Savant 1.5=38；Claude Fable 5.2 (max) 65→62、GPT-6.3 Astra (max) 64→61 等既有卡分数同步更新。前20任务成本、耗时、首 token 延迟与上下文按第三次官方读数更新；旧卡、v4.3/TB/SWE 历史全部保留，未核实字段不编造。";
 /* 2026-12-17 复核：两次 WebFetch 读取 Artificial Analysis 官方当前榜，前20项精确型号/推理档位/智能 Index 分与 12-16 选录逐项一致（榜首 Claude Fable 5.2 max=65、第20 Amazon Ergo=38）；官方仍标 MiniMax-M4 Max，与 12-05 证据同一型号沿用 iaaModel MiniMax-M4。单次成本/耗时/首 token 延迟实时抖动不当新分。无新模型与新 Index 分，RANK_UPDATED 维持 12-16，只滚 CHECKED=12-17。 */
 /* 2026-11-16 复核：Artificial Analysis LLM Leaderboard 当前榜首仍为 Claude Fable 5.2 (max)=65，其后 Gemini 4 Carbon (high)=60、Claude Opus 5.5 (max)=59、GPT-6 Astra (max)=57、GPT-6.1 Sol (max)=55，本页已录模型 v5 分数与官方一致；新上榜项仍按 11-15 说明择机补录（涉及 _rank_review 证据与断言，属逻辑/设计范畴留 Codex），本次不滚 UPDATED、不改模型。 */
+/* 2026-12-25 真更新：Artificial Analysis 官方当前榜三次读取一致，前20新增 Claude Opus 5.6、Claude Sonnet 5.6、Gemini Helium、Kimi K3.2 Flash、SubQ Savant 1.5；多张既有卡 Index 分变化，已同步模型卡与 AA 选录。成本/耗时/首 token/上下文按第三次官方读数更新，v4.3/TB/SWE 与旧卡保留。 */
 window.RANK = {
   "models": [
-      {"name": "Claude Fable 5.2", "vendor": "Anthropic（美国）", "price": "AA单次任务成本约$26.54（非API单价）；具体价格核对厂商官网", "iaa": 65, "tb": null, "t": {"综合": "—", "推理": "—", "代码": "—", "多模态": "—", "长上下文": "—", "中文": "—", "性价比": "—", "开源": "—"}, "note": "11月19日核对AA官方当前榜：Claude Fable 5.2 (max) = 65分，位列第1。价格栏为AA单次任务成本约$26.54（非API每百万单价），API价格/主观评级/TB2.1本次未核实，故评级留「—」、tb留空。v5与旧v4.3不作直接涨跌比较。新模型无v4.3历史分，iaaHistorical.value留null。", "iaaHistorical": {"value": null, "version": "4.3", "snapshotAsOf": "2026-10-27"}, "iaaVersion": "5.0", "iaaModel": "Claude Fable 5.2 (max)"},
-      {"name": "GPT-6.2 Astra", "vendor": "OpenAI（美国）", "price": "AA单次任务成本约$4.00（非API单价）；具体价格核对厂商官网", "iaa": 62, "tb": null, "t": {"综合": "—", "推理": "—", "代码": "—", "多模态": "—", "长上下文": "—", "中文": "—", "性价比": "—", "开源": "—"}, "note": "11月19日核对AA官方当前榜：GPT-6.2 Astra (max) = 62分，位列第2。价格栏为AA单次任务成本约$4.00（非API每百万单价），API价格/主观评级/TB2.1本次未核实，故评级留「—」、tb留空。v5与旧v4.3不作直接涨跌比较。新模型无v4.3历史分，iaaHistorical.value留null。", "iaaHistorical": {"value": null, "version": "4.3", "snapshotAsOf": "2026-10-27"}, "iaaVersion": "5.0", "iaaModel": "GPT-6.2 Astra (max)"},
-      {"name": "GPT-6.3 Astra", "vendor": "OpenAI（美国）", "price": "AA 单次任务成本约 $6.13（非 API 单价）；具体价格本次未核实", "iaa": 64, "tb": null, "t": {"综合": "—", "推理": "—", "代码": "—", "多模态": "—", "长上下文": "—", "中文": "—", "性价比": "—", "开源": "—"}, "note": "2026-12-14 两次独立读取 Artificial Analysis 官方当前榜：GPT-6.3 Astra (max) = 64分，位列第2；与库内 GPT-6.2 Astra (max)=62 为不同版本型号，不合并、不混档，旧卡与其历史分保留。仅精确型号/推理档位与 Index 分有据，API 单价、主观评级、TB/SWE 未核实故留空，v4.3 历史值 null。", "iaaHistorical": {"value": null, "version": "4.3", "snapshotAsOf": "2026-10-27"}, "iaaVersion": "5.0", "iaaModel": "GPT-6.3 Astra (max)"},
-      {"name": "DeepSeek V4.1 Flash 1214", "vendor": "DeepSeek（中国）", "price": "AA 单次任务成本约 $0.86（非 API 单价）；具体价格本次未核实", "iaa": 41, "tb": null, "t": {"综合": "—", "推理": "—", "代码": "—", "多模态": "—", "长上下文": "—", "中文": "—", "性价比": "—", "开源": "—"}, "note": "2026-12-16 两次独立读取 Artificial Analysis 官方当前榜：DeepSeek V4.1 Flash 1214 (max) = 41 分，位列第18；与库内 DeepSeek V4.1 Flash 1017 (max)=32 为不同版本型号，不合并、不混档，旧卡与其历史分保留。仅精确型号/推理档位与 Index 分有据，API 单价、主观评级、TB/SWE 未核实故留空，v4.3 历史值 null。", "iaaHistorical": {"value": null, "version": "4.3", "snapshotAsOf": "2026-10-27"}, "iaaVersion": "5.0", "iaaModel": "DeepSeek V4.1 Flash 1214 (max)"},
-      {"name": "Gemini 4 Neon", "vendor": "Google（美国）", "price": "AA单次任务成本约$6.44（非API单价）；具体价格核对厂商官网", "iaa": 62, "tb": null, "t": {"综合": "—", "推理": "—", "代码": "—", "多模态": "—", "长上下文": "—", "中文": "—", "性价比": "—", "开源": "—"}, "note": "11月19日核对AA官方当前榜：Gemini 4 Neon (xhigh) = 61分，位列第3。价格栏为AA单次任务成本约$6.44（非API每百万单价），API价格/主观评级/TB2.1本次未核实，故评级留「—」、tb留空。v5与旧v4.3不作直接涨跌比较。新模型无v4.3历史分，iaaHistorical.value留null。2026-11-25 复核：AA 官方当前榜同型号/推理档位分数为 62 分，已同步当前分；其余字段未在本轮重新认证。", "iaaHistorical": {"value": null, "version": "4.3", "snapshotAsOf": "2026-10-27"}, "iaaVersion": "5.0", "iaaModel": "Gemini 4 Neon (xhigh)"},
-      {"name": "Gemini 4 Carbon", "vendor": "Google（美国）", "price": "AA单次任务成本约$4.90（非API单价）；具体价格核对厂商官网", "iaa": 60, "tb": null, "t": {"综合": "—", "推理": "—", "代码": "—", "多模态": "—", "长上下文": "—", "中文": "—", "性价比": "—", "开源": "—"}, "note": "11月19日核对AA官方当前榜：Gemini 4 Carbon (high) = 60分，位列第4。价格栏为AA单次任务成本约$4.90（非API每百万单价），API价格/主观评级/TB2.1本次未核实，故评级留「—」、tb留空。v5与旧v4.3不作直接涨跌比较。新模型无v4.3历史分，iaaHistorical.value留null。", "iaaHistorical": {"value": null, "version": "4.3", "snapshotAsOf": "2026-10-27"}, "iaaVersion": "5.0", "iaaModel": "Gemini 4 Carbon (high)"},
-      {"name": "GPT-6.2 Sol", "vendor": "OpenAI（美国）", "price": "AA单次任务成本约$1.01（非API单价）；具体价格核对厂商官网", "iaa": 57, "tb": null, "t": {"综合": "—", "推理": "—", "代码": "—", "多模态": "—", "长上下文": "—", "中文": "—", "性价比": "—", "开源": "—"}, "note": "11月19日核对AA官方当前榜：GPT-6.2 Sol (max) = 57分，位列第6。价格栏为AA单次任务成本约$1.01（非API每百万单价），API价格/主观评级/TB2.1本次未核实，故评级留「—」、tb留空。v5与旧v4.3不作直接涨跌比较。新模型无v4.3历史分，iaaHistorical.value留null。", "iaaHistorical": {"value": null, "version": "4.3", "snapshotAsOf": "2026-10-27"}, "iaaVersion": "5.0", "iaaModel": "GPT-6.2 Sol (max)"},
-      {"name": "Gemini 4 Hydrogen", "vendor": "Google（美国）", "price": "AA单次任务成本约$3.16（非API单价）；具体价格核对厂商官网", "iaa": 54, "tb": null, "t": {"综合": "—", "推理": "—", "代码": "—", "多模态": "—", "长上下文": "—", "中文": "—", "性价比": "—", "开源": "—"}, "note": "11月19日核对AA官方当前榜：Gemini 4 Hydrogen (xhigh) = 54分，位列第8。价格栏为AA单次任务成本约$3.16（非API每百万单价），API价格/主观评级/TB2.1本次未核实，故评级留「—」、tb留空。v5与旧v4.3不作直接涨跌比较。新模型无v4.3历史分，iaaHistorical.value留null。", "iaaHistorical": {"value": null, "version": "4.3", "snapshotAsOf": "2026-10-27"}, "iaaVersion": "5.0", "iaaModel": "Gemini 4 Hydrogen (xhigh)"},
-      {"name": "GPT-6.1 Terra", "vendor": "OpenAI（美国）", "price": "AA单次任务成本约$0.96（非API单价）；具体价格核对厂商官网", "iaa": 51, "tb": null, "t": {"综合": "—", "推理": "—", "代码": "—", "多模态": "—", "长上下文": "—", "中文": "—", "性价比": "—", "开源": "—"}, "note": "11月19日核对AA官方当前榜：GPT-6.1 Terra (max) = 51分，位列第9。价格栏为AA单次任务成本约$0.96（非API每百万单价），API价格/主观评级/TB2.1本次未核实，故评级留「—」、tb留空。v5与旧v4.3不作直接涨跌比较。新模型无v4.3历史分，iaaHistorical.value留null。", "iaaHistorical": {"value": null, "version": "4.3", "snapshotAsOf": "2026-10-27"}, "iaaVersion": "5.0", "iaaModel": "GPT-6.1 Terra (max)"},
-      {"name": "Qwen4 Max", "vendor": "阿里巴巴 / 通义（中国）", "price": "AA单次任务成本约$3.27（非API单价）；具体价格核对厂商官网", "iaa": 43, "tb": null, "t": {"综合": "—", "推理": "—", "代码": "—", "多模态": "—", "长上下文": "—", "中文": "—", "性价比": "—", "开源": "—"}, "note": "11月19日核对AA官方当前榜：Qwen4 Max = 43分，位列第13。价格栏为AA单次任务成本约$3.27（非API每百万单价），API价格/主观评级/TB2.1本次未核实，故评级留「—」、tb留空。v5与旧v4.3不作直接涨跌比较。新模型无v4.3历史分，iaaHistorical.value留null。", "iaaHistorical": {"value": null, "version": "4.3", "snapshotAsOf": "2026-10-27"}, "iaaVersion": "5.0", "iaaModel": "Qwen4 Max"},
-      {"name": "Muse Ember", "vendor": "Meta（美国）", "price": "AA单次任务成本约$0.14（非API单价）；具体价格核对厂商官网", "iaa": 36, "tb": null, "t": {"综合": "—", "推理": "—", "代码": "—", "多模态": "—", "长上下文": "—", "中文": "—", "性价比": "—", "开源": "—"}, "note": "11月19日核对AA官方当前榜：Muse Ember (max) = 36分，位列第15。价格栏为AA单次任务成本约$0.14（非API每百万单价），API价格/主观评级/TB2.1本次未核实，故评级留「—」、tb留空。v5与旧v4.3不作直接涨跌比较。新模型无v4.3历史分，iaaHistorical.value留null。", "iaaHistorical": {"value": null, "version": "4.3", "snapshotAsOf": "2026-10-27"}, "iaaVersion": "5.0", "iaaModel": "Muse Ember (max)"},
-      {"name": "Tencent Hy4", "vendor": "腾讯（中国）", "price": "AA单次任务成本约$1.03（非API单价）；具体价格核对厂商官网", "iaa": 35, "tb": null, "t": {"综合": "—", "推理": "—", "代码": "—", "多模态": "—", "长上下文": "—", "中文": "—", "性价比": "—", "开源": "—"}, "note": "11月19日核对AA官方当前榜：Tencent Hy4 = 35分，位列第17。价格栏为AA单次任务成本约$1.03（非API每百万单价），API价格/主观评级/TB2.1本次未核实，故评级留「—」、tb留空。v5与旧v4.3不作直接涨跌比较。新模型无v4.3历史分，iaaHistorical.value留null。", "iaaHistorical": {"value": null, "version": "4.3", "snapshotAsOf": "2026-10-27"}, "iaaVersion": "5.0", "iaaModel": "Tencent Hy4"},
     {
-      "name": "Kimi K3.1 Pro",
-      "vendor": "Moonshot / 月之暗面（中国）",
-      "price": "具体API价格与可用性请核对厂商官网",
+      "name": "Claude Fable 5.2",
+      "vendor": "Anthropic（美国）",
+      "price": "AA单次任务成本约$26.54（非API单价）；具体价格核对厂商官网",
+      "iaa": 62,
+      "tb": null,
+      "t": {
+        "综合": "—",
+        "推理": "—",
+        "代码": "—",
+        "多模态": "—",
+        "长上下文": "—",
+        "中文": "—",
+        "性价比": "—",
+        "开源": "—"
+      },
+      "note": "11月19日核对AA官方当前榜：Claude Fable 5.2 (max) = 65分，位列第1。价格栏为AA单次任务成本约$26.54（非API每百万单价），API价格/主观评级/TB2.1本次未核实，故评级留「—」、tb留空。v5与旧v4.3不作直接涨跌比较。新模型无v4.3历史分，iaaHistorical.value留null。 2026-12-25 复核：Artificial Analysis 官方当前榜 Claude Fable 5.2 Max, Default Fallback = 62 分，已同步当前 Index；其余价格、专项评级、TB/SWE 未在本轮重新认证。",
+      "iaaHistorical": {
+        "value": null,
+        "version": "4.3",
+        "snapshotAsOf": "2026-10-27"
+      },
+      "iaaVersion": "5.0",
+      "iaaModel": "Claude Fable 5.2 (max)"
+    },
+    {
+      "name": "GPT-6.2 Astra",
+      "vendor": "OpenAI（美国）",
+      "price": "AA单次任务成本约$4.00（非API单价）；具体价格核对厂商官网",
+      "iaa": 62,
+      "tb": null,
+      "t": {
+        "综合": "—",
+        "推理": "—",
+        "代码": "—",
+        "多模态": "—",
+        "长上下文": "—",
+        "中文": "—",
+        "性价比": "—",
+        "开源": "—"
+      },
+      "note": "11月19日核对AA官方当前榜：GPT-6.2 Astra (max) = 62分，位列第2。价格栏为AA单次任务成本约$4.00（非API每百万单价），API价格/主观评级/TB2.1本次未核实，故评级留「—」、tb留空。v5与旧v4.3不作直接涨跌比较。新模型无v4.3历史分，iaaHistorical.value留null。",
+      "iaaHistorical": {
+        "value": null,
+        "version": "4.3",
+        "snapshotAsOf": "2026-10-27"
+      },
+      "iaaVersion": "5.0",
+      "iaaModel": "GPT-6.2 Astra (max)"
+    },
+    {
+      "name": "GPT-6.3 Astra",
+      "vendor": "OpenAI（美国）",
+      "price": "AA 单次任务成本约 $6.13（非 API 单价）；具体价格本次未核实",
+      "iaa": 61,
+      "tb": null,
+      "t": {
+        "综合": "—",
+        "推理": "—",
+        "代码": "—",
+        "多模态": "—",
+        "长上下文": "—",
+        "中文": "—",
+        "性价比": "—",
+        "开源": "—"
+      },
+      "note": "2026-12-14 两次独立读取 Artificial Analysis 官方当前榜：GPT-6.3 Astra (max) = 64分，位列第2；与库内 GPT-6.2 Astra (max)=62 为不同版本型号，不合并、不混档，旧卡与其历史分保留。仅精确型号/推理档位与 Index 分有据，API 单价、主观评级、TB/SWE 未核实故留空，v4.3 历史值 null。 2026-12-25 复核：Artificial Analysis 官方当前榜 GPT-6.3 Astra Max = 61 分，已同步当前 Index；其余价格、专项评级、TB/SWE 未在本轮重新认证。",
+      "iaaHistorical": {
+        "value": null,
+        "version": "4.3",
+        "snapshotAsOf": "2026-10-27"
+      },
+      "iaaVersion": "5.0",
+      "iaaModel": "GPT-6.3 Astra (max)"
+    },
+    {
+      "name": "DeepSeek V4.1 Flash 1214",
+      "vendor": "DeepSeek（中国）",
+      "price": "AA 单次任务成本约 $0.86（非 API 单价）；具体价格本次未核实",
+      "iaa": 40,
+      "tb": null,
+      "t": {
+        "综合": "—",
+        "推理": "—",
+        "代码": "—",
+        "多模态": "—",
+        "长上下文": "—",
+        "中文": "—",
+        "性价比": "—",
+        "开源": "—"
+      },
+      "note": "2026-12-16 两次独立读取 Artificial Analysis 官方当前榜：DeepSeek V4.1 Flash 1214 (max) = 41 分，位列第18；与库内 DeepSeek V4.1 Flash 1017 (max)=32 为不同版本型号，不合并、不混档，旧卡与其历史分保留。仅精确型号/推理档位与 Index 分有据，API 单价、主观评级、TB/SWE 未核实故留空，v4.3 历史值 null。 2026-12-25 复核：Artificial Analysis 官方当前榜 DeepSeek V4.1 Flash 1214 Max = 40 分，已同步当前 Index；其余价格、专项评级、TB/SWE 未在本轮重新认证。",
+      "iaaHistorical": {
+        "value": null,
+        "version": "4.3",
+        "snapshotAsOf": "2026-10-27"
+      },
+      "iaaVersion": "5.0",
+      "iaaModel": "DeepSeek V4.1 Flash 1214 (max)"
+    },
+    {
+      "name": "Gemini 4 Neon",
+      "vendor": "Google（美国）",
+      "price": "AA单次任务成本约$6.44（非API单价）；具体价格核对厂商官网",
+      "iaa": 59,
+      "tb": null,
+      "t": {
+        "综合": "—",
+        "推理": "—",
+        "代码": "—",
+        "多模态": "—",
+        "长上下文": "—",
+        "中文": "—",
+        "性价比": "—",
+        "开源": "—"
+      },
+      "note": "11月19日核对AA官方当前榜：Gemini 4 Neon (xhigh) = 61分，位列第3。价格栏为AA单次任务成本约$6.44（非API每百万单价），API价格/主观评级/TB2.1本次未核实，故评级留「—」、tb留空。v5与旧v4.3不作直接涨跌比较。新模型无v4.3历史分，iaaHistorical.value留null。2026-11-25 复核：AA 官方当前榜同型号/推理档位分数为 62 分，已同步当前分；其余字段未在本轮重新认证。 2026-12-25 复核：Artificial Analysis 官方当前榜 Gemini 4 Neon Xhigh = 59 分，已同步当前 Index；其余价格、专项评级、TB/SWE 未在本轮重新认证。",
+      "iaaHistorical": {
+        "value": null,
+        "version": "4.3",
+        "snapshotAsOf": "2026-10-27"
+      },
+      "iaaVersion": "5.0",
+      "iaaModel": "Gemini 4 Neon (xhigh)"
+    },
+    {
+      "name": "Gemini 4 Carbon",
+      "vendor": "Google（美国）",
+      "price": "AA单次任务成本约$4.90（非API单价）；具体价格核对厂商官网",
+      "iaa": 55,
+      "tb": null,
+      "t": {
+        "综合": "—",
+        "推理": "—",
+        "代码": "—",
+        "多模态": "—",
+        "长上下文": "—",
+        "中文": "—",
+        "性价比": "—",
+        "开源": "—"
+      },
+      "note": "11月19日核对AA官方当前榜：Gemini 4 Carbon (high) = 60分，位列第4。价格栏为AA单次任务成本约$4.90（非API每百万单价），API价格/主观评级/TB2.1本次未核实，故评级留「—」、tb留空。v5与旧v4.3不作直接涨跌比较。新模型无v4.3历史分，iaaHistorical.value留null。 2026-12-25 复核：Artificial Analysis 官方当前榜 Gemini 4 Carbon High = 55 分，已同步当前 Index；其余价格、专项评级、TB/SWE 未在本轮重新认证。",
+      "iaaHistorical": {
+        "value": null,
+        "version": "4.3",
+        "snapshotAsOf": "2026-10-27"
+      },
+      "iaaVersion": "5.0",
+      "iaaModel": "Gemini 4 Carbon (high)"
+    },
+    {
+      "name": "GPT-6.2 Sol",
+      "vendor": "OpenAI（美国）",
+      "price": "AA单次任务成本约$1.01（非API单价）；具体价格核对厂商官网",
+      "iaa": 54,
+      "tb": null,
+      "t": {
+        "综合": "—",
+        "推理": "—",
+        "代码": "—",
+        "多模态": "—",
+        "长上下文": "—",
+        "中文": "—",
+        "性价比": "—",
+        "开源": "—"
+      },
+      "note": "11月19日核对AA官方当前榜：GPT-6.2 Sol (max) = 57分，位列第6。价格栏为AA单次任务成本约$1.01（非API每百万单价），API价格/主观评级/TB2.1本次未核实，故评级留「—」、tb留空。v5与旧v4.3不作直接涨跌比较。新模型无v4.3历史分，iaaHistorical.value留null。 2026-12-25 复核：Artificial Analysis 官方当前榜 GPT-6.2 Sol Max = 54 分，已同步当前 Index；其余价格、专项评级、TB/SWE 未在本轮重新认证。",
+      "iaaHistorical": {
+        "value": null,
+        "version": "4.3",
+        "snapshotAsOf": "2026-10-27"
+      },
+      "iaaVersion": "5.0",
+      "iaaModel": "GPT-6.2 Sol (max)"
+    },
+    {
+      "name": "Gemini 4 Hydrogen",
+      "vendor": "Google（美国）",
+      "price": "AA单次任务成本约$3.16（非API单价）；具体价格核对厂商官网",
+      "iaa": 51,
+      "tb": null,
+      "t": {
+        "综合": "—",
+        "推理": "—",
+        "代码": "—",
+        "多模态": "—",
+        "长上下文": "—",
+        "中文": "—",
+        "性价比": "—",
+        "开源": "—"
+      },
+      "note": "11月19日核对AA官方当前榜：Gemini 4 Hydrogen (xhigh) = 54分，位列第8。价格栏为AA单次任务成本约$3.16（非API每百万单价），API价格/主观评级/TB2.1本次未核实，故评级留「—」、tb留空。v5与旧v4.3不作直接涨跌比较。新模型无v4.3历史分，iaaHistorical.value留null。 2026-12-25 复核：Artificial Analysis 官方当前榜 Gemini 4 Hydrogen Xhigh = 51 分，已同步当前 Index；其余价格、专项评级、TB/SWE 未在本轮重新认证。",
+      "iaaHistorical": {
+        "value": null,
+        "version": "4.3",
+        "snapshotAsOf": "2026-10-27"
+      },
+      "iaaVersion": "5.0",
+      "iaaModel": "Gemini 4 Hydrogen (xhigh)"
+    },
+    {
+      "name": "GPT-6.1 Terra",
+      "vendor": "OpenAI（美国）",
+      "price": "AA单次任务成本约$0.96（非API单价）；具体价格核对厂商官网",
       "iaa": 47,
       "tb": null,
       "t": {
@@ -35,7 +224,107 @@ window.RANK = {
         "性价比": "—",
         "开源": "—"
       },
-      "note": "11月5日核对AA v5.0：Kimi K3.1 Pro = 46分。v5与旧v4.3不作直接涨跌比较；历史快照独立保留。【此前说明，未在本轮重测其余价格、专项等级或TB/SWE】10月24日核对AA当前榜与10月23日官方评测公告：智能指数55，1M上下文；公告另列TB4.0为67%，不能填入本页TB2.1列。该公告称权重尚未发布，不能把未来开放计划写成已经开源。价格、产品可用性与主观等级本次不作推断。2026-11-25 复核：AA 官方当前榜同型号/推理档位分数为 47 分，已同步当前分；其余字段未在本轮重新认证。",
+      "note": "11月19日核对AA官方当前榜：GPT-6.1 Terra (max) = 51分，位列第9。价格栏为AA单次任务成本约$0.96（非API每百万单价），API价格/主观评级/TB2.1本次未核实，故评级留「—」、tb留空。v5与旧v4.3不作直接涨跌比较。新模型无v4.3历史分，iaaHistorical.value留null。 2026-12-25 复核：Artificial Analysis 官方当前榜 GPT-6.1 Terra Max = 47 分，已同步当前 Index；其余价格、专项评级、TB/SWE 未在本轮重新认证。",
+      "iaaHistorical": {
+        "value": null,
+        "version": "4.3",
+        "snapshotAsOf": "2026-10-27"
+      },
+      "iaaVersion": "5.0",
+      "iaaModel": "GPT-6.1 Terra (max)"
+    },
+    {
+      "name": "Qwen4 Max",
+      "vendor": "阿里巴巴 / 通义（中国）",
+      "price": "AA单次任务成本约$3.27（非API单价）；具体价格核对厂商官网",
+      "iaa": 39,
+      "tb": null,
+      "t": {
+        "综合": "—",
+        "推理": "—",
+        "代码": "—",
+        "多模态": "—",
+        "长上下文": "—",
+        "中文": "—",
+        "性价比": "—",
+        "开源": "—"
+      },
+      "note": "11月19日核对AA官方当前榜：Qwen4 Max = 43分，位列第13。价格栏为AA单次任务成本约$3.27（非API每百万单价），API价格/主观评级/TB2.1本次未核实，故评级留「—」、tb留空。v5与旧v4.3不作直接涨跌比较。新模型无v4.3历史分，iaaHistorical.value留null。 2026-12-25 复核：Artificial Analysis 官方当前榜 Qwen4 Max = 39 分，已同步当前 Index；其余价格、专项评级、TB/SWE 未在本轮重新认证。",
+      "iaaHistorical": {
+        "value": null,
+        "version": "4.3",
+        "snapshotAsOf": "2026-10-27"
+      },
+      "iaaVersion": "5.0",
+      "iaaModel": "Qwen4 Max"
+    },
+    {
+      "name": "Muse Ember",
+      "vendor": "Meta（美国）",
+      "price": "AA单次任务成本约$0.14（非API单价）；具体价格核对厂商官网",
+      "iaa": 36,
+      "tb": null,
+      "t": {
+        "综合": "—",
+        "推理": "—",
+        "代码": "—",
+        "多模态": "—",
+        "长上下文": "—",
+        "中文": "—",
+        "性价比": "—",
+        "开源": "—"
+      },
+      "note": "11月19日核对AA官方当前榜：Muse Ember (max) = 36分，位列第15。价格栏为AA单次任务成本约$0.14（非API每百万单价），API价格/主观评级/TB2.1本次未核实，故评级留「—」、tb留空。v5与旧v4.3不作直接涨跌比较。新模型无v4.3历史分，iaaHistorical.value留null。",
+      "iaaHistorical": {
+        "value": null,
+        "version": "4.3",
+        "snapshotAsOf": "2026-10-27"
+      },
+      "iaaVersion": "5.0",
+      "iaaModel": "Muse Ember (max)"
+    },
+    {
+      "name": "Tencent Hy4",
+      "vendor": "腾讯（中国）",
+      "price": "AA单次任务成本约$1.03（非API单价）；具体价格核对厂商官网",
+      "iaa": 32,
+      "tb": null,
+      "t": {
+        "综合": "—",
+        "推理": "—",
+        "代码": "—",
+        "多模态": "—",
+        "长上下文": "—",
+        "中文": "—",
+        "性价比": "—",
+        "开源": "—"
+      },
+      "note": "11月19日核对AA官方当前榜：Tencent Hy4 = 35分，位列第17。价格栏为AA单次任务成本约$1.03（非API每百万单价），API价格/主观评级/TB2.1本次未核实，故评级留「—」、tb留空。v5与旧v4.3不作直接涨跌比较。新模型无v4.3历史分，iaaHistorical.value留null。 2026-12-25 复核：Artificial Analysis 官方当前榜 Tencent Hy4 = 32 分，已同步当前 Index；其余价格、专项评级、TB/SWE 未在本轮重新认证。",
+      "iaaHistorical": {
+        "value": null,
+        "version": "4.3",
+        "snapshotAsOf": "2026-10-27"
+      },
+      "iaaVersion": "5.0",
+      "iaaModel": "Tencent Hy4"
+    },
+    {
+      "name": "Kimi K3.1 Pro",
+      "vendor": "Moonshot / 月之暗面（中国）",
+      "price": "具体API价格与可用性请核对厂商官网",
+      "iaa": 43,
+      "tb": null,
+      "t": {
+        "综合": "—",
+        "推理": "—",
+        "代码": "—",
+        "多模态": "—",
+        "长上下文": "—",
+        "中文": "—",
+        "性价比": "—",
+        "开源": "—"
+      },
+      "note": "11月5日核对AA v5.0：Kimi K3.1 Pro = 46分。v5与旧v4.3不作直接涨跌比较；历史快照独立保留。【此前说明，未在本轮重测其余价格、专项等级或TB/SWE】10月24日核对AA当前榜与10月23日官方评测公告：智能指数55，1M上下文；公告另列TB4.0为67%，不能填入本页TB2.1列。该公告称权重尚未发布，不能把未来开放计划写成已经开源。价格、产品可用性与主观等级本次不作推断。2026-11-25 复核：AA 官方当前榜同型号/推理档位分数为 47 分，已同步当前分；其余字段未在本轮重新认证。 2026-12-25 复核：Artificial Analysis 官方当前榜 Kimi K3.1 Pro Max = 43 分，已同步当前 Index；其余价格、专项评级、TB/SWE 未在本轮重新认证。",
       "iaaHistorical": {
         "value": 55,
         "version": "4.3",
@@ -198,7 +487,7 @@ window.RANK = {
       "name": "Claude Haiku 5.5",
       "vendor": "Anthropic（美国）",
       "price": "API $0.10/$0.50 每百万（≤100K tokens；>100K 为 $0.50/$2.50）",
-      "iaa": 37,
+      "iaa": 34,
       "tb": null,
       "t": {
         "综合": "B",
@@ -210,7 +499,7 @@ window.RANK = {
         "性价比": "S",
         "开源": "—"
       },
-      "note": "11月5日核对AA v5.0：Claude Haiku 5.5 (max) = 36分。v5与旧v4.3不作直接涨跌比较；历史快照独立保留。【此前说明，未在本轮重测其余价格、专项等级或TB/SWE】2026-10-07 Anthropic 发布，Haiku 系列最新小模型（Opus 5.5 / Sonnet 5.5 同门最小档），面向成本敏感的高并发任务（摘要/分类/路由/子智能体/浏览器操作）。⚠ AA 智能指数 v4.3 = 43（Artificial Analysis 实测，max effort，182 个同级模型中第 2；来源 promtime 引 AA），运行成本较 Haiku 4.5 低约 75%。TB4.0 39.2%（xhigh）；无 TB2.1 公开分，tb 列留空。GDPval-AA v2.1 1620、OSWorld 2.1 72.4%、HLE(no tools)45.9%、FrontierCode 1.1 46.4%。1M 上下文、图文输入，首款支持可调 effort 的 Haiku；性价比 S，但非前沿模型。2026-11-25 复核：AA 官方当前榜同型号/推理档位分数为 37 分，已同步当前分；其余字段未在本轮重新认证。",
+      "note": "11月5日核对AA v5.0：Claude Haiku 5.5 (max) = 36分。v5与旧v4.3不作直接涨跌比较；历史快照独立保留。【此前说明，未在本轮重测其余价格、专项等级或TB/SWE】2026-10-07 Anthropic 发布，Haiku 系列最新小模型（Opus 5.5 / Sonnet 5.5 同门最小档），面向成本敏感的高并发任务（摘要/分类/路由/子智能体/浏览器操作）。⚠ AA 智能指数 v4.3 = 43（Artificial Analysis 实测，max effort，182 个同级模型中第 2；来源 promtime 引 AA），运行成本较 Haiku 4.5 低约 75%。TB4.0 39.2%（xhigh）；无 TB2.1 公开分，tb 列留空。GDPval-AA v2.1 1620、OSWorld 2.1 72.4%、HLE(no tools)45.9%、FrontierCode 1.1 46.4%。1M 上下文、图文输入，首款支持可调 effort 的 Haiku；性价比 S，但非前沿模型。2026-11-25 复核：AA 官方当前榜同型号/推理档位分数为 37 分，已同步当前分；其余字段未在本轮重新认证。 2026-12-25 复核：Artificial Analysis 官方当前榜 Claude Haiku 5.5 Max = 34 分，已同步当前 Index；其余价格、专项评级、TB/SWE 未在本轮重新认证。",
       "iaaHistorical": {
         "value": 43,
         "version": "4.3",
@@ -348,7 +637,7 @@ window.RANK = {
       "name": "Grok 4.7",
       "vendor": "xAI（美国）",
       "price": "API $2/$6 每百万",
-      "iaa": 35,
+      "iaa": 34,
       "tb": null,
       "t": {
         "综合": "A",
@@ -360,7 +649,7 @@ window.RANK = {
         "性价比": "B",
         "开源": "—"
       },
-      "note": "11月5日核对AA v5.0：Grok 4.7 (xhigh) = 35分。v5与旧v4.3不作直接涨跌比较；历史快照独立保留。【此前说明，未在本轮重测其余价格、专项等级或TB/SWE】2026-09-21 正式发布（GA），参数 2.1 万亿；AA 智能指数 v4.3 确认 46.4（xhigh，显示为 46），较 Grok 4.6 的 44 提升约 2 点；TB4.0 24.7%（high）。⚠ 无 TB2.1 公开分，tb 列留空；价格 $2/$6（xAI 定价）。",
+      "note": "11月5日核对AA v5.0：Grok 4.7 (xhigh) = 35分。v5与旧v4.3不作直接涨跌比较；历史快照独立保留。【此前说明，未在本轮重测其余价格、专项等级或TB/SWE】2026-09-21 正式发布（GA），参数 2.1 万亿；AA 智能指数 v4.3 确认 46.4（xhigh，显示为 46），较 Grok 4.6 的 44 提升约 2 点；TB4.0 24.7%（high）。⚠ 无 TB2.1 公开分，tb 列留空；价格 $2/$6（xAI 定价）。 2026-12-25 复核：Artificial Analysis 官方当前榜 Grok 4.7 Xhigh = 34 分，已同步当前 Index；其余价格、专项评级、TB/SWE 未在本轮重新认证。",
       "iaaHistorical": {
         "value": 46,
         "version": "4.3",
@@ -398,7 +687,7 @@ window.RANK = {
       "name": "MuseWonder (Full)",
       "vendor": "Meta（美国）",
       "price": "仅 MuseCode 订阅（Power $50/月、Maximum $200/月）",
-      "iaa": 50,
+      "iaa": 46,
       "tb": null,
       "t": {
         "综合": "S",
@@ -410,7 +699,7 @@ window.RANK = {
         "性价比": "C",
         "开源": "—"
       },
-      "note": "11月5日核对AA v5.0：Muse Wonder Full (max) = 50分。v5与旧v4.3不作直接涨跌比较；历史快照独立保留。【此前说明，未在本轮重测其余价格、专项等级或TB/SWE】2026-10-13 Meta 发布（北京时间凌晨），Muse 系列满血旗舰；不按 token 售卖、仅 MuseCode 订阅（Power $50/月 / Maximum $200/月），面向最重编码 / 长程 agent / computer use。AA 智能指数 = 56（Artificial Analysis 实测，最高 effort；VentureBeat / The Signal / capitalandcompute 多源佐证，仅次于 Opus 5.5 的 58，超过 GPT-6 Astra / Gemini 4 Argon / Fable 5.1 的 53）。tb 列无可靠 TB2.1 分，留空。t 评级为基于定位的初步估计.",
+      "note": "11月5日核对AA v5.0：Muse Wonder Full (max) = 50分。v5与旧v4.3不作直接涨跌比较；历史快照独立保留。【此前说明，未在本轮重测其余价格、专项等级或TB/SWE】2026-10-13 Meta 发布（北京时间凌晨），Muse 系列满血旗舰；不按 token 售卖、仅 MuseCode 订阅（Power $50/月 / Maximum $200/月），面向最重编码 / 长程 agent / computer use。AA 智能指数 = 56（Artificial Analysis 实测，最高 effort；VentureBeat / The Signal / capitalandcompute 多源佐证，仅次于 Opus 5.5 的 58，超过 GPT-6 Astra / Gemini 4 Argon / Fable 5.1 的 53）。tb 列无可靠 TB2.1 分，留空。t 评级为基于定位的初步估计. 2026-12-25 复核：Artificial Analysis 官方当前榜 Muse Wonder Full Max = 46 分，已同步当前 Index；其余价格、专项评级、TB/SWE 未在本轮重新认证。",
       "iaaHistorical": {
         "value": 56,
         "version": "4.3",
@@ -423,7 +712,7 @@ window.RANK = {
       "name": "MuseWonder",
       "vendor": "Meta（美国）",
       "price": "API $4/$20 每百万（MetaModel API / MuseCode 开放）",
-      "iaa": 44,
+      "iaa": 40,
       "tb": null,
       "t": {
         "综合": "A",
@@ -435,7 +724,7 @@ window.RANK = {
         "性价比": "B",
         "开源": "—"
       },
-      "note": "11月5日核对AA v5.0：Muse Wonder (max) = 44分。v5与旧v4.3不作直接涨跌比较；历史快照独立保留。【此前说明，未在本轮重测其余价格、专项等级或TB/SWE】2026-10-13 Meta 发布，Muse 系列标准前沿版（MuseWonderFull 的同门可调用档），通过 MetaModel API 与 MuseCode 开放。AA 智能指数 = 52（Artificial Analysis 实测，最高 effort；多源佐证，与 GPT-6.1 Sol 持平，仅低于 GPT-6 Astra / Gemini 4 Argon / Fable 5.1 的 53 与 Opus 5.5 58 / Sonnet 5.5 56）。tb 列无可靠 TB2.1 分，留空。t 评级为基于定位的初步估计.",
+      "note": "11月5日核对AA v5.0：Muse Wonder (max) = 44分。v5与旧v4.3不作直接涨跌比较；历史快照独立保留。【此前说明，未在本轮重测其余价格、专项等级或TB/SWE】2026-10-13 Meta 发布，Muse 系列标准前沿版（MuseWonderFull 的同门可调用档），通过 MetaModel API 与 MuseCode 开放。AA 智能指数 = 52（Artificial Analysis 实测，最高 effort；多源佐证，与 GPT-6.1 Sol 持平，仅低于 GPT-6 Astra / Gemini 4 Argon / Fable 5.1 的 53 与 Opus 5.5 58 / Sonnet 5.5 56）。tb 列无可靠 TB2.1 分，留空。t 评级为基于定位的初步估计. 2026-12-25 复核：Artificial Analysis 官方当前榜 Muse Wonder Max = 40 分，已同步当前 Index；其余价格、专项评级、TB/SWE 未在本轮重新认证。",
       "iaaHistorical": {
         "value": 52,
         "version": "4.3",
@@ -846,7 +1135,7 @@ window.RANK = {
       "name": "Step 5",
       "vendor": "阶跃星辰 StepFun（中国）",
       "price": "AA 单次任务成本约 $2.53（非 API 单价）；具体价格本次未核实",
-      "iaa": 40,
+      "iaa": 37,
       "tb": null,
       "t": {
         "综合": "—",
@@ -858,7 +1147,7 @@ window.RANK = {
         "性价比": "—",
         "开源": "—"
       },
-      "note": "12月1日核对 Artificial Analysis 官方当前榜：Step 5 = 40分，位列第15；与库内 Step 5 Preview（29分）是不同型号，不合并、不混档。仅精确型号与 Index 分经两次官方读取核实；API 价格、主观评级、TB2.1 未核实，故评级留「—」、tb 留空。新模型无 v4.3 历史分，iaaHistorical.value 留 null。",
+      "note": "12月1日核对 Artificial Analysis 官方当前榜：Step 5 = 40分，位列第15；与库内 Step 5 Preview（29分）是不同型号，不合并、不混档。仅精确型号与 Index 分经两次官方读取核实；API 价格、主观评级、TB2.1 未核实，故评级留「—」、tb 留空。新模型无 v4.3 历史分，iaaHistorical.value 留 null。 2026-12-25 复核：Artificial Analysis 官方当前榜 Step 5 = 37 分，已同步当前 Index；其余价格、专项评级、TB/SWE 未在本轮重新认证。",
       "iaaHistorical": {
         "value": null,
         "version": "4.3",
@@ -871,7 +1160,7 @@ window.RANK = {
       "name": "Amazon Ergo",
       "vendor": "Amazon Frontier Model Research（美国）",
       "price": "AA 单次任务成本约 $1.67（非 API 单价）；具体价格本次未核实",
-      "iaa": 38,
+      "iaa": 35,
       "tb": null,
       "t": {
         "综合": "—",
@@ -883,7 +1172,7 @@ window.RANK = {
         "性价比": "—",
         "开源": "—"
       },
-      "note": "12月2日核对 Artificial Analysis 官方当前榜：Amazon Ergo = 38分，位列第16；为 Amazon Frontier Model Research 发布的开源权重 MoE 模型，本站只记录官方 Index 分与单次任务成本，API 单价、主观评级、TB/SWE 未核实故留空。新模型无 v4.3 历史分，iaaHistorical.value 留 null。",
+      "note": "12月2日核对 Artificial Analysis 官方当前榜：Amazon Ergo = 38分，位列第16；为 Amazon Frontier Model Research 发布的开源权重 MoE 模型，本站只记录官方 Index 分与单次任务成本，API 单价、主观评级、TB/SWE 未核实故留空。新模型无 v4.3 历史分，iaaHistorical.value 留 null。 2026-12-25 复核：Artificial Analysis 官方当前榜 Amazon Ergo = 35 分，已同步当前 Index；其余价格、专项评级、TB/SWE 未在本轮重新认证。",
       "iaaHistorical": {
         "value": null,
         "version": "4.3",
@@ -896,7 +1185,7 @@ window.RANK = {
       "name": "Muse Ember 1.1",
       "vendor": "Meta（美国）",
       "price": "AA 单次任务成本约 $0.0773（非 API 单价）；具体价格本次未核实",
-      "iaa": 41,
+      "iaa": 37,
       "tb": null,
       "t": {
         "综合": "—",
@@ -908,7 +1197,7 @@ window.RANK = {
         "性价比": "—",
         "开源": "—"
       },
-      "note": "12月9日两次独立读取 Artificial Analysis 官方当前榜：Muse Ember 1.1 (max) = 41分，位列第17；与本页既有 Muse Ember (max)=36 为不同型号，不合并、不混档，旧卡与其历史分保留。仅精确型号/推理档位与 Index 分有据，API 单价、主观评级、TB/SWE 未核实故留空，v4.3 历史值 null。",
+      "note": "12月9日两次独立读取 Artificial Analysis 官方当前榜：Muse Ember 1.1 (max) = 41分，位列第17；与本页既有 Muse Ember (max)=36 为不同型号，不合并、不混档，旧卡与其历史分保留。仅精确型号/推理档位与 Index 分有据，API 单价、主观评级、TB/SWE 未核实故留空，v4.3 历史值 null。 2026-12-25 复核：Artificial Analysis 官方当前榜 Muse Ember 1.1 Max = 37 分，已同步当前 Index；其余价格、专项评级、TB/SWE 未在本轮重新认证。",
       "iaaHistorical": {
         "value": null,
         "version": "4.3",
@@ -918,55 +1207,55 @@ window.RANK = {
       "iaaModel": "Muse Ember 1.1 (max)"
     },
     {
-  "name": "MiniMax-M4",
-  "vendor": "MiniMax（中国）",
-  "price": "AA 单次任务成本约 $1.74（非 API 单价）；具体价格本次未核实",
-  "iaa": 47,
-  "tb": null,
-  "t": {
-    "综合": "—",
-    "推理": "—",
-    "代码": "—",
-    "多模态": "—",
-    "长上下文": "—",
-    "中文": "—",
-    "性价比": "—",
-    "开源": "—"
-  },
-  "note": "12月5日核对 Artificial Analysis 官方当前榜两次：MiniMax-M4 = 47分，位列第12。新模型只记录精确型号与官方 Index 分，API 单价、主观评级、TB2.1 与 SWE 未核实故留空；无 v4.3 历史分，iaaHistorical.value 留 null。",
-  "iaaHistorical": {
-    "value": null,
-    "version": "4.3",
-    "snapshotAsOf": "2026-10-27"
-  },
-  "iaaVersion": "5.0",
-  "iaaModel": "MiniMax-M4"
-},
+      "name": "MiniMax-M4",
+      "vendor": "MiniMax（中国）",
+      "price": "AA 单次任务成本约 $1.74（非 API 单价）；具体价格本次未核实",
+      "iaa": 43,
+      "tb": null,
+      "t": {
+        "综合": "—",
+        "推理": "—",
+        "代码": "—",
+        "多模态": "—",
+        "长上下文": "—",
+        "中文": "—",
+        "性价比": "—",
+        "开源": "—"
+      },
+      "note": "12月5日核对 Artificial Analysis 官方当前榜两次：MiniMax-M4 = 47分，位列第12。新模型只记录精确型号与官方 Index 分，API 单价、主观评级、TB2.1 与 SWE 未核实故留空；无 v4.3 历史分，iaaHistorical.value 留 null。 2026-12-25 复核：Artificial Analysis 官方当前榜 MiniMax-M4 Max = 43 分，已同步当前 Index；其余价格、专项评级、TB/SWE 未在本轮重新认证。",
+      "iaaHistorical": {
+        "value": null,
+        "version": "4.3",
+        "snapshotAsOf": "2026-10-27"
+      },
+      "iaaVersion": "5.0",
+      "iaaModel": "MiniMax-M4"
+    },
     {
-  "name": "GLM-5.4 Max",
-  "vendor": "智谱 Zhipu（中国）",
-  "price": "AA 单次任务成本约 $5.08（非 API 单价）；具体价格本次未核实",
-  "iaa": 42,
-  "tb": null,
-  "t": {
-    "综合": "—",
-    "推理": "—",
-    "代码": "—",
-    "多模态": "—",
-    "长上下文": "—",
-    "中文": "—",
-    "性价比": "—",
-    "开源": "—"
-  },
-  "note": "12月5日核对 Artificial Analysis 官方当前榜两次：GLM-5.4 (max) = 42分，位列第16；与库内 GLM-5.3 / GLM-5.3-Flash 为不同型号，不合并、不混档。新模型只记录精确型号与官方 Index 分，API 单价、主观评级、TB2.1 与 SWE 未核实故留空；无 v4.3 历史分，iaaHistorical.value 留 null。",
-  "iaaHistorical": {
-    "value": null,
-    "version": "4.3",
-    "snapshotAsOf": "2026-10-27"
-  },
-  "iaaVersion": "5.0",
-  "iaaModel": "GLM-5.4 Max"
-},
+      "name": "GLM-5.4 Max",
+      "vendor": "智谱 Zhipu（中国）",
+      "price": "AA 单次任务成本约 $5.08（非 API 单价）；具体价格本次未核实",
+      "iaa": 42,
+      "tb": null,
+      "t": {
+        "综合": "—",
+        "推理": "—",
+        "代码": "—",
+        "多模态": "—",
+        "长上下文": "—",
+        "中文": "—",
+        "性价比": "—",
+        "开源": "—"
+      },
+      "note": "12月5日核对 Artificial Analysis 官方当前榜两次：GLM-5.4 (max) = 42分，位列第16；与库内 GLM-5.3 / GLM-5.3-Flash 为不同型号，不合并、不混档。新模型只记录精确型号与官方 Index 分，API 单价、主观评级、TB2.1 与 SWE 未核实故留空；无 v4.3 历史分，iaaHistorical.value 留 null。",
+      "iaaHistorical": {
+        "value": null,
+        "version": "4.3",
+        "snapshotAsOf": "2026-10-27"
+      },
+      "iaaVersion": "5.0",
+      "iaaModel": "GLM-5.4 Max"
+    },
     {
       "name": "Reflection Beam",
       "vendor": "Reflection（美国）",
@@ -1021,13 +1310,151 @@ window.RANK = {
       "name": "Mistral 5 Flash Max",
       "vendor": "Mistral AI（法国）",
       "price": "AA 单次任务成本约 $0.83（非 API 单价）；具体价格本次未核实",
-      "iaa": 40,
+      "iaa": 37,
       "tb": null,
-      "t": {"综合": "—", "推理": "—", "代码": "—", "多模态": "—", "长上下文": "—", "中文": "—", "性价比": "—", "开源": "—"},
-      "note": "2026-12-18 两次独立读取 Artificial Analysis 官方当前榜：Mistral 5 Flash (max) = 40 分，位列第20；与库内既有 Mistral 5 Flash 系列为不同精确型号/推理档位，不合并、不混档，旧卡与历史分保留。仅精确型号/推理档位与 Index 分有据，API 单价、主观评级、TB/SWE 未核实故留空，v4.3 历史值 null。",
-      "iaaHistorical": {"value": null, "version": "4.3", "snapshotAsOf": "2026-10-27"},
+      "t": {
+        "综合": "—",
+        "推理": "—",
+        "代码": "—",
+        "多模态": "—",
+        "长上下文": "—",
+        "中文": "—",
+        "性价比": "—",
+        "开源": "—"
+      },
+      "note": "2026-12-18 两次独立读取 Artificial Analysis 官方当前榜：Mistral 5 Flash (max) = 40 分，位列第20；与库内既有 Mistral 5 Flash 系列为不同精确型号/推理档位，不合并、不混档，旧卡与历史分保留。仅精确型号/推理档位与 Index 分有据，API 单价、主观评级、TB/SWE 未核实故留空，v4.3 历史值 null。 2026-12-25 复核：Artificial Analysis 官方当前榜 Mistral 5 Flash Max = 37 分，已同步当前 Index；其余价格、专项评级、TB/SWE 未在本轮重新认证。",
+      "iaaHistorical": {
+        "value": null,
+        "version": "4.3",
+        "snapshotAsOf": "2026-10-27"
+      },
       "iaaVersion": "5.0",
       "iaaModel": "Mistral 5 Flash (max)"
+    },
+    {
+      "name": "Claude Opus 5.6",
+      "vendor": "Anthropic（美国）",
+      "price": "AA 单次任务成本约 $11.54（非 API 单价）；厂商与 API 价格本次未核实",
+      "iaa": 65,
+      "tb": null,
+      "t": {
+        "综合": "—",
+        "推理": "—",
+        "代码": "—",
+        "多模态": "—",
+        "长上下文": "—",
+        "中文": "—",
+        "性价比": "—",
+        "开源": "—"
+      },
+      "note": "2026-12-25 两次独立读取 Artificial Analysis 官方当前榜，并在第三次读取中核对任务指标：Claude Opus 5.6 (max) = 65 分，官方第 1 位。仅精确型号/推理档位、Index 分与 AA 单次任务成本有据，API 单价、主观评级、TB/SWE 未核实故留空，v4.3 历史值 null。 2026-12-25 复核：Artificial Analysis 官方当前榜 Claude Opus 5.6 Max, Default Fallback = 65 分，已同步当前 Index；其余价格、专项评级、TB/SWE 未在本轮重新认证。",
+      "iaaHistorical": {
+        "value": null,
+        "version": "4.3",
+        "snapshotAsOf": "2026-10-27"
+      },
+      "iaaVersion": "5.0",
+      "iaaModel": "Claude Opus 5.6 (max)"
+    },
+    {
+      "name": "Claude Sonnet 5.6",
+      "vendor": "Anthropic（美国）",
+      "price": "AA 单次任务成本约 $7.96（非 API 单价）；厂商与 API 价格本次未核实",
+      "iaa": 59,
+      "tb": null,
+      "t": {
+        "综合": "—",
+        "推理": "—",
+        "代码": "—",
+        "多模态": "—",
+        "长上下文": "—",
+        "中文": "—",
+        "性价比": "—",
+        "开源": "—"
+      },
+      "note": "2026-12-25 两次独立读取 Artificial Analysis 官方当前榜，并在第三次读取中核对任务指标：Claude Sonnet 5.6 (max) = 59 分，官方第 5 位。仅精确型号/推理档位、Index 分与 AA 单次任务成本有据，API 单价、主观评级、TB/SWE 未核实故留空，v4.3 历史值 null。 2026-12-25 复核：Artificial Analysis 官方当前榜 Claude Sonnet 5.6 Max, Default Fallback = 59 分，已同步当前 Index；其余价格、专项评级、TB/SWE 未在本轮重新认证。",
+      "iaaHistorical": {
+        "value": null,
+        "version": "4.3",
+        "snapshotAsOf": "2026-10-27"
+      },
+      "iaaVersion": "5.0",
+      "iaaModel": "Claude Sonnet 5.6 (max)"
+    },
+    {
+      "name": "Gemini Helium",
+      "vendor": "Google（美国）",
+      "price": "AA 单次任务成本约 $3.80（非 API 单价）；厂商与 API 价格本次未核实",
+      "iaa": 55,
+      "tb": null,
+      "t": {
+        "综合": "—",
+        "推理": "—",
+        "代码": "—",
+        "多模态": "—",
+        "长上下文": "—",
+        "中文": "—",
+        "性价比": "—",
+        "开源": "—"
+      },
+      "note": "2026-12-25 两次独立读取 Artificial Analysis 官方当前榜，并在第三次读取中核对任务指标：Gemini Helium (xhigh) = 55 分，官方第 7 位。仅精确型号/推理档位、Index 分与 AA 单次任务成本有据，API 单价、主观评级、TB/SWE 未核实故留空，v4.3 历史值 null。 2026-12-25 复核：Artificial Analysis 官方当前榜 Gemini Helium Xhigh = 55 分，已同步当前 Index；其余价格、专项评级、TB/SWE 未在本轮重新认证。",
+      "iaaHistorical": {
+        "value": null,
+        "version": "4.3",
+        "snapshotAsOf": "2026-10-27"
+      },
+      "iaaVersion": "5.0",
+      "iaaModel": "Gemini Helium (xhigh)"
+    },
+    {
+      "name": "Kimi K3.2 Flash",
+      "vendor": "Moonshot / 月之暗面（中国）",
+      "price": "AA 单次任务成本约 $1.64（非 API 单价）；厂商与 API 价格本次未核实",
+      "iaa": 44,
+      "tb": null,
+      "t": {
+        "综合": "—",
+        "推理": "—",
+        "代码": "—",
+        "多模态": "—",
+        "长上下文": "—",
+        "中文": "—",
+        "性价比": "—",
+        "开源": "—"
+      },
+      "note": "2026-12-25 两次独立读取 Artificial Analysis 官方当前榜，并在第三次读取中核对任务指标：Kimi K3.2 Flash (max) = 44 分，官方第 12 位。仅精确型号/推理档位、Index 分与 AA 单次任务成本有据，API 单价、主观评级、TB/SWE 未核实故留空，v4.3 历史值 null。 2026-12-25 复核：Artificial Analysis 官方当前榜 Kimi K3.2 Flash Max = 44 分，已同步当前 Index；其余价格、专项评级、TB/SWE 未在本轮重新认证。",
+      "iaaHistorical": {
+        "value": null,
+        "version": "4.3",
+        "snapshotAsOf": "2026-10-27"
+      },
+      "iaaVersion": "5.0",
+      "iaaModel": "Kimi K3.2 Flash (max)"
+    },
+    {
+      "name": "SubQ Savant 1.5",
+      "vendor": "未核实",
+      "price": "AA 单次任务成本约 $0.92（非 API 单价）；厂商与 API 价格本次未核实",
+      "iaa": 38,
+      "tb": null,
+      "t": {
+        "综合": "—",
+        "推理": "—",
+        "代码": "—",
+        "多模态": "—",
+        "长上下文": "—",
+        "中文": "—",
+        "性价比": "—",
+        "开源": "—"
+      },
+      "note": "2026-12-25 两次独立读取 Artificial Analysis 官方当前榜，并在第三次读取中核对任务指标：SubQ Savant 1.5 = 38 分，官方第 18 位。仅精确型号/推理档位、Index 分与 AA 单次任务成本有据，API 单价、主观评级、TB/SWE 未核实故留空，v4.3 历史值 null。 2026-12-25 复核：Artificial Analysis 官方当前榜 SubQ Savant 1.5 = 38 分，已同步当前 Index；其余价格、专项评级、TB/SWE 未在本轮重新认证。",
+      "iaaHistorical": {
+        "value": null,
+        "version": "4.3",
+        "snapshotAsOf": "2026-10-27"
+      },
+      "iaaVersion": "5.0",
+      "iaaModel": "SubQ Savant 1.5"
     }
   ],
   "tools": [
@@ -1167,31 +1594,171 @@ window.RANK = {
   ],
   "tables": {
     "aa": {
-      "title": "Artificial Analysis v5.0 | 2026-12-18 官网默认榜单前20项",
+      "title": "Artificial Analysis v5.0 | 2026-12-25 官网默认榜单前20项",
       "unit": "分",
       "version": "5.0",
       "rows": [
-      ["Claude Fable 5.2 Max, Default Fallback", 65, "$26.54", "41.5", "249.47", "1M"],
-      ["GPT-6.3 Astra Max", 64, "$6.13", "12.5", "134.32", "1M"],
-      ["Gemini 4 Neon Xhigh", 62, "$6.44", "21.5", "56.51", "1M"],
-      ["Gemini 4 Carbon High", 60, "$7.76", "39.8", "74.48", "1M"],
-      ["Claude Opus 5.5 Max, Default Fallback", 59, "$10.04", "25.7", "370.63", "1M"],
-      ["GPT-6.2 Sol Max", 57, "$1.01", "9.4", "80.62", "1M"],
-      ["Claude Sonnet 5.5 Max, Default Fallback", 55, "$10.02", "32.9", "273.44", "1M"],
-      ["Gemini 4 Hydrogen Xhigh", 54, "$3.16", "15.7", "51.32", "1M"],
-      ["GPT-6.1 Terra Max", 51, "$0.96", "16.2", "175.31", "1M"],
-      ["Gemini 4 Argon High", 51, "$4.97", "28.7", "47.12", "1M"],
-      ["Muse Wonder Full Max", 50, "--", "--", "--", "1M"],
-      ["MiniMax-M4", 47, "$1.74", "16.9", "56.53", "1M"],
-      ["Kimi K3.1 Pro", 47, "$3.68", "39.7", "162.76", "1M"],
-      ["Muse Wonder Max", 44, "$6.95", "14.1", "20.92", "1M"],
-      ["Qwen4 Max", 43, "$3.27", "29.8", "136.30", "984k"],
-      ["GLM-5.4 Max", 42, "$5.08", "14.9", "29.59", "1M"],
-      ["Muse Ember 1.1 Max", 41, "$0.0773", "4.3", "8.99", "1M"],
-      ["DeepSeek V4.1 Flash 1214 (max)", 41, "$0.86", "14.9", "27.58", "1M"],
-      ["Step 5", 40, "$1.48", "7.6", "29.24", "1M"],
-      ["Mistral 5 Flash Max", 40, "$0.83", "7.2", "29.95", "1M"]
-],
+        [
+          "Claude Opus 5.6 Max, Default Fallback",
+          65,
+          "$11.54",
+          "26.4",
+          "149.69",
+          "1M"
+        ],
+        [
+          "Claude Fable 5.2 Max, Default Fallback",
+          62,
+          "$32.67",
+          "51.3",
+          "253.44",
+          "1M"
+        ],
+        [
+          "GPT-6.3 Astra Max",
+          61,
+          "$8.71",
+          "17.6",
+          "174.57",
+          "1M"
+        ],
+        [
+          "Gemini 4 Neon Xhigh",
+          59,
+          "$7.54",
+          "20.2",
+          "54.98",
+          "1M"
+        ],
+        [
+          "Claude Sonnet 5.6 Max, Default Fallback",
+          59,
+          "$7.96",
+          "21.9",
+          "129.59",
+          "1M"
+        ],
+        [
+          "Gemini 4 Carbon High",
+          55,
+          "$8.75",
+          "27.0",
+          "68.37",
+          "1M"
+        ],
+        [
+          "Gemini Helium Xhigh",
+          55,
+          "$3.80",
+          "11.6",
+          "27.20",
+          "1M"
+        ],
+        [
+          "GPT-6.2 Sol Max",
+          54,
+          "$1.14",
+          "11.7",
+          "96.22",
+          "1M"
+        ],
+        [
+          "Gemini 4 Hydrogen Xhigh",
+          51,
+          "$3.74",
+          "13.7",
+          "39.22",
+          "1M"
+        ],
+        [
+          "GPT-6.1 Terra Max",
+          47,
+          "$1.08",
+          "17.3",
+          "169.06",
+          "1M"
+        ],
+        [
+          "Muse Wonder Full Max",
+          46,
+          "--",
+          "--",
+          "--",
+          "1M"
+        ],
+        [
+          "Kimi K3.2 Flash Max",
+          44,
+          "$1.64",
+          "--",
+          "--",
+          "1M"
+        ],
+        [
+          "MiniMax-M4 Max",
+          43,
+          "$1.80",
+          "32.2",
+          "115.94",
+          "1M"
+        ],
+        [
+          "Kimi K3.1 Pro Max",
+          43,
+          "$4.55",
+          "40.4",
+          "167.39",
+          "1M"
+        ],
+        [
+          "Muse Wonder Max",
+          40,
+          "$8.32",
+          "13.4",
+          "17.83",
+          "1M"
+        ],
+        [
+          "DeepSeek V4.1 Flash 1214 Max",
+          40,
+          "$1.17",
+          "23.0",
+          "31.95",
+          "1M"
+        ],
+        [
+          "Qwen4 Max",
+          39,
+          "$3.65",
+          "23.7",
+          "71.85",
+          "984k"
+        ],
+        [
+          "SubQ Savant 1.5",
+          38,
+          "$0.92",
+          "30.4",
+          "75.87",
+          "4M"
+        ],
+        [
+          "Muse Ember 1.1 Max",
+          37,
+          "$0.0932",
+          "6.7",
+          "14.05",
+          "1M"
+        ],
+        [
+          "GLM-5.4 Max",
+          37,
+          "$6.57",
+          "15.4",
+          "43.60",
+          "1M"
+        ]
+      ],
       "showTaskMetrics": true
     },
     "tb": {

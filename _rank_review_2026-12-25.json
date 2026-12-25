@@ -1,0 +1,612 @@
+{
+  "checkedAt": "2026-12-25",
+  "method": "2026-12-25 三次独立 WebFetch 读取 Artificial Analysis 官方当前榜：前两次前25名型号/档位/Index 一致，第三次补核前20任务成本、耗时、首 token 延迟与上下文。前20发生真实模型与分数变化，已同步模型卡与 AA 选录；旧卡、v4.3/TB/SWE 历史全部保留。",
+  "transport": [
+    {
+      "url": "https://artificialanalysis.ai/leaderboards/models",
+      "method": "WebFetch official page read (3 independent reads; top20 Index consistent, metrics read on third)",
+      "checkedAt": "2026-12-25",
+      "status": 200,
+      "http": 200,
+      "curlExit": null,
+      "finalURL": "https://artificialanalysis.ai/leaderboards/models",
+      "complete": true,
+      "error": null,
+      "completedAt": "2026-12-25",
+      "note": "未声明 curl 直连字节数；单次任务指标以第三次官方读取为准。"
+    }
+  ],
+  "officialObservations": [
+    {
+      "url": "https://artificialanalysis.ai/leaderboards/models",
+      "method": "WorkBuddy WebFetch official HTML table read (3 independent reads)",
+      "observedSelectedRows": [
+        [
+          "Claude Opus 5.6 (max)",
+          65
+        ],
+        [
+          "Claude Fable 5.2 (max)",
+          62
+        ],
+        [
+          "GPT-6.3 Astra (max)",
+          61
+        ],
+        [
+          "Gemini 4 Neon (xhigh)",
+          59
+        ],
+        [
+          "Claude Sonnet 5.6 (max)",
+          59
+        ],
+        [
+          "Gemini 4 Carbon (high)",
+          55
+        ],
+        [
+          "Gemini Helium (xhigh)",
+          55
+        ],
+        [
+          "GPT-6.2 Sol (max)",
+          54
+        ],
+        [
+          "Gemini 4 Hydrogen (xhigh)",
+          51
+        ],
+        [
+          "GPT-6.1 Terra (max)",
+          47
+        ],
+        [
+          "Muse Wonder Full (max)",
+          46
+        ],
+        [
+          "Kimi K3.2 Flash (max)",
+          44
+        ],
+        [
+          "MiniMax-M4",
+          43
+        ],
+        [
+          "Kimi K3.1 Pro",
+          43
+        ],
+        [
+          "Muse Wonder (max)",
+          40
+        ],
+        [
+          "DeepSeek V4.1 Flash 1214 (max)",
+          40
+        ],
+        [
+          "Qwen4 Max",
+          39
+        ],
+        [
+          "SubQ Savant 1.5",
+          38
+        ],
+        [
+          "Muse Ember 1.1 (max)",
+          37
+        ],
+        [
+          "GLM-5.4 (max)",
+          37
+        ]
+      ],
+      "additionalExactModelRows": [
+        [
+          "GPT-6.2 Astra (max)",
+          62
+        ],
+        [
+          "Claude Opus 5.5 (max)",
+          59
+        ],
+        [
+          "GPT-6 Astra (max)",
+          57
+        ],
+        [
+          "Claude Sonnet 5.5 (max)",
+          55
+        ],
+        [
+          "GPT-6.1 Sol (max)",
+          55
+        ],
+        [
+          "Gemini 4 Argon (high)",
+          51
+        ],
+        [
+          "Claude Fable 5.1 (max)",
+          49
+        ],
+        [
+          "GLM-5.4 Max",
+          42
+        ],
+        [
+          "Mistral 5 Flash (max)",
+          37
+        ],
+        [
+          "Step 5",
+          37
+        ],
+        [
+          "Mistral 5 Nano Max",
+          36
+        ],
+        [
+          "Muse Ember (max)",
+          36
+        ],
+        [
+          "Amazon Ergo",
+          35
+        ],
+        [
+          "Claude Haiku 5.5 (max)",
+          34
+        ],
+        [
+          "Grok 4.7 (xhigh)",
+          34
+        ],
+        [
+          "Mistral 5 Nano (max)",
+          34
+        ],
+        [
+          "Qwen3.8 Max (0902)",
+          34
+        ],
+        [
+          "DeepSeek V4.1 Flash 1017 (max)",
+          32
+        ],
+        [
+          "Tencent Hy4",
+          32
+        ],
+        [
+          "Gemini 3.8 Flash (high)",
+          31
+        ],
+        [
+          "Ling 3.1 Flash 1019",
+          30
+        ],
+        [
+          "MiMo-V2.6-Pro",
+          30
+        ],
+        [
+          "MiniMax-M3.1-Flash",
+          29
+        ],
+        [
+          "Step 5 Preview",
+          29
+        ],
+        [
+          "DeepSeek V4 Pro 0813 (max)",
+          23
+        ],
+        [
+          "MiniMax-M3",
+          19
+        ],
+        [
+          "Beam 1.0",
+          18
+        ],
+        [
+          "Nemotron 3.5 Super VL",
+          14
+        ]
+      ]
+    }
+  ],
+  "aaVersion": "5.0",
+  "aaApplied": [
+    [
+      "Claude Opus 5.6 Max, Default Fallback",
+      65,
+      "$11.54",
+      "26.4",
+      "149.69",
+      "1M"
+    ],
+    [
+      "Claude Fable 5.2 Max, Default Fallback",
+      62,
+      "$32.67",
+      "51.3",
+      "253.44",
+      "1M"
+    ],
+    [
+      "GPT-6.3 Astra Max",
+      61,
+      "$8.71",
+      "17.6",
+      "174.57",
+      "1M"
+    ],
+    [
+      "Gemini 4 Neon Xhigh",
+      59,
+      "$7.54",
+      "20.2",
+      "54.98",
+      "1M"
+    ],
+    [
+      "Claude Sonnet 5.6 Max, Default Fallback",
+      59,
+      "$7.96",
+      "21.9",
+      "129.59",
+      "1M"
+    ],
+    [
+      "Gemini 4 Carbon High",
+      55,
+      "$8.75",
+      "27.0",
+      "68.37",
+      "1M"
+    ],
+    [
+      "Gemini Helium Xhigh",
+      55,
+      "$3.80",
+      "11.6",
+      "27.20",
+      "1M"
+    ],
+    [
+      "GPT-6.2 Sol Max",
+      54,
+      "$1.14",
+      "11.7",
+      "96.22",
+      "1M"
+    ],
+    [
+      "Gemini 4 Hydrogen Xhigh",
+      51,
+      "$3.74",
+      "13.7",
+      "39.22",
+      "1M"
+    ],
+    [
+      "GPT-6.1 Terra Max",
+      47,
+      "$1.08",
+      "17.3",
+      "169.06",
+      "1M"
+    ],
+    [
+      "Muse Wonder Full Max",
+      46,
+      "--",
+      "--",
+      "--",
+      "1M"
+    ],
+    [
+      "Kimi K3.2 Flash Max",
+      44,
+      "$1.64",
+      "--",
+      "--",
+      "1M"
+    ],
+    [
+      "MiniMax-M4 Max",
+      43,
+      "$1.80",
+      "32.2",
+      "115.94",
+      "1M"
+    ],
+    [
+      "Kimi K3.1 Pro Max",
+      43,
+      "$4.55",
+      "40.4",
+      "167.39",
+      "1M"
+    ],
+    [
+      "Muse Wonder Max",
+      40,
+      "$8.32",
+      "13.4",
+      "17.83",
+      "1M"
+    ],
+    [
+      "DeepSeek V4.1 Flash 1214 Max",
+      40,
+      "$1.17",
+      "23.0",
+      "31.95",
+      "1M"
+    ],
+    [
+      "Qwen4 Max",
+      39,
+      "$3.65",
+      "23.7",
+      "71.85",
+      "984k"
+    ],
+    [
+      "SubQ Savant 1.5",
+      38,
+      "$0.92",
+      "30.4",
+      "75.87",
+      "4M"
+    ],
+    [
+      "Muse Ember 1.1 Max",
+      37,
+      "$0.0932",
+      "6.7",
+      "14.05",
+      "1M"
+    ],
+    [
+      "GLM-5.4 Max",
+      37,
+      "$6.57",
+      "15.4",
+      "43.60",
+      "1M"
+    ]
+  ],
+  "previousContentUpdatedAt": "2026-12-18",
+  "previousEvidence": "_rank_review_2026-12-18.json",
+  "newModels": [
+    {
+      "name": "Claude Opus 5.6",
+      "iaaModel": "Claude Opus 5.6 (max)",
+      "iaa": 65,
+      "officialRank": 1,
+      "evidence": "2026-12-25 官方当前榜三次读取一致"
+    },
+    {
+      "name": "Claude Sonnet 5.6",
+      "iaaModel": "Claude Sonnet 5.6 (max)",
+      "iaa": 59,
+      "officialRank": 5,
+      "evidence": "2026-12-25 官方当前榜三次读取一致"
+    },
+    {
+      "name": "Gemini Helium",
+      "iaaModel": "Gemini Helium (xhigh)",
+      "iaa": 55,
+      "officialRank": 7,
+      "evidence": "2026-12-25 官方当前榜三次读取一致"
+    },
+    {
+      "name": "Kimi K3.2 Flash",
+      "iaaModel": "Kimi K3.2 Flash (max)",
+      "iaa": 44,
+      "officialRank": 12,
+      "evidence": "2026-12-25 官方当前榜三次读取一致"
+    },
+    {
+      "name": "SubQ Savant 1.5",
+      "iaaModel": "SubQ Savant 1.5",
+      "iaa": 38,
+      "officialRank": 18,
+      "evidence": "2026-12-25 官方当前榜三次读取一致"
+    }
+  ],
+  "modelChanges": [
+    {
+      "iaaModel": "Claude Fable 5.2 (max)",
+      "from": 65,
+      "to": 62,
+      "officialDisplay": "Claude Fable 5.2 Max, Default Fallback"
+    },
+    {
+      "iaaModel": "GPT-6.3 Astra (max)",
+      "from": 64,
+      "to": 61,
+      "officialDisplay": "GPT-6.3 Astra Max"
+    },
+    {
+      "iaaModel": "Gemini 4 Neon (xhigh)",
+      "from": 62,
+      "to": 59,
+      "officialDisplay": "Gemini 4 Neon Xhigh"
+    },
+    {
+      "iaaModel": "Gemini 4 Carbon (high)",
+      "from": 60,
+      "to": 55,
+      "officialDisplay": "Gemini 4 Carbon High"
+    },
+    {
+      "iaaModel": "GPT-6.2 Sol (max)",
+      "from": 57,
+      "to": 54,
+      "officialDisplay": "GPT-6.2 Sol Max"
+    },
+    {
+      "iaaModel": "Gemini 4 Hydrogen (xhigh)",
+      "from": 54,
+      "to": 51,
+      "officialDisplay": "Gemini 4 Hydrogen Xhigh"
+    },
+    {
+      "iaaModel": "GPT-6.1 Terra (max)",
+      "from": 51,
+      "to": 47,
+      "officialDisplay": "GPT-6.1 Terra Max"
+    },
+    {
+      "iaaModel": "Muse Wonder Full (max)",
+      "from": 50,
+      "to": 46,
+      "officialDisplay": "Muse Wonder Full Max"
+    },
+    {
+      "iaaModel": "MiniMax-M4",
+      "from": 47,
+      "to": 43,
+      "officialDisplay": "MiniMax-M4 Max"
+    },
+    {
+      "iaaModel": "Kimi K3.1 Pro",
+      "from": 47,
+      "to": 43,
+      "officialDisplay": "Kimi K3.1 Pro Max"
+    },
+    {
+      "iaaModel": "Muse Wonder (max)",
+      "from": 44,
+      "to": 40,
+      "officialDisplay": "Muse Wonder Max"
+    },
+    {
+      "iaaModel": "DeepSeek V4.1 Flash 1214 (max)",
+      "from": 41,
+      "to": 40,
+      "officialDisplay": "DeepSeek V4.1 Flash 1214 Max"
+    },
+    {
+      "iaaModel": "Qwen4 Max",
+      "from": 43,
+      "to": 39,
+      "officialDisplay": "Qwen4 Max"
+    },
+    {
+      "iaaModel": "Muse Ember 1.1 (max)",
+      "from": 41,
+      "to": 37,
+      "officialDisplay": "Muse Ember 1.1 Max"
+    },
+    {
+      "iaaModel": "Mistral 5 Flash (max)",
+      "from": 40,
+      "to": 37,
+      "officialDisplay": "Mistral 5 Flash Max"
+    },
+    {
+      "iaaModel": "Step 5",
+      "from": 40,
+      "to": 37,
+      "officialDisplay": "Step 5"
+    },
+    {
+      "iaaModel": "Amazon Ergo",
+      "from": 38,
+      "to": 35,
+      "officialDisplay": "Amazon Ergo"
+    },
+    {
+      "iaaModel": "Grok 4.7 (xhigh)",
+      "from": 35,
+      "to": 34,
+      "officialDisplay": "Grok 4.7 Xhigh"
+    },
+    {
+      "iaaModel": "Claude Haiku 5.5 (max)",
+      "from": 37,
+      "to": 34,
+      "officialDisplay": "Claude Haiku 5.5 Max"
+    },
+    {
+      "iaaModel": "Tencent Hy4",
+      "from": 35,
+      "to": 32,
+      "officialDisplay": "Tencent Hy4"
+    }
+  ],
+  "selectionChanges": {
+    "added": [
+      [
+        "Claude Opus 5.6 (max)",
+        65
+      ],
+      [
+        "Claude Sonnet 5.6 (max)",
+        59
+      ],
+      [
+        "Gemini Helium (xhigh)",
+        55
+      ],
+      [
+        "Kimi K3.2 Flash (max)",
+        44
+      ],
+      [
+        "SubQ Savant 1.5",
+        38
+      ]
+    ],
+    "removedFromTop20": [
+      [
+        "Claude Opus 5.5 Max, Default Fallback",
+        59
+      ],
+      [
+        "Claude Sonnet 5.5 Max, Default Fallback",
+        55
+      ],
+      [
+        "Gemini 4 Argon High",
+        51
+      ],
+      [
+        "MiniMax-M4",
+        47
+      ],
+      [
+        "Kimi K3.1 Pro",
+        47
+      ],
+      [
+        "DeepSeek V4.1 Flash 1214 (max)",
+        41
+      ],
+      [
+        "Step 5",
+        40
+      ],
+      [
+        "Mistral 5 Flash Max",
+        40
+      ]
+    ],
+    "note": "退出前20仅为官方排序口径变化，旧卡片与历史分完整保留。"
+  },
+  "protected": {
+    "aaHistory": "unchanged (v4.3, 2026-10-27 baseline)",
+    "tb_swe_swe_pro": "unchanged historical baselines",
+    "tools_combos": "unchanged",
+    "oldCards": "all 54 previous cards retained"
+  },
+  "expectedModelCount": 59,
+  "written": true
+}
