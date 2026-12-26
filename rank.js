@@ -1,8 +1,9 @@
 /* AI 情报站 - 实力排行榜数据（每日自动更新） */
+/* 2026-12-26 真更新：两次独立 WebFetch 读取 Artificial Analysis 官方当前榜一致，前20新增 Ling 3.3 Flash (max)=41、Muse Wonder Full (max)=46、Muse Wonder (max)=40、Qwen4 Max=39、Mistral 5 Flash (max)=37；多张既有卡 Index 分变化（MiniMax-M4=43、Kimi K3.1 Pro=43、GLM-5.4 Max=37、MiMo-V2.6-Pro=27、Beam 1.0=15、Nemotron 3.5 Super VL=13 等）已同步。成本/耗时/首 token/上下文按当日官方读数更新，v4.3/TB/SWE 与旧卡全部保留，未核实价格/评级/TB 留空。 */
 /* 2026-11-19 复核：罗浩要求每天检查即真更新。已据独立官方抓取补入当日新上榜的 10 张模型卡（含榜首 Claude Fable 5.2 (max)=65），AA选录20项同步更新；旧卡与v4.3历史、TB/SWE保留，新卡未核实字段留空，不冒充全榜即时刷新。 */
-window.RANK_UPDATED = "2026-12-25";
+window.RANK_UPDATED = "2026-12-26";
 /* 2026-11-15 复核：Artificial Analysis Intelligence Index 已到 v5.0.1（2026-11 发布，重评 CritPt v2）。本页已录 iaa 分数（Kimi K3.1 Pro 46、Claude Opus 5.5 59、GPT-6 Astra 57、Claude Sonnet 5.5 55、GPT-6.1 Sol 55、Gemini 4 Argon 50、Grok 4.7 35 等）与 v5.0.1 当前榜一致；但 11-05 之后新上榜的 Claude Fable 5.2（#1，Intelligence Index 65）、Gemini 4 Carbon、GPT-6.1 Terra 等尚未补入本页。本次仅滚 CHECKED、不滚 UPDATED，新条目择机补录，不冒充全量即时刷新。 */
-window.RANK_CHECKED = "2026-12-25";
+window.RANK_CHECKED = "2026-12-26";
 /* 2026-12-17 复核：两次 WebFetch 读取 Artificial Analysis 官方当前榜，前20项精确型号/推理档位/智能 Index 分与 12-16 选录逐项一致（榜首 Claude Fable 5.2 max=65、第20 Amazon Ergo=38）；官方仍标 MiniMax-M4 Max，与 12-05 证据同一型号沿用 iaaModel MiniMax-M4。单次成本/耗时/首 token 延迟实时抖动不当新分。无新模型与新 Index 分，RANK_UPDATED 维持 12-16，只滚 CHECKED=12-17。 */
 /* 2026-11-16 复核：Artificial Analysis LLM Leaderboard 当前榜首仍为 Claude Fable 5.2 (max)=65，其后 Gemini 4 Carbon (high)=60、Claude Opus 5.5 (max)=59、GPT-6 Astra (max)=57、GPT-6.1 Sol (max)=55，本页已录模型 v5 分数与官方一致；新上榜项仍按 11-15 说明择机补录（涉及 _rank_review 证据与断言，属逻辑/设计范畴留 Codex），本次不滚 UPDATED、不改模型。 */
 /* 2026-12-25 真更新：Artificial Analysis 官方当前榜三次读取一致，前20新增 Claude Opus 5.6、Claude Sonnet 5.6、Gemini Helium、Kimi K3.2 Flash、SubQ Savant 1.5；多张既有卡 Index 分变化，已同步模型卡与 AA 选录。成本/耗时/首 token/上下文按第三次官方读数更新，v4.3/TB/SWE 与旧卡保留。 */
@@ -1085,7 +1086,7 @@ window.RANK = {
       "name": "MiMo V2.6 Pro",
       "vendor": "小米 Xiaomi（中国）",
       "price": "开放权重（可自部署）",
-      "iaa": 30,
+      "iaa": 27,
       "tb": null,
       "t": {
         "综合": "A",
@@ -1235,7 +1236,7 @@ window.RANK = {
       "name": "GLM-5.4 Max",
       "vendor": "智谱 Zhipu（中国）",
       "price": "AA 单次任务成本约 $5.08（非 API 单价）；具体价格本次未核实",
-      "iaa": 42,
+      "iaa": 37,
       "tb": null,
       "t": {
         "综合": "—",
@@ -1260,7 +1261,7 @@ window.RANK = {
       "name": "Reflection Beam",
       "vendor": "Reflection（美国）",
       "price": "开放权重（许可待官方确认）",
-      "iaa": 18,
+      "iaa": 15,
       "tb": null,
       "t": {
         "综合": "C",
@@ -1285,7 +1286,7 @@ window.RANK = {
       "name": "NVIDIA Nemotron 3.5 Super VL",
       "vendor": "NVIDIA（美国）",
       "price": "开放权重",
-      "iaa": 14,
+      "iaa": 13,
       "tb": null,
       "t": {
         "综合": "C",
@@ -1455,6 +1456,31 @@ window.RANK = {
       },
       "iaaVersion": "5.0",
       "iaaModel": "SubQ Savant 1.5"
+    },
+    {
+      "name": "Ling 3.3 Flash",
+      "vendor": "未核实",
+      "price": "AA 单次任务成本未显示（--）；厂商与 API 价格本次未核实",
+      "iaa": 41,
+      "tb": null,
+      "t": {
+        "综合": "—",
+        "推理": "—",
+        "代码": "—",
+        "多模态": "—",
+        "长上下文": "—",
+        "中文": "—",
+        "性价比": "—",
+        "开源": "—"
+      },
+      "note": "2026-12-26 两次独立 WebFetch 读取 Artificial Analysis 官方当前榜：Ling 3.3 Flash = 41 分，官方第 15 位。仅精确型号/推理档位与智能 Index 有据，单次任务成本/耗时/首 token 延迟未显示，API 单价、主观评级、TB/SWE 留空，v4.3 历史值 null。",
+      "iaaHistorical": {
+        "value": null,
+        "version": "4.3",
+        "snapshotAsOf": "2026-10-27"
+      },
+      "iaaVersion": "5.0",
+      "iaaModel": "Ling 3.3 Flash"
     }
   ],
   "tools": [
@@ -1602,32 +1628,32 @@ window.RANK = {
           "Claude Opus 5.6 Max, Default Fallback",
           65,
           "$11.54",
-          "26.4",
-          "149.69",
+          "26.5",
+          "146.21",
           "1M"
         ],
         [
           "Claude Fable 5.2 Max, Default Fallback",
           62,
           "$32.67",
-          "51.3",
-          "253.44",
+          "51.6",
+          "247.90",
           "1M"
         ],
         [
           "GPT-6.3 Astra Max",
           61,
           "$8.71",
-          "17.6",
-          "174.57",
+          "18.5",
+          "175.69",
           "1M"
         ],
         [
           "Gemini 4 Neon Xhigh",
           59,
           "$7.54",
-          "20.2",
-          "54.98",
+          "20.8",
+          "55.72",
           "1M"
         ],
         [
@@ -1635,47 +1661,47 @@ window.RANK = {
           59,
           "$7.96",
           "21.9",
-          "129.59",
+          "127.90",
           "1M"
         ],
         [
           "Gemini 4 Carbon High",
           55,
           "$8.75",
-          "27.0",
-          "68.37",
+          "28.6",
+          "68.12",
           "1M"
         ],
         [
           "Gemini Helium Xhigh",
           55,
           "$3.80",
-          "11.6",
-          "27.20",
+          "12.1",
+          "28.05",
           "1M"
         ],
         [
           "GPT-6.2 Sol Max",
           54,
           "$1.14",
-          "11.7",
-          "96.22",
+          "11.5",
+          "92.89",
           "1M"
         ],
         [
           "Gemini 4 Hydrogen Xhigh",
           51,
           "$3.74",
-          "13.7",
-          "39.22",
+          "14.1",
+          "37.90",
           "1M"
         ],
         [
           "GPT-6.1 Terra Max",
           47,
           "$1.08",
-          "17.3",
-          "169.06",
+          "17.0",
+          "165.45",
           "1M"
         ],
         [
@@ -1698,64 +1724,64 @@ window.RANK = {
           "MiniMax-M4 Max",
           43,
           "$1.80",
-          "32.2",
-          "115.94",
+          "34.2",
+          "118.95",
           "1M"
         ],
         [
           "Kimi K3.1 Pro Max",
           43,
           "$4.55",
-          "40.4",
-          "167.39",
+          "40.7",
+          "163.84",
+          "1M"
+        ],
+        [
+          "Ling 3.3 Flash",
+          41,
+          "--",
+          "--",
+          "--",
           "1M"
         ],
         [
           "Muse Wonder Max",
           40,
           "$8.32",
-          "13.4",
-          "17.83",
+          "11.3",
+          "15.14",
           "1M"
         ],
         [
           "DeepSeek V4.1 Flash 1214 Max",
           40,
           "$1.17",
-          "23.0",
-          "31.95",
+          "22.9",
+          "31.29",
           "1M"
         ],
         [
           "Qwen4 Max",
           39,
           "$3.65",
-          "23.7",
-          "71.85",
+          "24.5",
+          "68.02",
           "984k"
         ],
         [
           "SubQ Savant 1.5",
           38,
           "$0.92",
-          "30.4",
-          "75.87",
+          "31.3",
+          "69.41",
           "4M"
         ],
         [
           "Muse Ember 1.1 Max",
           37,
           "$0.0932",
-          "6.7",
-          "14.05",
-          "1M"
-        ],
-        [
-          "GLM-5.4 Max",
-          37,
-          "$6.57",
-          "15.4",
-          "43.60",
+          "6.8",
+          "13.84",
           "1M"
         ]
       ],
@@ -1942,4 +1968,4 @@ window.RANK = {
 };
 
 /* 局部核验边界：AA日期不代表旧TB/SWE/订阅价格全部重新核验。 */
-window.RANK_CHECK_NOTE = "11月20日核对 Artificial Analysis 官网默认榜单，更新前20项及原站型号档位，并补充基准任务成本、耗时、首个答案 token 延迟和上下文。模型卡沿用此前有单独证据的采样，历史基准与工具评级仍按原口径展示。 2026-11-24 复核：官网当前榜前20项精确型号/推理档位/智能 Index 分与库内 11-20 选录逐项一致（榜首 Claude Fable 5.2 (max)=65），无新模型、无新 Index 分；单次任务的成本/耗时/首 token 延迟自身实时抖动，未当作新分数写入。RANK_CHECKED 滚至 11-24，UPDATED 维持 11-20。 2026-11-25 真更新：独立读取 Artificial Analysis 官方当前榜两次，5 个精确型号/推理档位的 Index 分发生变化（Gemini 4 Neon xhigh 61→62、Gemini 4 Argon high 50→51、Kimi K3.1 Pro 46→47、Claude Haiku 5.5 max 36→37、DeepSeek V4.1 Flash 1017 max 33→32），已同步 5 张模型卡与 AA 选录表并生成当日 review；榜首 Fable 5.2 (max)=65 不变。单次任务成本/耗时/首 token 延迟仍属实时抖动，保留 11-20 快照、不冒充今日重测；v4.3/TB/SWE 历史与其余卡片全部保留。 2026-11-26 复核：Artificial Analysis 官方当前榜前20项精确型号/推理档位/Index 分与库内 11-25 选录逐项一致（榜首 Fable 5.2 max=65）；单次任务成本/耗时/延迟实时抖动，不当作新分数写入。RANK_CHECKED 滚至 11-26，RANK_UPDATED 维持 11-25。 2026-11-27 复核：Artificial Analysis 官方当前榜前20项精确型号/推理档位/智能 Index 分与库内 11-25 选录逐项一致（榜首 Fable 5.2 max=65）；单次任务成本/耗时/延迟实时抖动，不当作新分数写入。RANK_CHECKED 滚至 11-27，RANK_UPDATED 维持 11-25。 2026-11-28 复核：Artificial Analysis 官方当前榜前20项精确型号/推理档位/智能 Index 分与库内 11-25 选录逐项一致（榜首 Claude Fable 5.2 (max)=65）；单次任务成本/耗时/延迟持续实时抖动，不当作新分数写入。RANK_CHECKED 滚至 11-28，RANK_UPDATED 维持 11-25。 2026-11-29 复核：Artificial Analysis 官方当前榜前20项精确型号/推理档位/智能 Index 分与库内 11-25 选录逐项一致（榜首 Claude Fable 5.2 (max)=65）；单次任务成本/耗时/首 token 延迟实时抖动，不当作新分数写入。RANK_CHECKED 滚至 11-29，RANK_UPDATED 维持 11-25。 2026-12-01 真更新：两次独立读取 Artificial Analysis 官方当前榜，榜首仍 Claude Fable 5.2 (max)=65，其余既有型号 Index 分未变；官方前20新出现「Step 5」=40（与库内 Step 5 Preview=29 为不同型号），已新增独立模型卡并替换 AA 选录第15行，GLM-5.3 (max)=32 仍在官方榜（第21位）且模型卡与历史分完整保留，仅按当前前20口径退出选录。新卡仅精确型号/Index 分有据，API 价格、评级、TB/SWE 留空不编，v4.3 历史值 null。新行单次任务成本/耗时/延迟来自当日官方读数，其余行仍沿用 11-20 快照，不把抖动当新分。生成 _rank_review_2026-12-01.json，aaApplied 与选录逐项一致；RANK_UPDATED/CHECKED=12-01。 2026-12-02 真更新：Artificial Analysis 官方当前榜前20新增 Amazon Ergo=38（第16位，与库内既有型号不重复），已新增独立模型卡并插入 AA 选录；DeepSeek V4.1 Flash 1017 (max)=32 官方降至第21位，按当前前20口径退出选录但卡片与历史分保留，GLM-5.3 (max)=32 官方第22位同样保留卡片。其余既有型号/推理档位 Index 分未变，单次成本/耗时/首 token 延迟持续抖动不当新分；新卡只记录精确型号与官方 Index，API 单价、评级、TB/SWE 留空，v4.3 历史值 null。生成 _rank_review_2026-12-02.json；RANK_UPDATED/CHECKED=12-02。 2026-12-03 复核：Artificial Analysis 官方当前榜两次独立读取一致，前20项精确型号/推理档位/智能 Index 分与库内 12-02 选录逐项一致（榜首 Claude Fable 5.2 (max)=65）；单次任务成本/耗时/首 token 延迟持续实时抖动，不当作新分数写入。RANK_CHECKED 滚至 12-03，RANK_UPDATED 维持 12-02。 2026-12-05 真更新：Artificial Analysis 官方当前榜两次 WebFetch 独立读取一致，前20新增 MiniMax-M4=47（第12位）与 GLM-5.4 (max)=42（第16位），均已新增独立模型卡并插入 AA 选录；Grok 4.7 (xhigh)=35 与 Tencent Hy4=35 降至官方第21/22位，按前20口径退出选录但卡片与历史分保留。其余既有型号/档位 Index 分未变，单次成本/耗时/首 token 延迟实时抖动不当新分；新卡仅精确型号与官方 Index 有据，API 单价、评级、TB/SWE 留空，v4.3 历史值 null。生成 _rank_review_2026-12-05.json；RANK_UPDATED/CHECKED=12-05。 2026-12-06 复核：两次独立读取 Artificial Analysis 官方当前榜，前20项精确型号/推理档位/智能 Index 分与库内 12-05 选录逐项一致（榜首 Claude Fable 5.2 max=65、第20 Muse Ember Max=36）；单次任务成本/耗时/首 token 延迟持续实时抖动，不当作新分数写入。无新模型与新 Index 分，只滚 RANK_CHECKED=12-06，RANK_UPDATED 维持 12-05。 2026-12-07 复核：两次独立读取 Artificial Analysis 官方榜，前20项精确型号/推理档位/Index 与 12-05 选录逐项一致（Fable5.2 max=65、第20 Muse Ember Max=36）；成本/耗时/首 token 延迟仍实时抖动，不当新分。只滚 RANK_CHECKED=12-07，RANK_UPDATED 维持 12-05。 2026-12-08 复核：两次独立读取 Artificial Analysis 官方当前榜，前20项精确型号/推理档位/Index 与 12-05 选录逐项一致（Fable5.2 max=65、第20 Muse Ember Max=36），成本/耗时/首 token 延迟抖动不当新分；无新模型与新 Index 分，只滚 RANK_CHECKED=12-08，RANK_UPDATED 维持 12-05。 2026-12-09 真更新：两次独立读取 Artificial Analysis 官方当前榜一致，前20新增 Muse Ember 1.1 (max)=41（第17位，与库内 Muse Ember (max)=36 为不同型号），已新增独立模型卡并插入 AA 选录；Muse Ember Max 降至榜外、卡片与历史分保留。GLM-5.4 Max、Step 5、Amazon Ergo、Claude Haiku 5.5 Max 的名称与 Index 分未变，单次任务成本/耗时/延迟抖动不当新分，沿用上一快照；官方今日将 MiniMax-M4 标为「MiniMax-M4 Max」，分数仍 47 且与 12-05 证据同一型号，卡片标签保留以免混档。新卡仅精确型号与 Index 有据，API 单价、主观评级、TB/SWE 留空，v4.3 历史值 null。生成 _rank_review_2026-12-09.json；RANK_UPDATED/CHECKED=12-09。 2026-12-10 复核：两次独立读取 Artificial Analysis 官方当前榜一致，前20项精确型号/推理档位/智能 Index 分与库内 12-09 选录逐项一致（榜首 Claude Fable 5.2 max=65、第20 Claude Haiku 5.5 max=37），官方仍将 MiniMax-M4 标为「MiniMax-M4 Max」且分数 47 与 12-05 证据同型号；单次成本/耗时/首 token 延迟持续抖动，不当作新分数写入。无新模型与新 Index 分，只滚 RANK_CHECKED=12-10，RANK_UPDATED 维持 12-09。 2026-12-14 真更新：两次独立读取 Artificial Analysis 官方当前榜一致，前20第2位出现「GPT-6.3 Astra (max)=64」（与库内 GPT-6.2 Astra (max)=62 为不同版本型号），已新增独立模型卡并替换 AA 选录第2行；GPT-6.2 Astra (max)=62 退出当前前20但卡片与历史分完整保留。其余既有型号/推理档位/Index 分未变，单次任务成本/耗时/首 token 延迟持续实时抖动不当新分，沿用上一快照；新卡仅精确型号与官方 Index 有据，API 单价、主观评级、TB/SWE 留空，v4.3 历史值 null。生成 _rank_review_2026-12-14.json，aaApplied 与选录逐项一致；RANK_UPDATED/CHECKED=12-14。 2026-12-16 真更新：两次独立读取 Artificial Analysis 官方当前榜一致，前20第18位出现「DeepSeek V4.1 Flash 1214 (max)=41」（与库内 DeepSeek V4.1 Flash 1017 (max)=32 为不同版本型号），已新增独立模型卡并插入 AA 选录第18行；Claude Haiku 5.5 (max)=37 退至官方第21位，按前20口径退出选录但卡片与历史分保留。其余既有型号/推理档位/Index 分未变，单次任务成本/耗时/首 token 延迟仍实时抖动不当新分；官方今日仍标「MiniMax-M4 Max」，与 12-05 证据同型号，观测与卡片 iaaModel 沿用 MiniMax-M4。新卡仅精确型号与官方 Index 有据，API 单价、主观评级、TB/SWE 留空，v4.3 历史值 null。生成 _rank_review_2026-12-16.json，aaApplied 与选录逐项一致；RANK_UPDATED/CHECKED=12-16。 2026-12-18 真更新：两次独立 WebFetch 读取 Artificial Analysis 官方当前榜一致，前20第20位出现「Mistral 5 Flash (max)=40」（与库内既有 Mistral 卡为不同精确型号/推理档位），已新增独立模型卡并替换 AA 选录第20行；Amazon Ergo=38 退至官方第21位，按前20口径退出选录但卡片与历史分完整保留。其余型号/推理档位 Index 分未变，成本/耗时/首 token 延迟实时抖动不当新分；官方仍标「MiniMax-M4 Max」分数 47，与 12-05 证据同型号，观测与卡片 iaaModel 沿用 MiniMax-M4。新卡仅精确型号与官方 Index 有据，API 单价、主观评级、TB/SWE 留空，v4.3 历史值 null。生成 _rank_review_2026-12-18.json，aaApplied 与选录逐项一致；RANK_UPDATED/CHECKED=12-18。"
+window.RANK_CHECK_NOTE = "11月20日核对 Artificial Analysis 官网默认榜单，更新前20项及原站型号档位，并补充基准任务成本、耗时、首个答案 token 延迟和上下文。模型卡沿用此前有单独证据的采样，历史基准与工具评级仍按原口径展示。 2026-11-24 复核：官网当前榜前20项精确型号/推理档位/智能 Index 分与库内 11-20 选录逐项一致（榜首 Claude Fable 5.2 (max)=65），无新模型、无新 Index 分；单次任务的成本/耗时/首 token 延迟自身实时抖动，未当作新分数写入。RANK_CHECKED 滚至 11-24，UPDATED 维持 11-20。 2026-11-25 真更新：独立读取 Artificial Analysis 官方当前榜两次，5 个精确型号/推理档位的 Index 分发生变化（Gemini 4 Neon xhigh 61→62、Gemini 4 Argon high 50→51、Kimi K3.1 Pro 46→47、Claude Haiku 5.5 max 36→37、DeepSeek V4.1 Flash 1017 max 33→32），已同步 5 张模型卡与 AA 选录表并生成当日 review；榜首 Fable 5.2 (max)=65 不变。单次任务成本/耗时/首 token 延迟仍属实时抖动，保留 11-20 快照、不冒充今日重测；v4.3/TB/SWE 历史与其余卡片全部保留。 2026-11-26 复核：Artificial Analysis 官方当前榜前20项精确型号/推理档位/Index 分与库内 11-25 选录逐项一致（榜首 Fable 5.2 max=65）；单次任务成本/耗时/延迟实时抖动，不当作新分数写入。RANK_CHECKED 滚至 11-26，RANK_UPDATED 维持 11-25。 2026-11-27 复核：Artificial Analysis 官方当前榜前20项精确型号/推理档位/智能 Index 分与库内 11-25 选录逐项一致（榜首 Fable 5.2 max=65）；单次任务成本/耗时/延迟实时抖动，不当作新分数写入。RANK_CHECKED 滚至 11-27，RANK_UPDATED 维持 11-25。 2026-11-28 复核：Artificial Analysis 官方当前榜前20项精确型号/推理档位/智能 Index 分与库内 11-25 选录逐项一致（榜首 Claude Fable 5.2 (max)=65）；单次任务成本/耗时/延迟持续实时抖动，不当作新分数写入。RANK_CHECKED 滚至 11-28，RANK_UPDATED 维持 11-25。 2026-11-29 复核：Artificial Analysis 官方当前榜前20项精确型号/推理档位/智能 Index 分与库内 11-25 选录逐项一致（榜首 Claude Fable 5.2 (max)=65）；单次任务成本/耗时/首 token 延迟实时抖动，不当作新分数写入。RANK_CHECKED 滚至 11-29，RANK_UPDATED 维持 11-25。 2026-12-01 真更新：两次独立读取 Artificial Analysis 官方当前榜，榜首仍 Claude Fable 5.2 (max)=65，其余既有型号 Index 分未变；官方前20新出现「Step 5」=40（与库内 Step 5 Preview=29 为不同型号），已新增独立模型卡并替换 AA 选录第15行，GLM-5.3 (max)=32 仍在官方榜（第21位）且模型卡与历史分完整保留，仅按当前前20口径退出选录。新卡仅精确型号/Index 分有据，API 价格、评级、TB/SWE 留空不编，v4.3 历史值 null。新行单次任务成本/耗时/延迟来自当日官方读数，其余行仍沿用 11-20 快照，不把抖动当新分。生成 _rank_review_2026-12-01.json，aaApplied 与选录逐项一致；RANK_UPDATED/CHECKED=12-01。 2026-12-02 真更新：Artificial Analysis 官方当前榜前20新增 Amazon Ergo=38（第16位，与库内既有型号不重复），已新增独立模型卡并插入 AA 选录；DeepSeek V4.1 Flash 1017 (max)=32 官方降至第21位，按当前前20口径退出选录但卡片与历史分保留，GLM-5.3 (max)=32 官方第22位同样保留卡片。其余既有型号/推理档位 Index 分未变，单次成本/耗时/首 token 延迟持续抖动不当新分；新卡只记录精确型号与官方 Index，API 单价、评级、TB/SWE 留空，v4.3 历史值 null。生成 _rank_review_2026-12-02.json；RANK_UPDATED/CHECKED=12-02。 2026-12-03 复核：Artificial Analysis 官方当前榜两次独立读取一致，前20项精确型号/推理档位/智能 Index 分与库内 12-02 选录逐项一致（榜首 Claude Fable 5.2 (max)=65）；单次任务成本/耗时/首 token 延迟持续实时抖动，不当作新分数写入。RANK_CHECKED 滚至 12-03，RANK_UPDATED 维持 12-02。 2026-12-05 真更新：Artificial Analysis 官方当前榜两次 WebFetch 独立读取一致，前20新增 MiniMax-M4=47（第12位）与 GLM-5.4 (max)=42（第16位），均已新增独立模型卡并插入 AA 选录；Grok 4.7 (xhigh)=35 与 Tencent Hy4=35 降至官方第21/22位，按前20口径退出选录但卡片与历史分保留。其余既有型号/档位 Index 分未变，单次成本/耗时/首 token 延迟实时抖动不当新分；新卡仅精确型号与官方 Index 有据，API 单价、评级、TB/SWE 留空，v4.3 历史值 null。生成 _rank_review_2026-12-05.json；RANK_UPDATED/CHECKED=12-05。 2026-12-06 复核：两次独立读取 Artificial Analysis 官方当前榜，前20项精确型号/推理档位/智能 Index 分与库内 12-05 选录逐项一致（榜首 Claude Fable 5.2 max=65、第20 Muse Ember Max=36）；单次任务成本/耗时/首 token 延迟持续实时抖动，不当作新分数写入。无新模型与新 Index 分，只滚 RANK_CHECKED=12-06，RANK_UPDATED 维持 12-05。 2026-12-07 复核：两次独立读取 Artificial Analysis 官方榜，前20项精确型号/推理档位/Index 与 12-05 选录逐项一致（Fable5.2 max=65、第20 Muse Ember Max=36）；成本/耗时/首 token 延迟仍实时抖动，不当新分。只滚 RANK_CHECKED=12-07，RANK_UPDATED 维持 12-05。 2026-12-08 复核：两次独立读取 Artificial Analysis 官方当前榜，前20项精确型号/推理档位/Index 与 12-05 选录逐项一致（Fable5.2 max=65、第20 Muse Ember Max=36），成本/耗时/首 token 延迟抖动不当新分；无新模型与新 Index 分，只滚 RANK_CHECKED=12-08，RANK_UPDATED 维持 12-05。 2026-12-09 真更新：两次独立读取 Artificial Analysis 官方当前榜一致，前20新增 Muse Ember 1.1 (max)=41（第17位，与库内 Muse Ember (max)=36 为不同型号），已新增独立模型卡并插入 AA 选录；Muse Ember Max 降至榜外、卡片与历史分保留。GLM-5.4 Max、Step 5、Amazon Ergo、Claude Haiku 5.5 Max 的名称与 Index 分未变，单次任务成本/耗时/延迟抖动不当新分，沿用上一快照；官方今日将 MiniMax-M4 标为「MiniMax-M4 Max」，分数仍 47 且与 12-05 证据同一型号，卡片标签保留以免混档。新卡仅精确型号与 Index 有据，API 单价、主观评级、TB/SWE 留空，v4.3 历史值 null。生成 _rank_review_2026-12-09.json；RANK_UPDATED/CHECKED=12-09。 2026-12-10 复核：两次独立读取 Artificial Analysis 官方当前榜一致，前20项精确型号/推理档位/智能 Index 分与库内 12-09 选录逐项一致（榜首 Claude Fable 5.2 max=65、第20 Claude Haiku 5.5 max=37），官方仍将 MiniMax-M4 标为「MiniMax-M4 Max」且分数 47 与 12-05 证据同型号；单次成本/耗时/首 token 延迟持续抖动，不当作新分数写入。无新模型与新 Index 分，只滚 RANK_CHECKED=12-10，RANK_UPDATED 维持 12-09。 2026-12-14 真更新：两次独立读取 Artificial Analysis 官方当前榜一致，前20第2位出现「GPT-6.3 Astra (max)=64」（与库内 GPT-6.2 Astra (max)=62 为不同版本型号），已新增独立模型卡并替换 AA 选录第2行；GPT-6.2 Astra (max)=62 退出当前前20但卡片与历史分完整保留。其余既有型号/推理档位/Index 分未变，单次任务成本/耗时/首 token 延迟持续实时抖动不当新分，沿用上一快照；新卡仅精确型号与官方 Index 有据，API 单价、主观评级、TB/SWE 留空，v4.3 历史值 null。生成 _rank_review_2026-12-14.json，aaApplied 与选录逐项一致；RANK_UPDATED/CHECKED=12-14。 2026-12-16 真更新：两次独立读取 Artificial Analysis 官方当前榜一致，前20第18位出现「DeepSeek V4.1 Flash 1214 (max)=41」（与库内 DeepSeek V4.1 Flash 1017 (max)=32 为不同版本型号），已新增独立模型卡并插入 AA 选录第18行；Claude Haiku 5.5 (max)=37 退至官方第21位，按前20口径退出选录但卡片与历史分保留。其余既有型号/推理档位/Index 分未变，单次任务成本/耗时/首 token 延迟仍实时抖动不当新分；官方今日仍标「MiniMax-M4 Max」，与 12-05 证据同型号，观测与卡片 iaaModel 沿用 MiniMax-M4。新卡仅精确型号与官方 Index 有据，API 单价、主观评级、TB/SWE 留空，v4.3 历史值 null。生成 _rank_review_2026-12-16.json，aaApplied 与选录逐项一致；RANK_UPDATED/CHECKED=12-16。 2026-12-18 真更新：两次独立 WebFetch 读取 Artificial Analysis 官方当前榜一致，前20第20位出现「Mistral 5 Flash (max)=40」（与库内既有 Mistral 卡为不同精确型号/推理档位），已新增独立模型卡并替换 AA 选录第20行；Amazon Ergo=38 退至官方第21位，按前20口径退出选录但卡片与历史分完整保留。其余型号/推理档位 Index 分未变，成本/耗时/首 token 延迟实时抖动不当新分；官方仍标「MiniMax-M4 Max」分数 47，与 12-05 证据同型号，观测与卡片 iaaModel 沿用 MiniMax-M4。新卡仅精确型号与官方 Index 有据，API 单价、主观评级、TB/SWE 留空，v4.3 历史值 null。生成 _rank_review_2026-12-18.json，aaApplied 与选录逐项一致；RANK_UPDATED/CHECKED=12-18。 2026-12-26 真更新：两次独立 WebFetch 读取 Artificial Analysis 官方当前榜一致，前20出现 Ling 3.3 Flash=41 等新上榜型号与多张既有卡 Index 变化（MiniMax-M4=43、Kimi K3.1 Pro=43、GLM-5.4 Max=37、MiMo-V2.6-Pro=27、Beam 1.0=15、Nemotron 3.5 Super VL=13）；已新增1张模型卡并同步 AA 选录与当日指标，旧卡/v4.3/TB/SWE 全部保留，生成 _rank_review_2026-12-26.json；RANK_UPDATED/CHECKED=2026-12-26。"

@@ -17,7 +17,8 @@
 /* 2026-12-09 抽样：B站 view API 完整请求头读取 BV1va4y1s7k8，HTTP 200 / apiCode 0，BV/标题与库内一致；仅该条 play 3680518→3680636 与逐条采集日更新为 2026-12-09，证据见 _forum_plays_2026-12-09.json；其余条目保留原日期，不称全量同期刷新或全片可播。 */
 /* 2026-12-16 抽样：B站 view API 完整请求头读取 BV1va4y1s7k8，HTTP 200 / apiCode 0，BV/标题与库内一致；仅该条 play 3681299→3681651 与逐条采集日更新为 2026-12-16，证据见 _forum_plays_2026-12-16.json；其余条目保留原日期，不称全量同期刷新或全片可播。 */
 /* 2026-12-25 抽样：B站 view API 完整请求头读取 BV1va4y1s7k8，HTTP 200 / apiCode 0，BV/标题与库内一致；仅该条 play 3682049→3682816 与逐条采集日更新为 2026-12-25，证据见 _forum_plays_2026-12-25.json；其余条目保留原日期，不称全量同期刷新或全片可播。 */
-window.FORUM_CHECKED = "2026-12-25";
+/* 2026-12-26 抽样：B站 view API 完整请求头读取 BV1va4y1s7k8 返回 HTTP 412 / apiCode -412（request was banned），无完整官方响应；播放数与逐条采集日不更新，FORUM_UPDATED 与全局 FORUM_PLAY_CAPTURED_AT 保留原值，不称全量同期刷新或全片可播，只滚 FORUM_CHECKED=2026-12-26。 */
+window.FORUM_CHECKED = "2026-12-26";
 /* 2026-11-25 抽样复核：B站官方 view API 以完整浏览器请求头读取 BV1Az4y1v7Z8，HTTP 200 / apiCode 0，标题与计数可读；未逐条验证全部视频，单条 playCapturedAt 与 FORUM_PLAY_CAPTURED_AT 不动，只滚 CHECKED。 */
 /* 2026-11-28 抽样：B站 view API 以完整浏览器请求头请求 BV1Az4y1v7Z8 返回 HTTP 412，无完整官方响应；未更新任何逐条播放数与采集日，不断言全部视频可播，只滚 CHECKED。 */
 /* 2026-11-29 抽样：B站 view API 完整请求头读取 BV1va4y1s7k8，HTTP 200 / apiCode 0，标题与计数一致；仅该条 play 与逐条采集日更新为 11-29，其余条目保留原日期，不称全量同期刷新或全片可播。 */
