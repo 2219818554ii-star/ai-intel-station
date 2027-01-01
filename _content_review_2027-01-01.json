@@ -1,0 +1,36 @@
+{
+  "reviewedAt": "2027-01-01T16:15:00+08:00",
+  "attemptedAt": "2027-01-01T16:15:00+08:00",
+  "completedAt": "2027-01-01T16:15:00+08:00",
+  "scope": "2027-01-01 每日全栏目维护：精选报名、全国赛事到期与 TED 单篇身份核查",
+  "note": "cpipc 官网首页可读，大赛通知仍为 2026-05 赛程/承办单位征集等，无新报名开放、延期或退役公告；重理工第二十届“挑战杯”校内选拔赛单篇 info/1101/73540.htm 逐字核实：2027 年 6 月 1 日前注册的全日制本科生、硕士研究生均可申报，学院报送节点 2027-01-18 前，与 12-31 已核实结论一致；巴渝工匠无明确截止。TED 官方单篇 charlie_robinson_why_you_thought_school_was_a_waste_of_time 标题与 November 2018 一致、页面未显示公开累计播放数，讲者署名 Janine Esbrand 与库内 Charlie Robinson 仍不符，未改身份、年份或播放采样。活跃 2 / 退役 12，183 项全国赛事身份基线不变。",
+  "retirementAllowedHosts": [
+    "www.cqut.edu.cn"
+  ],
+  "deadline": null,
+  "officialExtracts": [
+    {
+      "url": "https://cpipc.acge.org.cn/",
+      "checkedAt": "2027-01-01",
+      "finding": "首页大赛通知仍为 2026-05 赛程一览、2026-05-19 承办单位征集等，无新报名开放或退役公告。"
+    },
+    {
+      "url": "https://www.cqut.edu.cn/info/1101/73540.htm",
+      "checkedAt": "2027-01-01",
+      "finding": "《关于组织开展第二十届“挑战杯”全国大学生课外学术科技作品竞赛重庆理工大学选拔赛的通知》单篇正文于 2027-01-01 逐字核实：2027 年 6 月 1 日前注册的全日制在校本科生、硕士研究生均可申报，学院报送节点 2027-01-18 前；资格与节点未变，不作退役。"
+    },
+    {
+      "url": "https://www.ted.com/talks/charlie_robinson_why_you_thought_school_was_a_waste_of_time",
+      "checkedAt": "2027-01-01",
+      "finding": "官方单篇标题与 November 2018 可读，页面未显示公开累计播放数；讲者署名 Janine Esbrand 与库内 Charlie Robinson 仍不符，未改身份、年份或播放采样，只滚 TED_CHECKED。"
+    }
+  ],
+  "removedMatches": [],
+  "summary": {
+    "attempts": 3,
+    "usable": 3,
+    "blocked": 0,
+    "removed": 0,
+    "note": "cpipc 首页可读无新报名/延期/退役；挑战杯校赛资格与节点再证不变；TED 单篇标题与年份一致、播放数未显示。"
+  }
+}
