@@ -1,0 +1,36 @@
+{
+  "reviewedAt": "2027-01-02T09:39:09+08:00",
+  "attemptedAt": "2027-01-02T09:39:09+08:00",
+  "completedAt": "2027-01-02T09:39:09+08:00",
+  "scope": "2027-01-02 每日全栏目维护：精选报名、全国赛事到期与 TED 单篇身份核查",
+  "note": "cpipc 官网首页可读，大赛通知仍为 2026-05 赛程/承办单位征集等，无新报名开放、延期或退役公告；重理工第二十届“挑战杯”校内选拔赛单篇 https://www.cqut.edu.cn/info/1101/73540.htm 本轮无可读正文，沿用 2027-01-01 已逐字核实结论（2027 年 6 月 1 日前注册的全日制本科生、硕士研究生均可申报，学院报送节点 2027-01-18 前）；巴渝工匠无明确截止。TED 官方单篇 charlie_robinson_why_you_thought_school_was_a_waste_of_time 标题与 November 2018 一致、页面未显示公开累计播放数，讲者署名 Janine Esbrand 与库内 Charlie Robinson 仍不符，未改身份、年份或播放采样。活跃 2 / 退役 12，183 项全国赛事身份基线不变。",
+  "deadline": null,
+  "retirementAllowedHosts": [
+    "www.cqut.edu.cn"
+  ],
+  "officialExtracts": [
+    {
+      "url": "https://cpipc.acge.org.cn/",
+      "checkedAt": "2027-01-02",
+      "finding": "首页大赛通知仍为 2026-05 赛程一览、2026-05-19 承办单位征集等；2027年度报名人数 0，无新报名开放、延期或退役公告。"
+    },
+    {
+      "url": "https://www.cqut.edu.cn/info/1101/73540.htm",
+      "checkedAt": "2027-01-02",
+      "finding": "本轮无可读正文，沿用 2027-01-01 逐字核实：硕士可报、学院报送节点 2027-01-18 前。"
+    },
+    {
+      "url": "https://www.ted.com/talks/charlie_robinson_why_you_thought_school_was_a_waste_of_time",
+      "checkedAt": "2027-01-02",
+      "finding": "标题与 November 2018 一致，未显示公开累计播放数，署名仍为 Janine Esbrand，未改身份与播放采样。"
+    }
+  ],
+  "removedMatches": [],
+  "summary": {
+    "attempts": 3,
+    "usable": 2,
+    "blocked": 1,
+    "removed": 0,
+    "note": "cpipc 首页可读无新报名/延期/退役；挑战杯校赛单篇受阻沿用昨日实证；TED 单篇标题与年份一致、播放数未显示。"
+  }
+}
